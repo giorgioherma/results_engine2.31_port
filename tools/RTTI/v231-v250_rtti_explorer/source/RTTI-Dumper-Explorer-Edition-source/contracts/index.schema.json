@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dshadow.dev/schemas/rtti-dumper-alternative/index-v1.schema.json",
+  "title": "RTTI Dumper Alternative factual RTTI index",
+  "description": "Entities and referencedTypes are sorted by ordinal UTF-8 byte order. IDs are <kind>:<exact-name>.",
+  "type": "object",
+  "required": ["schemaVersion", "generator", "targetId", "entityCount", "entities"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "generator": {
+      "type": "object",
+      "required": ["name", "version"],
+      "properties": {
+        "name": { "const": "RTTI Dumper Alternative" },
+        "version": { "const": "1.0.0" }
+      },
+      "additionalProperties": true
+    },
+    "targetId": { "type": "string", "minLength": 1, "maxLength": 4096 },
+    "entityCount": { "type": "integer", "minimum": 0 },
+    "entities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "name", "parent", "documentPath", "propertyCount", "functionCount", "memberCount", "referencedTypes"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1, "maxLength": 4096 },
+          "kind": { "enum": ["class", "enum", "bitfield"] },
+          "name": { "type": "string", "minLength": 1, "maxLength": 4096 },
+          "parent": { "type": ["string", "null"], "maxLength": 4096 },
+          "documentPath": { "type": "string", "minLength": 1, "maxLength": 4096 },
+          "propertyCount": { "type": "integer", "minimum": 0 },
+          "functionCount": { "type": "integer", "minimum": 0 },
+          "memberCount": { "type": "integer", "minimum": 0 },
+          "referencedTypes": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1, "maxLength": 4096 },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

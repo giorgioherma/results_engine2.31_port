@@ -1,0 +1,7 @@
+{
+  "parent": "SyntheticBase",
+  "name": "SyntheticNode",
+  "flags": 2,
+  "props": [],
+  "funcs": []
+}

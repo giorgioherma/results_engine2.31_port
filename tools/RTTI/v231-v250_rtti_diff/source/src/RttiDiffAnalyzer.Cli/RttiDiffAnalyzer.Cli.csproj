@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>RttiDiffAnalyzer.Cli</RootNamespace>
+    <AssemblyName>RTTIDiffExplorer.Cli</AssemblyName>
+    <ApplicationIcon>..\RttiDiffExplorer.Desktop.Wpf\Assets\RTTIDiffExplorer.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RttiDiffAnalyzer.Core\RttiDiffAnalyzer.Core.csproj" />
+    <ProjectReference Include="..\RttiDiffAnalyzer.Application\RttiDiffAnalyzer.Application.csproj" />
+    <PackageReference Include="ModelContextProtocol" Version="2.3.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="RttiDiffAnalyzer.Tests" />
+  </ItemGroup>
+</Project>

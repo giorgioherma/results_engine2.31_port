@@ -1,0 +1,205 @@
+Opened log file 'D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE\analysis\rtti-dump-appearance-disassembly.log'
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+   EnableRedirectToChakraJsProvider : false
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.016 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.015 seconds
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 30
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+
+Microsoft (R) Windows Debugger Version 10.0.28000.1839 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE\analysis\Cyberpunk2077.DMP]
+User Mini Dump File with Full Memory : Only application data is available
+
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+OK                                             C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
+Symbol search path is: C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
+Executable search path is: 
+Windows 10 Version 26300 MP (24 procs) Free x64
+Product: WinNt, suite: SingleUserTS
+Edition build lab: 26100.1.amd64fre.ge_release.240331-1435
+Debug session time: Wed Dec 30 17:42:29.000 2026 (UTC + 1:00)
+System Uptime: 3 days 8:32:52.624
+Process Uptime: 0 days 0:45:44.000
+.NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'
+...............................................................
+................................................................
+.......................................................
+Loading unloaded module list
+.......................
+For analysis of this file, run !analyze -v
+ntdll!ZwWaitForAlertByThreadId+0x14:
+00007ffe`8423a064 c3              ret
+0:000> u 0x7ffd`df3f3740 L40; u 0x7ffd`df3f3840 L40; q
+*** WARNING: Unable to verify checksum for AppearanceRuntimePlugin.dll
+AppearanceRuntimePlugin+0x173740:
+00007ffd`df3f3740 89442458        mov     dword ptr [rsp+58h],eax
+00007ffd`df3f3744 488d542430      lea     rdx,[rsp+30h]
+00007ffd`df3f3749 488d4c2438      lea     rcx,[rsp+38h]
+00007ffd`df3f374e ff1524241f00    call    qword ptr [AppearanceRuntimePlugin!Query+0x1cb478 (00007ffd`df5e5b78)]
+00007ffd`df3f3754 85c0            test    eax,eax
+00007ffd`df3f3756 7521            jne     AppearanceRuntimePlugin+0x173779 (00007ffd`df3f3779)
+00007ffd`df3f3758 4c8d4c2438      lea     r9,[rsp+38h]
+00007ffd`df3f375d 4c8d05bc2f1f00  lea     r8,[AppearanceRuntimePlugin!Query+0x1cc020 (00007ffd`df5e6720)]
+00007ffd`df3f3764 ba10000000      mov     edx,10h
+00007ffd`df3f3769 488d4c2460      lea     rcx,[rsp+60h]
+00007ffd`df3f376e ff15fc231f00    call    qword ptr [AppearanceRuntimePlugin!Query+0x1cb470 (00007ffd`df5e5b70)]
+00007ffd`df3f3774 4885c0          test    rax,rax
+00007ffd`df3f3777 7505            jne     AppearanceRuntimePlugin+0x17377e (00007ffd`df3f377e)
+00007ffd`df3f3779 c644246000      mov     byte ptr [rsp+60h],0
+00007ffd`df3f377e 488d35ebfd2700  lea     rsi,[AppearanceRuntimePlugin!Query+0x258e70 (00007ffd`df673570)]
+00007ffd`df3f3785 4889742430      mov     qword ptr [rsp+30h],rsi
+00007ffd`df3f378a 488bce          mov     rcx,rsi
+00007ffd`df3f378d e84da51d00      call    AppearanceRuntimePlugin!Query+0x1b35df (00007ffd`df5cdcdf)
+00007ffd`df3f3792 85c0            test    eax,eax
+00007ffd`df3f3794 0f853c010000    jne     AppearanceRuntimePlugin+0x1738d6 (00007ffd`df3f38d6)
+00007ffd`df3f379a 813d18fe2700ffffff7f cmp dword ptr [AppearanceRuntimePlugin!Query+0x258ebc (00007ffd`df6735bc)],7FFFFFFFh
+00007ffd`df3f37a4 0f8417010000    je      AppearanceRuntimePlugin+0x1738c1 (00007ffd`df3f38c1)
+00007ffd`df3f37aa 83ff03          cmp     edi,3
+00007ffd`df3f37ad 0f84a2000000    je      AppearanceRuntimePlugin+0x173855 (00007ffd`df3f3855)
+00007ffd`df3f37b3 83ff02          cmp     edi,2
+00007ffd`df3f37b6 7509            jne     AppearanceRuntimePlugin+0x1737c1 (00007ffd`df3f37c1)
+00007ffd`df3f37b8 488d1d6d2f1f00  lea     rbx,[AppearanceRuntimePlugin!Query+0x1cc02c (00007ffd`df5e672c)]
+00007ffd`df3f37bf eb15            jmp     AppearanceRuntimePlugin+0x1737d6 (00007ffd`df3f37d6)
+00007ffd`df3f37c1 488d056c2f1f00  lea     rax,[AppearanceRuntimePlugin!Query+0x1cc034 (00007ffd`df5e6734)]
+00007ffd`df3f37c8 488d1d6d2f1f00  lea     rbx,[AppearanceRuntimePlugin!Query+0x1cc03c (00007ffd`df5e673c)]
+00007ffd`df3f37cf 83ff01          cmp     edi,1
+00007ffd`df3f37d2 480f44d8        cmove   rbx,rax
+00007ffd`df3f37d6 48833dda792c0000 cmp     qword ptr [AppearanceRuntimePlugin!Query+0x2a0ab8 (00007ffd`df6bb1b8)],0
+00007ffd`df3f37de 7475            je      AppearanceRuntimePlugin+0x173855 (00007ffd`df3f3855)
+00007ffd`df3f37e0 488d15692f1f00  lea     rdx,[AppearanceRuntimePlugin!Query+0x1cc050 (00007ffd`df5e6750)]
+00007ffd`df3f37e7 488d0d42792c00  lea     rcx,[AppearanceRuntimePlugin!Query+0x2a0a30 (00007ffd`df6bb130)]
+00007ffd`df3f37ee e80d5ee9ff      call    AppearanceRuntimePlugin+0x9600 (00007ffd`df289600)
+00007ffd`df3f37f3 488bc8          mov     rcx,rax
+00007ffd`df3f37f6 488d542460      lea     rdx,[rsp+60h]
+00007ffd`df3f37fb e8005ee9ff      call    AppearanceRuntimePlugin+0x9600 (00007ffd`df289600)
+00007ffd`df3f3800 488bc8          mov     rcx,rax
+00007ffd`df3f3803 488d15422f1f00  lea     rdx,[AppearanceRuntimePlugin!Query+0x1cc04c (00007ffd`df5e674c)]
+00007ffd`df3f380a e8f15de9ff      call    AppearanceRuntimePlugin+0x9600 (00007ffd`df289600)
+00007ffd`df3f380f 488bc8          mov     rcx,rax
+00007ffd`df3f3812 488bd3          mov     rdx,rbx
+00007ffd`df3f3815 e8e65de9ff      call    AppearanceRuntimePlugin+0x9600 (00007ffd`df289600)
+00007ffd`df3f381a 488bc8          mov     rcx,rax
+00007ffd`df3f381d 488d15242f1f00  lea     rdx,[AppearanceRuntimePlugin!Query+0x1cc048 (00007ffd`df5e6748)]
+00007ffd`df3f3824 e8d75de9ff      call    AppearanceRuntimePlugin+0x9600 (00007ffd`df289600)
+00007ffd`df3f3829 488bc8          mov     rcx,rax
+00007ffd`df3f382c 488d542470      lea     rdx,[rsp+70h]
+00007ffd`df3f3831 e8ca5de9ff      call    AppearanceRuntimePlugin+0x9600 (00007ffd`df289600)
+00007ffd`df3f3836 488bc8          mov     rcx,rax
+00007ffd`df3f3839 488d15042f1f00  lea     rdx,[AppearanceRuntimePlugin!Query+0x1cc044 (00007ffd`df5e6744)]
+00007ffd`df3f3840 e8bb5de9ff      call    AppearanceRuntimePlugin+0x9600 (00007ffd`df289600)
+00007ffd`df3f3845 488d15f480edff  lea     rdx,[AppearanceRuntimePlugin+0x4b940 (00007ffd`df2cb940)]
+00007ffd`df3f384c 488bc8          mov     rcx,rax
+00007ffd`df3f384f ff15d31c1f00    call    qword ptr [AppearanceRuntimePlugin!Query+0x1cae28 (00007ffd`df5e5528)]
+00007ffd`df3f3855 488b05c4782c00  mov     rax,qword ptr [AppearanceRuntimePlugin!Query+0x2a0a20 (00007ffd`df6bb120)]
+00007ffd`df3f385c 4885c0          test    rax,rax
+00007ffd`df3f385f 743a            je      AppearanceRuntimePlugin+0x17389b (00007ffd`df3f389b)
+00007ffd`df3f3861 488b4008        mov     rax,qword ptr [rax+8]
+00007ffd`df3f3865 4885c0          test    rax,rax
+00007ffd`df3f3868 7431            je      AppearanceRuntimePlugin+0x17389b (00007ffd`df3f389b)
+AppearanceRuntimePlugin+0x173840:
+00007ffd`df3f3840 e8bb5de9ff      call    AppearanceRuntimePlugin+0x9600 (00007ffd`df289600)
+00007ffd`df3f3845 488d15f480edff  lea     rdx,[AppearanceRuntimePlugin+0x4b940 (00007ffd`df2cb940)]
+00007ffd`df3f384c 488bc8          mov     rcx,rax
+00007ffd`df3f384f ff15d31c1f00    call    qword ptr [AppearanceRuntimePlugin!Query+0x1cae28 (00007ffd`df5e5528)]
+00007ffd`df3f3855 488b05c4782c00  mov     rax,qword ptr [AppearanceRuntimePlugin!Query+0x2a0a20 (00007ffd`df6bb120)]
+00007ffd`df3f385c 4885c0          test    rax,rax
+00007ffd`df3f385f 743a            je      AppearanceRuntimePlugin+0x17389b (00007ffd`df3f389b)
+00007ffd`df3f3861 488b4008        mov     rax,qword ptr [rax+8]
+00007ffd`df3f3865 4885c0          test    rax,rax
+00007ffd`df3f3868 7431            je      AppearanceRuntimePlugin+0x17389b (00007ffd`df3f389b)
+00007ffd`df3f386a 488b0da7782c00  mov     rcx,qword ptr [AppearanceRuntimePlugin!Query+0x2a0a18 (00007ffd`df6bb118)]
+00007ffd`df3f3871 4885c9          test    rcx,rcx
+00007ffd`df3f3874 7425            je      AppearanceRuntimePlugin+0x17389b (00007ffd`df3f389b)
+00007ffd`df3f3876 83ff02          cmp     edi,2
+00007ffd`df3f3879 7509            jne     AppearanceRuntimePlugin+0x173884 (00007ffd`df3f3884)
+00007ffd`df3f387b 488b8080000000  mov     rax,qword ptr [rax+80h]
+00007ffd`df3f3882 eb0f            jmp     AppearanceRuntimePlugin+0x173893 (00007ffd`df3f3893)
+00007ffd`df3f3884 83ff01          cmp     edi,1
+00007ffd`df3f3887 7506            jne     AppearanceRuntimePlugin+0x17388f (00007ffd`df3f388f)
+00007ffd`df3f3889 488b4060        mov     rax,qword ptr [rax+60h]
+00007ffd`df3f388d eb04            jmp     AppearanceRuntimePlugin+0x173893 (00007ffd`df3f3893)
+00007ffd`df3f388f 488b4040        mov     rax,qword ptr [rax+40h]
+00007ffd`df3f3893 488d542470      lea     rdx,[rsp+70h]
+00007ffd`df3f3898 ffd0            call    rax
+00007ffd`df3f389a 90              nop
+00007ffd`df3f389b 488bce          mov     rcx,rsi
+00007ffd`df3f389e e842a41d00      call    AppearanceRuntimePlugin!Query+0x1b35e5 (00007ffd`df5cdce5)
+00007ffd`df3f38a3 488b8c2470080000 mov     rcx,qword ptr [rsp+870h]
+00007ffd`df3f38ab 4833cc          xor     rcx,rsp
+00007ffd`df3f38ae e89dbf1d00      call    AppearanceRuntimePlugin!Query+0x1b5150 (00007ffd`df5cf850)
+00007ffd`df3f38b3 4881c480080000  add     rsp,880h
+00007ffd`df3f38ba 415e            pop     r14
+00007ffd`df3f38bc 5f              pop     rdi
+00007ffd`df3f38bd 5e              pop     rsi
+00007ffd`df3f38be 5d              pop     rbp
+00007ffd`df3f38bf 5b              pop     rbx
+00007ffd`df3f38c0 c3              ret
+00007ffd`df3f38c1 c705f1fc2700feffff7f mov dword ptr [AppearanceRuntimePlugin!Query+0x258ebc (00007ffd`df6735bc)],7FFFFFFEh
+00007ffd`df3f38cb b906000000      mov     ecx,6
+00007ffd`df3f38d0 e828a41d00      call    AppearanceRuntimePlugin!Query+0x1b35fd (00007ffd`df5cdcfd)
+00007ffd`df3f38d5 cc              int     3
+00007ffd`df3f38d6 b905000000      mov     ecx,5
+00007ffd`df3f38db e81da41d00      call    AppearanceRuntimePlugin!Query+0x1b35fd (00007ffd`df5cdcfd)
+00007ffd`df3f38e0 cc              int     3
+00007ffd`df3f38e1 cc              int     3
+00007ffd`df3f38e2 cc              int     3
+00007ffd`df3f38e3 cc              int     3
+00007ffd`df3f38e4 cc              int     3
+00007ffd`df3f38e5 cc              int     3
+00007ffd`df3f38e6 cc              int     3
+00007ffd`df3f38e7 cc              int     3
+00007ffd`df3f38e8 cc              int     3
+00007ffd`df3f38e9 cc              int     3
+00007ffd`df3f38ea cc              int     3
+00007ffd`df3f38eb cc              int     3
+00007ffd`df3f38ec cc              int     3
+00007ffd`df3f38ed cc              int     3
+00007ffd`df3f38ee cc              int     3
+00007ffd`df3f38ef cc              int     3
+00007ffd`df3f38f0 48895c2420      mov     qword ptr [rsp+20h],rbx
+00007ffd`df3f38f5 55              push    rbp
+00007ffd`df3f38f6 56              push    rsi
+00007ffd`df3f38f7 57              push    rdi
+00007ffd`df3f38f8 4154            push    r12
+quit:
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'

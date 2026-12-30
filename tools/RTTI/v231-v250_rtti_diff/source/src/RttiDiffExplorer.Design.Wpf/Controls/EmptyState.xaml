@@ -1,0 +1,25 @@
+<UserControl x:Class="RttiDiffExplorer.Design.Wpf.Controls.EmptyState"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:automation="clr-namespace:System.Windows.Automation;assembly=PresentationCore"
+             MinWidth="240"
+             MinHeight="100"
+             Focusable="False"
+             automation:AutomationProperties.Name="Empty state">
+    <Border Padding="24"
+            Background="{DynamicResource Brush.Surface}"
+            BorderBrush="{DynamicResource Brush.Border}"
+            BorderThickness="1"
+            CornerRadius="{DynamicResource Radius.Card}">
+        <StackPanel HorizontalAlignment="Center">
+            <TextBlock HorizontalAlignment="Center"
+                       Text="{Binding Title, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                       Style="{DynamicResource Text.SectionTitle}" />
+            <TextBlock Margin="0,8,0,0"
+                       HorizontalAlignment="Center"
+                       Text="{Binding Message, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                       TextAlignment="Center"
+                       Style="{DynamicResource Text.Muted}" />
+        </StackPanel>
+    </Border>
+</UserControl>

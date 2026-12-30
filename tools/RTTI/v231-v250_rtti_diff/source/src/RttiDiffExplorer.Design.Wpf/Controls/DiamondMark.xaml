@@ -1,0 +1,24 @@
+<UserControl x:Class="RttiDiffExplorer.Design.Wpf.Controls.DiamondMark"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:automation="clr-namespace:System.Windows.Automation;assembly=PresentationCore"
+             Width="32"
+             Height="32"
+             MinWidth="28"
+             MinHeight="28"
+             Focusable="False"
+             automation:AutomationProperties.Name="RTTI Diff Explorer">
+    <Grid>
+        <Border Width="16"
+                Height="16"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Background="{DynamicResource Brush.Focus}"
+                CornerRadius="2"
+                RenderTransformOrigin="0.5,0.5">
+            <Border.RenderTransform>
+                <RotateTransform Angle="45" />
+            </Border.RenderTransform>
+        </Border>
+    </Grid>
+</UserControl>

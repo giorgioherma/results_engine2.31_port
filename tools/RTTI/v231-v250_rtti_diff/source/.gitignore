@@ -1,0 +1,12 @@
+.worktrees/
+.superpowers/
+**/bin/
+**/obj/
+artifacts/
+dist/
+TestResults/
+coverage/
+*.coverage
+*.user
+*.suo
+.vs/

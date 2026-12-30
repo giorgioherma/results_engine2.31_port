@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dshadow.dev/schemas/rtti-dumper-alternative/manifest-v1.schema.json",
+  "title": "RTTI Dumper Alternative complete manifest",
+  "type": "object",
+  "required": ["schemaVersion", "product", "target", "run", "schemas", "counts", "formats", "warnings"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "product": {
+      "type": "object",
+      "required": ["name", "version"],
+      "properties": {
+        "name": { "const": "RTTI Dumper Alternative" },
+        "version": { "const": "1.0.0" }
+      },
+      "additionalProperties": true
+    },
+    "target": {
+      "type": "object",
+      "required": ["id", "gameVersion", "red4extVersion", "sdkCommit"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "gameVersion": { "type": "string", "minLength": 1 },
+        "red4extVersion": { "type": "string", "minLength": 1 },
+        "sdkCommit": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": true
+    },
+    "run": {
+      "type": "object",
+      "required": ["id", "startedUtc", "completedUtc", "durationMilliseconds", "profile", "prettyJson", "status"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "startedUtc": { "type": "string", "format": "date-time" },
+        "completedUtc": { "type": "string", "format": "date-time" },
+        "durationMilliseconds": { "type": "integer", "minimum": 0 },
+        "profile": { "enum": ["full", "explorer"] },
+        "prettyJson": { "type": "boolean" },
+        "status": { "const": "complete" }
+      },
+      "additionalProperties": true
+    },
+    "schemas": {
+      "type": "object",
+      "required": ["index"],
+      "properties": { "index": { "type": "integer", "const": 1 } },
+      "additionalProperties": true
+    },
+    "counts": {
+      "type": "object",
+      "required": ["classes", "enums", "bitfields", "globalFunctions", "classFunctions", "properties"],
+      "properties": {
+        "classes": { "type": "integer", "minimum": 0 },
+        "enums": { "type": "integer", "minimum": 0 },
+        "bitfields": { "type": "integer", "minimum": 0 },
+        "globalFunctions": { "type": "integer", "minimum": 0 },
+        "classFunctions": { "type": "integer", "minimum": 0 },
+        "properties": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": true
+    },
+    "formats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "status", "fileCount", "totalBytes"],
+        "properties": {
+          "id": { "enum": ["text", "json", "csharp", "nativedb-json", "cpp", "rtti-index"] },
+          "status": { "const": "complete" },
+          "fileCount": { "type": "integer", "minimum": 0 },
+          "totalBytes": { "type": "integer", "minimum": 0 }
+        },
+        "additionalProperties": true
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "message"],
+        "properties": {
+          "code": { "type": "string", "minLength": 1, "maxLength": 128 },
+          "message": { "type": "string", "minLength": 1, "maxLength": 256 }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

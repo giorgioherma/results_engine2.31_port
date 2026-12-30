@@ -1,0 +1,358 @@
+{
+    "schemaVersion":  1,
+    "releaseId":  "20261030-explorer-edition-r2",
+    "target":  "cp2077_2_31",
+    "gameVersion":  "2.31",
+    "source":  {
+                   "upstreamRepositoryUrl":  "https://github.com/wopss/RED4.RTTIDumper",
+                   "upstreamCommit":  "415af745120e104a6cadf44d1ce19f2117c48a19",
+                   "portCommit":  "34682495b8b0db1c83f2a698d49730d0980cf4b8"
+               },
+    "excludedGitlinks":  [
+                             {
+                                 "path":  "deps/json",
+                                 "commit":  "db78ac1d7716f56fc9f1b030b715f872f93964e4"
+                             },
+                             {
+                                 "path":  "deps/red4ext.sdk",
+                                 "commit":  "109b585a956b694b859ca9e75766543be60d2051"
+                             }
+                         ],
+    "files":  [
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/ProfilePromptVisual.hpp",
+                      "length":  881,
+                      "sha256":  "2981552C1F98FAE0D4A83A5E4BB179D2F218C46FF6F7E05A006C6DE4FDF26C19"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/ProfilePromptWin32.cpp",
+                      "length":  25620,
+                      "sha256":  "10E5BDB918B34897C6AF776B079AB0694F1B9F34C2A40F2BD9612AD6A24B9117"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/ProfilePromptModel.cpp",
+                      "length":  250,
+                      "sha256":  "253168AC94B116CFEB83968380BB1D88A2F57C3D8686933C4DF555F53692AF55"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/ProfilePromptVisual.cpp",
+                      "length":  1217,
+                      "sha256":  "BAC194931F604947819E135317F8A1F664EC26313975A691FEA0425D5B8A730F"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/RunSession.cpp",
+                      "length":  5945,
+                      "sha256":  "A92F9F2C5AAB2ED5E7464F9417639CBDA7BC5036A96E54588687AAF0B1DC8CEA"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/RunSession.hpp",
+                      "length":  833,
+                      "sha256":  "88874155E7DDFBDCC9EE7C5F1D066ABBE3D901B423D9B2DABDF56758C35ABE7C"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/ProfileSelection.cpp",
+                      "length":  761,
+                      "sha256":  "A9B2C2C24451E6E92D356845A61554C7F2657D7E037B566F7AB8B89E710A6AEF"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/ProfileSelection.hpp",
+                      "length":  589,
+                      "sha256":  "2691E75069F625A9C4022E0A1A58C314E0EA8756A879FCFDF844316E0D999A2C"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/GamePaths.hpp",
+                      "length":  229,
+                      "sha256":  "473289BC5172493D369A54BA9883FE172963A0D8C13B723E3057CEB87D88F5B3"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/IndexBuilder.cpp",
+                      "length":  4318,
+                      "sha256":  "FA3F583316F62E76646961E2E07E4CC84107ECEB5B63663C9997600933491EF2"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/DumpRunner.hpp",
+                      "length":  1151,
+                      "sha256":  "F7552A84275117214CCF9D63100E748FAD43DDB988B153A63E1DB169C7F00A4E"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/GamePaths.cpp",
+                      "length":  2105,
+                      "sha256":  "66879E5DB518BA9BE96AB6E4706C707143F0FD4465C10D36B94E4456758ED820"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/IndexWriter.hpp",
+                      "length":  801,
+                      "sha256":  "AC879CEBDCC8BAD9EA55D8F9AFA5882F16634FD623C5DB4F8A58544AD45F717D"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/ProfilePrompt.hpp",
+                      "length":  312,
+                      "sha256":  "29B55A7EDF48450E96CA7758D5061C52E3539A9B20CC52B085055977EB5FCDBC"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/IndexBuilder.hpp",
+                      "length":  308,
+                      "sha256":  "E6ECA006F26A5C608243BB67D1E1480777B5BFA8DEF6EDADC4B7D4652DD4CB38"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/IndexWriter.cpp",
+                      "length":  5780,
+                      "sha256":  "406DF2DB5D8683E163E23FEB7B1732873C0973EE1935DD265D8F55C0656B3AAF"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/RuntimeTarget.hpp",
+                      "length":  1358,
+                      "sha256":  "D44F5D24DEEFDF214CED42D3693136604B87ACEDDAA48F2B574C532ECCA6B670"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/TextWriter.hpp",
+                      "length":  625,
+                      "sha256":  "FFBC31D099F199D8CAFCD73C9274912A6A9E22F9E42C9F3C21B48F82AEE0A3E3"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/WolvenKitWriter.cpp",
+                      "length":  21124,
+                      "sha256":  "45DF76E871A8106BDE1287A8624A5B70C0CD1584CE2DDCBB58C02F018D191C1A"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/NativeDBJsonWriter.hpp",
+                      "length":  3114,
+                      "sha256":  "A2FB9CDBA44D6476770508214668CA2DD5E2D2B0735FA96F2B26B8D825B4780D"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/TextWriter.cpp",
+                      "length":  7261,
+                      "sha256":  "7B0A06F8B0B90694B2F8DC30460381EC6D1F10C9AEE72F40CB41A5A6EEF4BD8C"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/tests/premake5.lua",
+                      "length":  1992,
+                      "sha256":  "E5DD9BE9F3635C79E0D593C44E0BCDD0933513C4C9A06D0C909B5B3F3D947AC1"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/tests/run-alternative-contract-tests.ps1",
+                      "length":  2034,
+                      "sha256":  "FC8DDEFF56BEFC16F1E53289DB0C73B096392454D93D8CC75394ABFD1F20A147"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/WolvenKitWriter.hpp",
+                      "length":  1468,
+                      "sha256":  "D7F7B508225AE9F72425E52B0CC398B1ACBFF92E0C69A8419C2719B4D24ADACE"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/tests/AlternativeContractTests.cpp",
+                      "length":  44670,
+                      "sha256":  "EDCBFD7D3260FEFF7B9DEB209C630DA1CF6B5E862100861564A4F5D84170EAC1"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/CheckedFile.cpp",
+                      "length":  787,
+                      "sha256":  "45D1E8DD0A47D193C8CD440FB8D97B1BF935CB6811EE6B0D9D28187D76693831"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/CheckedFile.hpp",
+                      "length":  203,
+                      "sha256":  "39F5BE60969EED8DC01D7B7909E0957B5DA8D64B531010EFDAF11B85F1A30949"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/WriterPlan.cpp",
+                      "length":  686,
+                      "sha256":  "58DF82BEC33A542B314880E8B3678931B1951436A3ADFA815B5A0FF74A9D0D08"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/WriterPlan.hpp",
+                      "length":  370,
+                      "sha256":  "3879541532295C0BFA399F1D851707AA6BA81FF70C261538DADDB6511C97644A"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/JsonWriter.hpp",
+                      "length":  612,
+                      "sha256":  "4D581041D4E09EB0075BE74B56D115A1B712E7893EA3728188D528B4C9391A57"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/NativeDBJsonWriter.cpp",
+                      "length":  15451,
+                      "sha256":  "1EF27CEFA582845BFCF9999B3490A7E94E19D1A73DE06A2F1B0FE0E15B039834"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/IWriter.hpp",
+                      "length":  349,
+                      "sha256":  "0514B20A335C3D128FDFDD3C3C0BC687A863B53B68C0F21DCCD87C3FD346894E"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Writers/JsonWriter.cpp",
+                      "length":  6288,
+                      "sha256":  "696D1DFC57475C69B3F2AC8DCAC4F756650442482FDF679EE462908985C9169D"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/DumpRunner.cpp",
+                      "length":  6740,
+                      "sha256":  "4A5135EDEB33327098D61C03963351E5286DE79C9A160C1856751E59379B5604"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/contracts/complete.schema.json",
+                      "length":  540,
+                      "sha256":  "967A36405E47302A49D60759F4218627FAFDEEA30DFA58ED48FE8CE7F7A03B32"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/contracts/config.schema.json",
+                      "length":  671,
+                      "sha256":  "228F5B5175AE5E8F107E5CB6DFB7B36DD6505F2F8F73C7BE0E92FF26AC3E4BDF"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/README.md",
+                      "length":  1240,
+                      "sha256":  "F73D3EE9800BB948AF8C4B6788246541EF7448F2E1BE524FEA9B689F77966EB0"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/.github/workflows/build.yml",
+                      "length":  1198,
+                      "sha256":  "267E50D31131B806D293A43CF0A134335E7689074B4478D2A7E7352882C7CADC"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/premake/generate_project.bat",
+                      "length":  23,
+                      "sha256":  "88109A0426C0FC4163D6700E4763870337F7D5A1BF69320D44A6442B794E194F"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/premake/generate_project_for_vs2019.bat",
+                      "length":  23,
+                      "sha256":  "25F2AC3A74A187B3F5DC46B16D167C2472CF114DAA52B01015AC70CD82339E5E"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/contracts/index.schema.json",
+                      "length":  1963,
+                      "sha256":  "289CF8A45DAF255982C25515E4061FBAD55EA900B06840B27C7B4AE14A1AA1BF"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/contracts/manifest.schema.json",
+                      "length":  3340,
+                      "sha256":  "BF22B7C459B2FB732E635A0A01BE61D2E8B12CA8040818383192E8AA45ACD8DB"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/.gitattributes",
+                      "length":  66,
+                      "sha256":  "1A1DBE176BC233B499D35A57DB7513F2941C99AB9759F177830C9149BE99005B"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/.gitignore",
+                      "length":  6275,
+                      "sha256":  "C5042C16D9FDB61428A800128A959DF72B8B1AAC386B66D9D24C9072304A5A47"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/.clang-format",
+                      "length":  819,
+                      "sha256":  "B212A8A9E3D51C19083CA251760D8DFDD6EE9856C46B566915C5A1AD4D1B929A"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/.editorconfig",
+                      "length":  199,
+                      "sha256":  "8484EF310665DEF22AC368B21AB7023DCB14FB45522E978AA82EC69BAECEC102"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/LICENSE.md",
+                      "length":  1080,
+                      "sha256":  "3A443087A723C6E69A85EB464601ED69F3EDB9E19372C65BCA95065E9188BBA8"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/NEXUS-SOURCE-README.md",
+                      "length":  816,
+                      "sha256":  "BCCB32C3F0EDCEDC2999E17475366AF93EC14956CE083EBEABE45AE8228C0707"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/.gitmodules",
+                      "length":  190,
+                      "sha256":  "566CB2E5DB463F30E43630BEBF83C58EA7470DB8D81870AFA9E54E226255773F"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/BUILD-TARGET.md",
+                      "length":  419,
+                      "sha256":  "7A638E2F4D65A824C98E7F1510A4E579F68AE28196668A54E5E52F917A166CBB"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/premake/premake5.lua",
+                      "length":  2283,
+                      "sha256":  "C16B957FEC3D8027CD4DDB05FD62072B495E1554735D722D0753BCE2CCEF236B"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Utils.cpp",
+                      "length":  369,
+                      "sha256":  "77DABAA7337DFF929A46AD4D22B92ACB3C1813D00BFF34A7FD5A7A9AF610BF9E"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Utils.hpp",
+                      "length":  70,
+                      "sha256":  "5E8A56CD8CBBA2879837546B75DF57E7C03CB3D9FF382FF0F9DDA4EF4180784E"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/SuspendThreads.hpp",
+                      "length":  394,
+                      "sha256":  "E49012D6F176D7A87241271EF092457D3BFF021A5431D7D00E3263C596E5721B"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Types.hpp",
+                      "length":  827,
+                      "sha256":  "1BBB98BEF0752854989692DEB3288A4E5A8C4D8995343412182F073B5B691304"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/Contracts.cpp",
+                      "length":  7865,
+                      "sha256":  "CBF9E3D6B428B2579936DAE7E9BFA8928456F094A81AC52D803E8D7A04BE6BD0"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/Contracts.hpp",
+                      "length":  2152,
+                      "sha256":  "B538CD16ED46A67B80290468A0B5B55F257F60629FD144B7F82D5BD25BF17EF9"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/Config.cpp",
+                      "length":  5176,
+                      "sha256":  "405159085765F8262E934C4FF7C91161A27DDC97DA52F123D9D396755CBC7A74"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Alternative/Config.hpp",
+                      "length":  720,
+                      "sha256":  "85380DCDD1DA54FEA92D92AD034F77B63882CFA8F69F70E2BF5852BE5A18881E"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Dumper.hpp",
+                      "length":  457,
+                      "sha256":  "A1A04D040C33C30039AC7F947DB78F0C48DD9389656F484885CC0A581588DAB9"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Main.cpp",
+                      "length":  3860,
+                      "sha256":  "5B3379076D0147EC329E8F827465CC69CD93B7AF09D1C124A7B9D48D96102863"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/premake/extensions/paths.lua",
+                      "length":  566,
+                      "sha256":  "69ADB570CDCC573E07786B0927099F521A812AA51749840A765A62613107D6FD"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/Dumper.cpp",
+                      "length":  5632,
+                      "sha256":  "CDBFB10E598B1FCBAD33D9EC77DBEF096D855BABA09C17868D7693BD156F0099"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/stdafx.hpp",
+                      "length":  243,
+                      "sha256":  "D5E161356E1F22DE9B7B4803F2C1B73D33287C64FA6D3FBD3CC5BDEE7F19CFF8"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/SuspendThreads.cpp",
+                      "length":  1289,
+                      "sha256":  "CCBDBE3B044C6596717AFEBBCA601BF1BDBC0AEB1016EACBE24212ED4DA96D91"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/premake5.lua",
+                      "length":  371,
+                      "sha256":  "9D4492D72053A4A21D309BC344333A1900A0629FF994FBC44BA71CC33F7EABA9"
+                  },
+                  {
+                      "path":  "RTTI-Dumper-Explorer-Edition-source/src/stdafx.cpp",
+                      "length":  22,
+                      "sha256":  "BED0366C3E862D48433DA585151476BD3E06E9AE11BE6C7BD15996F6CEB11683"
+                  }
+              ]
+}

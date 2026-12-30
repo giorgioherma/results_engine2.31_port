@@ -1,0 +1,144 @@
+<Window x:Class="RttiDiffExplorer.Desktop.Wpf.Dialogs.ReportRemovalConfirmationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:automation="clr-namespace:System.Windows.Automation;assembly=PresentationCore"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Title="Remove report"
+        Icon="/RTTIDiffExplorer;component/Assets/RTTIDiffExplorer.ico"
+        Width="680"
+        Height="460"
+        MinWidth="580"
+        MinHeight="400"
+        MaxWidth="840"
+        MaxHeight="600"
+        ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        Style="{DynamicResource Window.Chrome}"
+        automation:AutomationProperties.Name="Remove report confirmation">
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="54"
+                            CornerRadius="0"
+                            GlassFrameThickness="0"
+                            ResizeBorderThickness="8"
+                            UseAeroCaptionButtons="False" />
+    </shell:WindowChrome.WindowChrome>
+    <Window.InputBindings>
+        <KeyBinding Key="Escape" Command="{x:Static ApplicationCommands.Close}" />
+    </Window.InputBindings>
+    <Window.CommandBindings>
+        <CommandBinding Command="{x:Static ApplicationCommands.Close}" Executed="CancelExecuted" />
+    </Window.CommandBindings>
+
+    <Border Background="{DynamicResource Brush.Background}"
+            BorderBrush="{DynamicResource Brush.Border}"
+            BorderThickness="1"
+            CornerRadius="{DynamicResource Radius.Window}">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="54" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Grid x:Name="TitleBar"
+                  Background="{DynamicResource Brush.Navigation}"
+                  MouseLeftButtonDown="TitleBarMouseLeftButtonDown"
+                  shell:WindowChrome.IsHitTestVisibleInChrome="False">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="54" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Margin="20,0,0,0"
+                            VerticalAlignment="Center"
+                            Orientation="Horizontal">
+                    <TextBlock Margin="0,0,10,0"
+                               VerticalAlignment="Center"
+                               FontSize="18"
+                               Foreground="{DynamicResource Brush.Focus}"
+                               Text="&#x25C6;" />
+                    <TextBlock VerticalAlignment="Center"
+                               FontSize="15"
+                               FontWeight="SemiBold"
+                               Foreground="{DynamicResource Brush.Text}"
+                               Text="Remove report" />
+                </StackPanel>
+                <Button Grid.Column="1"
+                        Command="{x:Static ApplicationCommands.Close}"
+                        Content="&#x00D7;"
+                        Style="{DynamicResource Button.Caption}"
+                        ToolTip="Cancel"
+                        automation:AutomationProperties.Name="Cancel report removal"
+                        shell:WindowChrome.IsHitTestVisibleInChrome="True" />
+            </Grid>
+
+            <Grid Grid.Row="1" Margin="30,26,30,28">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="14" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="12" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="16" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <TextBlock FontSize="20"
+                           FontWeight="SemiBold"
+                           Foreground="{DynamicResource Brush.Text}"
+                           Text="Move this report to the Recycle Bin?" />
+
+                <TextBlock x:Name="ReportNameText"
+                           Grid.Row="2"
+                           FontSize="15"
+                           FontWeight="SemiBold"
+                           Foreground="{DynamicResource Brush.Focus}"
+                           TextWrapping="Wrap" />
+
+                <Border Grid.Row="4"
+                        Padding="14,11"
+                        Background="{DynamicResource Brush.Surface}"
+                        BorderBrush="{DynamicResource Brush.Border}"
+                        BorderThickness="1"
+                        CornerRadius="{DynamicResource Radius.Control}">
+                    <TextBox x:Name="ReportPathTextBox"
+                             IsReadOnly="True"
+                             Background="Transparent"
+                             BorderThickness="0"
+                             FontFamily="{DynamicResource Font.Mono}"
+                             FontSize="12"
+                             Foreground="{DynamicResource Brush.TextMuted}"
+                             HorizontalScrollBarVisibility="Disabled"
+                             TextWrapping="Wrap"
+                             VerticalScrollBarVisibility="Auto"
+                             automation:AutomationProperties.Name="Report folder path" />
+                </Border>
+
+                <TextBlock Grid.Row="6"
+                           Foreground="{DynamicResource Brush.TextMuted}"
+                           Text="The complete report folder will be moved to the Windows Recycle Bin. You can restore it from there if needed."
+                           TextWrapping="Wrap" />
+
+                <StackPanel Grid.Row="8"
+                            HorizontalAlignment="Right"
+                            Orientation="Horizontal">
+                    <Button x:Name="CancelButton"
+                            Width="112"
+                            Margin="0,0,12,0"
+                            Click="CancelClicked"
+                            Content="Cancel"
+                            IsCancel="True"
+                            Style="{DynamicResource Button.Ghost}"
+                            automation:AutomationProperties.Name="Cancel report removal" />
+                    <Button x:Name="ConfirmButton"
+                            MinWidth="190"
+                            Click="ConfirmClicked"
+                            Content="Move to Recycle Bin"
+                            IsDefault="False"
+                            Style="{DynamicResource Button.Destructive}"
+                            automation:AutomationProperties.Name="Move report to Recycle Bin" />
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

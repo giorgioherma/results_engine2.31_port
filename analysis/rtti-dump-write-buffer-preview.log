@@ -1,0 +1,88 @@
+Opened log file 'D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE\analysis\rtti-dump-write-buffer-preview.log'
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+   EnableRedirectToChakraJsProvider : false
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.015 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 30
+
+Microsoft (R) Windows Debugger Version 10.0.28000.1839 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE\analysis\Cyberpunk2077.DMP]
+User Mini Dump File with Full Memory : Only application data is available
+
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+OK                                             C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
+Symbol search path is: C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
+Executable search path is: 
+Windows 10 Version 26300 MP (24 procs) Free x64
+Product: WinNt, suite: SingleUserTS
+Edition build lab: 26100.1.amd64fre.ge_release.240331-1435
+Debug session time: Wed Dec 30 17:42:29.000 2026 (UTC + 1:00)
+System Uptime: 3 days 8:32:52.624
+Process Uptime: 0 days 0:45:44.000
+.NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'
+...............................................................
+................................................................
+.......................................................
+Loading unloaded module list
+.......................
+For analysis of this file, run !analyze -v
+ntdll!ZwWaitForAlertByThreadId+0x14:
+00007ffe`8423a064 c3              ret
+0:000> ~93s; db 0x2d00d62e000 L80; da 0x2d00d62e000 L80; q
+ntdll!NtWriteFile+0x14:
+00007ffe`842364f4 c3              ret
+000002d0`0d62e000  5b 32 30 32 36 2d 31 32-2d 33 30 20 31 36 3a 35  [2026-12-30 16:5
+000002d0`0d62e010  38 3a 31 31 2e 37 32 33-5d 20 5b 69 6e 66 6f 20  8:11.723] [info 
+000002d0`0d62e020  20 20 20 5d 20 5b 20 35-34 37 35 32 5d 20 5b 41     ] [ 54752] [A
+000002d0`0d62e030  70 70 65 61 72 61 6e 63-65 52 75 6e 74 69 6d 65  ppearanceRuntime
+000002d0`0d62e040  50 6c 75 67 69 6e 5d 20-5b 4d 6f 75 6e 74 73 5d  Plugin] [Mounts]
+000002d0`0d62e050  20 20 20 48 31 30 41 70-61 72 74 6d 65 6e 74 42     H10ApartmentB
+000002d0`0d62e060  69 6c 6c 62 6f 61 72 64-73 2e 61 72 63 68 69 76  illboards.archiv
+000002d0`0d62e070  65 20 28 38 31 39 32 20-62 79 74 65 73 29 0d 0a  e (8192 bytes)..
+000002d0`0d62e000  "[2026-12-30 16:58:11.723] [info "
+000002d0`0d62e020  "   ] [ 54752] [AppearanceRuntime"
+000002d0`0d62e040  "Plugin] [Mounts]   H10ApartmentB"
+000002d0`0d62e060  "illboards.archive (8192 bytes).."
+quit:
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'

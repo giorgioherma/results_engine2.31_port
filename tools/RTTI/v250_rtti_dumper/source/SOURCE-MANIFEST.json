@@ -1,0 +1,193 @@
+{
+    "schemaVersion":  1,
+    "releaseId":  "20261027-r1",
+    "target":  "cp2077_2_50",
+    "gameVersion":  "2.5",
+    "source":  {
+                   "upstreamRepositoryUrl":  "https://github.com/wopss/RED4.RTTIDumper",
+                   "upstreamCommit":  "415af745120e104a6cadf44d1ce19f2117c48a19",
+                   "portCommit":  "0685479739a2239565f507f4f579ab19bd5f96ed"
+               },
+    "excludedGitlinks":  [
+                             {
+                                 "path":  "deps/json",
+                                 "commit":  "db78ac1d7716f56fc9f1b030b715f872f93964e4"
+                             },
+                             {
+                                 "path":  "deps/red4ext.sdk",
+                                 "commit":  "109b585a956b694b859ca9e75766543be60d2051"
+                             }
+                         ],
+    "files":  [
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Types.hpp",
+                      "length":  827,
+                      "sha256":  "1BBB98BEF0752854989692DEB3288A4E5A8C4D8995343412182F073B5B691304"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/SuspendThreads.hpp",
+                      "length":  394,
+                      "sha256":  "E49012D6F176D7A87241271EF092457D3BFF021A5431D7D00E3263C596E5721B"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Utils.hpp",
+                      "length":  70,
+                      "sha256":  "5E8A56CD8CBBA2879837546B75DF57E7C03CB3D9FF382FF0F9DDA4EF4180784E"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Utils.cpp",
+                      "length":  369,
+                      "sha256":  "77DABAA7337DFF929A46AD4D22B92ACB3C1813D00BFF34A7FD5A7A9AF610BF9E"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/stdafx.cpp",
+                      "length":  22,
+                      "sha256":  "BED0366C3E862D48433DA585151476BD3E06E9AE11BE6C7BD15996F6CEB11683"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/premake5.lua",
+                      "length":  363,
+                      "sha256":  "6122E5346BEC63C4D38BB00EAFE4DCADDE11DD456DB85E6C8855640CBFEBBFCE"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/SuspendThreads.cpp",
+                      "length":  1289,
+                      "sha256":  "CCBDBE3B044C6596717AFEBBCA601BF1BDBC0AEB1016EACBE24212ED4DA96D91"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/stdafx.hpp",
+                      "length":  243,
+                      "sha256":  "D5E161356E1F22DE9B7B4803F2C1B73D33287C64FA6D3FBD3CC5BDEE7F19CFF8"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/IWriter.hpp",
+                      "length":  349,
+                      "sha256":  "0514B20A335C3D128FDFDD3C3C0BC687A863B53B68C0F21DCCD87C3FD346894E"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/TextWriter.hpp",
+                      "length":  625,
+                      "sha256":  "FFBC31D099F199D8CAFCD73C9274912A6A9E22F9E42C9F3C21B48F82AEE0A3E3"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/TextWriter.cpp",
+                      "length":  7002,
+                      "sha256":  "F554AA275C33AD6C88F068F4D384B35E010FB30C99FDA1349A96178786835014"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/WolvenKitWriter.hpp",
+                      "length":  1371,
+                      "sha256":  "9AFC45914A57D9CE46BDD65D5910BA730D1CF91CBE91013F58EDEE46E48A2828"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/WolvenKitWriter.cpp",
+                      "length":  20751,
+                      "sha256":  "FE11CE240B2AE42EEF6D2468C22B85FEF29E1FFF7580BBEC4FBA8C257E3AF33C"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/JsonWriter.hpp",
+                      "length":  612,
+                      "sha256":  "4D581041D4E09EB0075BE74B56D115A1B712E7893EA3728188D528B4C9391A57"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/JsonWriter.cpp",
+                      "length":  6029,
+                      "sha256":  "BC7725F2ED07EA14B68E13F7492A3192B64494501D7227093CBC2C3E6BCD8859"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/NativeDBJsonWriter.hpp",
+                      "length":  3114,
+                      "sha256":  "A2FB9CDBA44D6476770508214668CA2DD5E2D2B0735FA96F2B26B8D825B4780D"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Writers/NativeDBJsonWriter.cpp",
+                      "length":  15076,
+                      "sha256":  "046F837056573AF22F9E1BE01C7518EDC413853190401FD6CC48EABC093794A3"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/BUILD-TARGET.md",
+                      "length":  1055,
+                      "sha256":  "F859A125EA5158843CEA573A5B26FAE502A56E08EAE81321FB05F15445A2C11A"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/.gitmodules",
+                      "length":  190,
+                      "sha256":  "566CB2E5DB463F30E43630BEBF83C58EA7470DB8D81870AFA9E54E226255773F"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/NEXUS-SOURCE-README.md",
+                      "length":  812,
+                      "sha256":  "F965BFF59D8B2EC13838B2DE9142CED1ED8C0665703C8F6B6D0BFF7917D5EBCC"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/LICENSE.md",
+                      "length":  1080,
+                      "sha256":  "3A443087A723C6E69A85EB464601ED69F3EDB9E19372C65BCA95065E9188BBA8"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/.editorconfig",
+                      "length":  199,
+                      "sha256":  "8484EF310665DEF22AC368B21AB7023DCB14FB45522E978AA82EC69BAECEC102"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/.clang-format",
+                      "length":  819,
+                      "sha256":  "B212A8A9E3D51C19083CA251760D8DFDD6EE9856C46B566915C5A1AD4D1B929A"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/.gitignore",
+                      "length":  6275,
+                      "sha256":  "C5042C16D9FDB61428A800128A959DF72B8B1AAC386B66D9D24C9072304A5A47"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/.gitattributes",
+                      "length":  66,
+                      "sha256":  "1A1DBE176BC233B499D35A57DB7513F2941C99AB9759F177830C9149BE99005B"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/README.md",
+                      "length":  724,
+                      "sha256":  "5C9A6965E7292B147A0036BA2BE8266283FB55B1D41BE11A5F36163D7D887BA2"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Dumper.cpp",
+                      "length":  5632,
+                      "sha256":  "CDBFB10E598B1FCBAD33D9EC77DBEF096D855BABA09C17868D7693BD156F0099"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/premake/extensions/paths.lua",
+                      "length":  502,
+                      "sha256":  "900BE8F5BCD94379562ADCEA8DEB3218C984B59DA9441711D33A74F824369C2B"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Main.cpp",
+                      "length":  2642,
+                      "sha256":  "E06F75FBAB9F4DFBA9B5CB3671E7BBB921087285739314C45554AE69C753B0A9"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/src/Dumper.hpp",
+                      "length":  457,
+                      "sha256":  "A1A04D040C33C30039AC7F947DB78F0C48DD9389656F484885CC0A581588DAB9"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/premake/generate_project.bat",
+                      "length":  23,
+                      "sha256":  "88109A0426C0FC4163D6700E4763870337F7D5A1BF69320D44A6442B794E194F"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/.github/workflows/build.yml",
+                      "length":  1198,
+                      "sha256":  "267E50D31131B806D293A43CF0A134335E7689074B4478D2A7E7352882C7CADC"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/premake/premake5.lua",
+                      "length":  1659,
+                      "sha256":  "2B4F8E388600450322FC136C9D3C8F7911C58E1B7C7B9A886E153CF332BDA0F3"
+                  },
+                  {
+                      "path":  "RED4.RTTIDumper-source/premake/generate_project_for_vs2019.bat",
+                      "length":  23,
+                      "sha256":  "25F2AC3A74A187B3F5DC46B16D167C2472CF114DAA52B01015AC70CD82339E5E"
+                  }
+              ]
+}

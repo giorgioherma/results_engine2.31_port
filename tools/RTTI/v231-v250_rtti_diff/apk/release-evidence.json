@@ -1,0 +1,37 @@
+{
+    "schemaVersion":  "1.0",
+    "tool":  {
+                 "name":  "RTTI Diff Explorer",
+                 "version":  "1.0.0"
+             },
+    "publish":  {
+                    "rid":  "win-x64",
+                    "targetFramework":  "net8.0-windows",
+                    "selfContained":  true,
+                    "singleFile":  true,
+                    "trimmed":  false
+                },
+    "projectLicense":  {
+                           "path":  "LICENSE",
+                           "sha256":  "9c378f74423d2f47aa5e018d0b596a820fbf9c2ba7a8340dcb5beca29b3b18f6"
+                       },
+    "dotnetNotices":  [
+                          {
+                              "path":  "licenses/dotnet/LICENSE.txt",
+                              "source":  "dotnet-installation/LICENSE.txt",
+                              "sha256":  "7f6839a61ce892b79c6549e2dc5a81fdbd240a0b260f8881216b45b7fda8b45d"
+                          },
+                          {
+                              "path":  "licenses/dotnet/ThirdPartyNotices.txt",
+                              "source":  "dotnet-installation/ThirdPartyNotices.txt",
+                              "sha256":  "e8ddd95ac905467e4e519b446ca023fa00c31732bebd9b66e65101c712092ee7"
+                          }
+                      ],
+    "mcpSdk":  {
+                   "package":  "ModelContextProtocol",
+                   "version":  "2.3.0",
+                   "license":  "Apache-2.0",
+                   "licensePath":  "licenses/mcp/Apache-2.0.txt",
+                   "sha256":  "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+               }
+}

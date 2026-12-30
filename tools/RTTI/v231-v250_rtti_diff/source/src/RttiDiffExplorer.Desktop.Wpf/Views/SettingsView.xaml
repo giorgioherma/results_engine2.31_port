@@ -1,0 +1,80 @@
+<UserControl x:Class="RttiDiffExplorer.Desktop.Wpf.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:automation="clr-namespace:System.Windows.Automation;assembly=PresentationCore"
+             HorizontalContentAlignment="Stretch"
+             VerticalContentAlignment="Stretch">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="18" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="14" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <TextBlock Style="{DynamicResource Text.PageTitle}" Text="Settings" />
+            <TextBlock Margin="0,6,0,0" Style="{DynamicResource Text.Muted}" Text="Allowed roots and bounded application preferences" />
+        </StackPanel>
+        <Border Grid.Row="2" Padding="18" Background="{DynamicResource Brush.Surface}" BorderBrush="{DynamicResource Brush.Border}" BorderThickness="1" CornerRadius="{DynamicResource Radius.Card}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" /><RowDefinition Height="8" />
+                    <RowDefinition Height="Auto" /><RowDefinition Height="16" />
+                    <RowDefinition Height="Auto" /><RowDefinition Height="8" />
+                    <RowDefinition Height="Auto" /><RowDefinition Height="12" />
+                    <RowDefinition Height="*" /><RowDefinition Height="12" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <TextBlock Style="{DynamicResource Text.SectionTitle}" Text="Dump library" />
+                <Border Grid.Row="2" Padding="14" Background="{DynamicResource Brush.SurfaceRaised}" BorderBrush="{DynamicResource Brush.Border}" BorderThickness="1" CornerRadius="{DynamicResource Radius.Control}">
+                    <Grid>
+                        <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="8" /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
+                        <TextBlock Text="{Binding EffectiveDumpsRoot}" TextTrimming="CharacterEllipsis" ToolTip="{Binding EffectiveDumpsRoot}" />
+                        <StackPanel Grid.Row="2" Orientation="Horizontal">
+                            <Button x:Name="ChangeDumpsRootButton" Margin="0,0,10,0" Command="{Binding ChangeDumpsRootCommand}" Content="Change folder…" Style="{DynamicResource Button.Primary}" />
+                            <Button x:Name="OpenDumpsRootButton" Margin="0,0,10,0" Command="{Binding OpenDumpsRootCommand}" Content="Open folder" Style="{DynamicResource Button.Secondary}" />
+                            <Button x:Name="ResetDumpsRootButton" Command="{Binding ResetDumpsRootCommand}" Content="Reset to default" Style="{DynamicResource Button.Ghost}" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+                <TextBlock Grid.Row="4" Style="{DynamicResource Text.SectionTitle}" Text="Allowed filesystem roots" />
+                <TextBlock Grid.Row="6"
+                           Foreground="{DynamicResource Brush.TextMuted}"
+                           Text="These folders and their descendants are readable by RTTI Diff Explorer and connected MCP clients. Only you can change access; files are never moved or edited."
+                           TextWrapping="Wrap" />
+                <ListView x:Name="RootsList"
+                          Grid.Row="8"
+                          ItemsSource="{Binding Roots}"
+                          SelectedItem="{Binding SelectedRoot}"
+                          Style="{DynamicResource Table.ListView}"
+                          ItemContainerStyle="{DynamicResource Table.ListViewItem}"
+                          VirtualizingPanel.IsVirtualizing="True"
+                          VirtualizingPanel.VirtualizationMode="Recycling"
+                          automation:AutomationProperties.Name="Allowed filesystem roots">
+                    <ListView.ItemTemplate>
+                        <DataTemplate>
+                            <Grid>
+                                <Grid.ColumnDefinitions><ColumnDefinition Width="100" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                                <TextBlock Foreground="{DynamicResource Brush.Focus}" Text="{Binding KindLabel}" />
+                                <TextBlock Grid.Column="1" Text="{Binding Path}" TextTrimming="CharacterEllipsis" ToolTip="{Binding Path}" />
+                            </Grid>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <StackPanel Grid.Row="10" Orientation="Horizontal">
+                    <Button x:Name="AddRootButton" Margin="0,0,10,0" Command="{Binding AddRootCommand}" Content="Add allowed folder…" Style="{DynamicResource Button.Secondary}" />
+                    <Button x:Name="RemoveRootButton" Command="{Binding RemoveRootCommand}" Content="Remove selected folder" Style="{DynamicResource Button.Ghost}" />
+                </StackPanel>
+            </Grid>
+        </Border>
+        <Grid Grid.Row="4">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+            <StackPanel>
+                <TextBlock Foreground="{DynamicResource Brush.TextMuted}" Text="{Binding Message}" />
+                <TextBlock Foreground="{DynamicResource Brush.Review}" Text="{Binding Warning}" />
+            </StackPanel>
+            <Button x:Name="ResetPreferencesButton" Grid.Column="1" Command="{Binding ResetCommand}" Content="Reset preferences" Style="{DynamicResource Button.Destructive}" />
+        </Grid>
+    </Grid>
+</UserControl>

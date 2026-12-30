@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dshadow.dev/schemas/rtti-diff-navigation-1.0.schema.json",
+  "title": "RTTI Diff Explorer navigation annotations 1.0",
+  "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "rulePackVersion", "changes"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "rulePackVersion": { "type": "string", "minLength": 1 },
+    "changes": {
+      "type": "array", "items": {
+        "type": "object", "additionalProperties": false, "required": ["changeId", "annotations"],
+        "properties": {
+          "changeId": { "type": "string", "minLength": 1 },
+          "annotations": {
+            "type": "array", "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["domainId", "confidence", "ruleId", "evidence"],
+              "properties": {
+                "domainId": { "type": "string", "minLength": 1 },
+                "confidence": { "enum": ["High", "Medium", "Low"] },
+                "ruleId": { "type": "string", "minLength": 1 },
+                "evidence": { "type": "array", "items": { "type": "string" } }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

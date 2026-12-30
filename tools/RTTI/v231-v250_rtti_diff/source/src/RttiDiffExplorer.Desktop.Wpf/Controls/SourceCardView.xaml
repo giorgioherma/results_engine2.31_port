@@ -1,0 +1,75 @@
+<UserControl x:Class="RttiDiffExplorer.Desktop.Wpf.Controls.SourceCardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:automation="clr-namespace:System.Windows.Automation;assembly=PresentationCore"
+             MinWidth="260"
+             MinHeight="190"
+             automation:AutomationProperties.Name="RTTI source">
+    <Border Padding="20"
+            Background="{DynamicResource Brush.Surface}"
+            BorderBrush="{DynamicResource Brush.Border}"
+            BorderThickness="1"
+            CornerRadius="{DynamicResource Radius.Card}">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <DockPanel>
+                <Border DockPanel.Dock="Right"
+                        Padding="8,3"
+                        Background="{DynamicResource Brush.SurfaceRaised}"
+                        CornerRadius="8">
+                    <TextBlock FontSize="11"
+                               Foreground="{DynamicResource Brush.Focus}"
+                               Text="{Binding State.Status, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+                </Border>
+                <TextBlock VerticalAlignment="Center"
+                           Style="{DynamicResource Text.SectionTitle}"
+                           Text="{Binding Title, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+            </DockPanel>
+
+            <TextBlock Grid.Row="1"
+                       Margin="0,14,0,4"
+                       FontSize="12"
+                       Foreground="{DynamicResource Brush.TextMuted}"
+                       Text="{Binding State.DeclaredLabel, RelativeSource={RelativeSource AncestorType=UserControl}, TargetNullValue=No declared label}"
+                       TextTrimming="CharacterEllipsis"
+                       ToolTip="{Binding State.DeclaredLabel, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+
+            <StackPanel Grid.Row="2" Margin="0,6,0,14">
+                <TextBlock MinHeight="36"
+                           Foreground="{DynamicResource Brush.Text}"
+                           Text="{Binding State.Path, RelativeSource={RelativeSource AncestorType=UserControl}, TargetNullValue=No source selected}"
+                           TextTrimming="CharacterEllipsis"
+                           TextWrapping="NoWrap"
+                           ToolTip="{Binding State.Path, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+                <TextBlock Margin="0,8,0,0"
+                           Foreground="{DynamicResource Brush.TextMuted}"
+                           Text="{Binding State.Diagnostic, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                           TextTrimming="CharacterEllipsis"
+                           ToolTip="{Binding State.Diagnostic, RelativeSource={RelativeSource AncestorType=UserControl}}" />
+            </StackPanel>
+
+            <Grid Grid.Row="3">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Button MinWidth="110"
+                        Command="{Binding BrowseCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                        Content="Browse..."
+                        Style="{DynamicResource Button.Secondary}"
+                        automation:AutomationProperties.Name="Browse RTTI source" />
+                <Button Grid.Column="1"
+                        Margin="10,0,0,0"
+                        Command="{Binding ClearCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                        Content="Clear"
+                        Style="{DynamicResource Button.Ghost}"
+                        automation:AutomationProperties.Name="Clear RTTI source" />
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

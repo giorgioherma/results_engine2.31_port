@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dshadow.dev/schemas/rtti-context-pack-1.0.schema.json",
+  "title": "RTTI Diff Explorer context pack 1.0",
+  "type": "object", "additionalProperties": false,
+  "required": ["schemaVersion", "reportSchemaVersion", "tool", "navigation", "limits", "sources", "selection", "changes", "truncation"],
+  "properties": {
+    "schemaVersion": { "const": "1.0" },
+    "reportSchemaVersion": { "const": "1.0" },
+    "tool": { "type": "object", "required": ["name", "version", "ruleSetVersion"] },
+    "navigation": { "type": "object", "required": ["schemaVersion", "rulePackVersion"] },
+    "limits": {
+      "type": "object", "additionalProperties": false,
+      "required": ["maxChanges", "maxFragmentBytes", "maxSerializedBytes"],
+      "properties": {
+        "maxChanges": { "type": "integer", "minimum": 1, "maximum": 100 },
+        "maxFragmentBytes": { "type": "integer", "minimum": 1, "maximum": 32768 },
+        "maxSerializedBytes": { "type": "integer", "minimum": 1, "maximum": 1048576 }
+      }
+    },
+    "sources": { "type": "object", "required": ["old", "new"] },
+    "selection": {
+      "type": "object", "additionalProperties": false, "required": ["requestedChangeIds", "changeCount"],
+      "properties": {
+        "requestedChangeIds": { "type": "array", "minItems": 1, "maxItems": 100, "items": { "type": "string", "minLength": 1 } },
+        "changeCount": { "type": "integer", "minimum": 1, "maximum": 100 }
+      }
+    },
+    "changes": {
+      "type": "array", "minItems": 1, "maxItems": 100,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["id", "entityPath", "entityKind", "changeKind", "severity", "confidence", "ruleCode", "rationale", "deltas", "relatedCandidates", "annotations", "fragments"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "entityPath": { "type": "string", "minLength": 1 },
+          "entityKind": { "type": "string" },
+          "changeKind": { "type": "string" },
+          "severity": { "type": "string" },
+          "confidence": { "type": "string" },
+          "ruleCode": { "type": "string" },
+          "rationale": { "type": "string" },
+          "deltas": { "type": "array" },
+          "relatedCandidates": { "type": "array", "items": { "type": "string" } },
+          "annotations": { "type": "array" },
+          "fragments": {
+            "type": "object", "additionalProperties": false, "required": ["old", "new"],
+            "properties": {
+              "old": { "type": "object", "required": ["available", "content", "originalBytes", "emittedBytes", "truncated", "reason"] },
+              "new": { "type": "object", "required": ["available", "content", "originalBytes", "emittedBytes", "truncated", "reason"] }
+            }
+          }
+        }
+      }
+    },
+    "truncation": {
+      "type": "object", "additionalProperties": false, "required": ["occurred", "fragmentCount"],
+      "properties": {
+        "occurred": { "type": "boolean" },
+        "fragmentCount": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

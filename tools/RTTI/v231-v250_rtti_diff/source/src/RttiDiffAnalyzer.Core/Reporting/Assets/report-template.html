@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'none'; connect-src 'none'; font-src 'none'">
+  <title>RTTI Diff Explorer Report</title>
+  <style>{{CSS}}</style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">REDengine API comparison</p>
+    <h1>RTTI Diff Explorer</h1>
+    <aside class="scope-note" role="note" aria-label="Compatibility scope">
+      <strong>Observable RTTI fields only.</strong>
+      <span>This report does not prove ABI, layout, behavioral, or runtime compatibility.</span>
+    </aside>
+  </header>
+  <main>
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
+      <div id="summary-cards" class="summary-cards" aria-label="Change summary"></div>
+    </section>
+    <section class="controls" aria-labelledby="filter-heading">
+      <h2 id="filter-heading" tabindex="-1">Search and filters</h2>
+      <label for="search">Search</label>
+      <input id="search" type="search" aria-label="Search changes" placeholder="Class, function, rule, value…">
+      <div class="filter-grid">
+        <div class="filter-field">
+          <span>Severity</span>
+          <div id="severity-filter" class="filter-options" role="group" aria-label="Filter by severity"></div>
+        </div>
+        <div class="filter-field">
+          <span>Category</span>
+          <div id="category-filter" class="filter-options" role="group" aria-label="Filter by category"></div>
+        </div>
+        <div class="filter-field">
+          <span>Change kind</span>
+          <div id="change-kind-filter" class="filter-options" role="group" aria-label="Filter by change kind"></div>
+        </div>
+        <div class="filter-field">
+          <span>Confidence</span>
+          <div id="confidence-filter" class="filter-options" role="group" aria-label="Filter by confidence"></div>
+        </div>
+        <div class="filter-field">
+          <span>Domain</span>
+          <div id="domain-filter" class="filter-options" role="group" aria-label="Filter by factual domain annotation"></div>
+        </div>
+      </div>
+      <div class="result-controls">
+        <div class="view-controls" role="group" aria-label="Report view">
+          <button id="view-grouped" type="button" aria-pressed="true">Grouped</button>
+          <button id="view-flat" type="button" aria-pressed="false">Flat</button>
+        </div>
+        <label class="sort-control" for="sort-order">Sort
+          <select id="sort-order">
+            <option value="severity">Severity</option>
+            <option value="entityPath">Entity path</option>
+            <option value="entityKind">Entity kind</option>
+            <option value="changeKind">Change kind</option>
+          </select>
+        </label>
+      </div>
+      <div class="filter-status">
+        <p id="result-count" aria-live="polite"></p>
+        <div class="filter-status-actions">
+          <span id="active-filter-count">No active filters</span>
+          <button id="clear-filters" type="button">Clear filters</button>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="changes-heading">
+      <h2 id="changes-heading" tabindex="-1">Changes</h2>
+      <div id="change-workspace" class="change-workspace">
+        <div class="results-panel">
+          <div id="change-groups" class="change-groups" aria-label="Grouped changes"></div>
+          <div id="change-table" class="table-wrap" hidden>
+            <table>
+              <thead><tr><th>Entity</th><th>Severity</th><th>Category</th><th>Change</th><th>Before</th><th>After</th><th>Rule</th></tr></thead>
+              <tbody id="change-rows"></tbody>
+            </table>
+          </div>
+        </div>
+        <aside id="entity-inspector" class="entity-inspector" aria-labelledby="inspector-heading" hidden>
+          <div class="inspector-header">
+            <div>
+              <p class="inspector-eyebrow">Selected item</p>
+              <h3 id="inspector-heading" tabindex="-1"></h3>
+            </div>
+            <button id="inspector-close" type="button" aria-label="Close selected item">Close</button>
+          </div>
+          <p id="inspector-selection-status" class="visually-hidden" aria-live="polite"></p>
+          <p id="inspector-canonical" class="inspector-canonical"></p>
+          <p id="inspector-source" class="inspector-source"></p>
+          <p id="inspector-summary"></p>
+          <dl id="inspector-facts" class="inspector-facts"></dl>
+          <section aria-labelledby="inspector-deltas-heading">
+            <h4 id="inspector-deltas-heading">Changed fields</h4>
+            <div id="inspector-deltas" class="inspector-deltas"></div>
+          </section>
+          <section id="inspector-related-section" aria-labelledby="inspector-related-heading" hidden>
+            <h4 id="inspector-related-heading">Related candidates</h4>
+            <ul id="inspector-related"></ul>
+          </section>
+          <div id="inspector-actions" class="inspector-actions" aria-label="Copy selected item">
+            <button id="inspector-previous" type="button">Previous change</button>
+            <button id="inspector-next" type="button">Next change</button>
+            <button type="button" data-copy="entity">Copy entity path</button>
+            <button type="button" data-copy="signature">Copy signature</button>
+            <button type="button" data-copy="link">Copy report link</button>
+          </div>
+          <div id="copy-fallback" class="copy-fallback-panel" hidden>
+            <label for="copy-fallback-value">Copy manually</label>
+            <input id="copy-fallback-value" type="text" readonly>
+          </div>
+          <p id="inspector-copy-feedback" class="copy-feedback" aria-live="polite"></p>
+        </aside>
+      </div>
+      <button id="back-to-filters" class="back-to-filters" type="button">Back to filters</button>
+    </section>
+  </main>
+  <script id="report-data" type="application/json">{{DATA}}</script>
+  <script type="module">{{JS}}</script>
+</body>
+</html>

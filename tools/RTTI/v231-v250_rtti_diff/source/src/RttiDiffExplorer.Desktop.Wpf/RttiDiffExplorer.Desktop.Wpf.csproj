@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>RttiDiffExplorer.Desktop.Wpf</RootNamespace>
+    <AssemblyName>RTTIDiffExplorer</AssemblyName>
+    <StartupObject>RttiDiffExplorer.Desktop.Wpf.Program</StartupObject>
+    <ApplicationIcon>Assets\RTTIDiffExplorer.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RttiDiffAnalyzer.Core\RttiDiffAnalyzer.Core.csproj" />
+    <ProjectReference Include="..\RttiDiffAnalyzer.Application\RttiDiffAnalyzer.Application.csproj" />
+    <ProjectReference Include="..\RttiDiffExplorer.Design.Wpf\RttiDiffExplorer.Design.Wpf.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\RTTIDiffExplorer.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="RttiDiffExplorer.Wpf.Tests" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,176 @@
+<Window x:Class="RttiDiffExplorer.Desktop.Wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:automation="clr-namespace:System.Windows.Automation;assembly=PresentationCore"
+        xmlns:design="clr-namespace:RttiDiffExplorer.Design.Wpf.Controls;assembly=RttiDiffExplorer.Design.Wpf"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Title="RTTI Diff Explorer"
+        Icon="/RTTIDiffExplorer;component/Assets/RTTIDiffExplorer.ico"
+        Width="1280"
+        Height="800"
+        MinWidth="960"
+        MinHeight="640"
+        Style="{DynamicResource Window.Chrome}"
+        WindowStartupLocation="Manual"
+        automation:AutomationProperties.Name="RTTI Diff Explorer">
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="52"
+                            CornerRadius="0"
+                            GlassFrameThickness="0"
+                            ResizeBorderThickness="8"
+                            UseAeroCaptionButtons="False" />
+    </shell:WindowChrome.WindowChrome>
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibility" />
+    </Window.Resources>
+
+    <Border x:Name="WindowFrame"
+            Background="{DynamicResource Brush.Background}"
+            BorderBrush="{DynamicResource Brush.Border}"
+            BorderThickness="1"
+            CornerRadius="{DynamicResource Radius.Window}">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="52" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="34" />
+            </Grid.RowDefinitions>
+
+            <Grid x:Name="TitleBarDragRegion"
+                  Grid.Row="0"
+                  Background="{DynamicResource Brush.Navigation}"
+                  shell:WindowChrome.IsHitTestVisibleInChrome="False">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Margin="18,0,0,0"
+                            VerticalAlignment="Center"
+                            Orientation="Horizontal">
+                    <design:DiamondMark Width="40" Height="40" Margin="0,0,10,0" />
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock FontSize="15"
+                                   FontWeight="SemiBold"
+                                   Foreground="{DynamicResource Brush.Text}"
+                                   Text="RTTI Diff Explorer" />
+                        <TextBlock FontSize="10"
+                                   Foreground="{DynamicResource Brush.TextMuted}"
+                                   Text="REDENGINE API COMPARISON" />
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <Button x:Name="MinimizeButton"
+                            Width="46"
+                            Height="52"
+                            Command="{Binding MinimizeCommand}"
+                            Content="&#x2014;"
+                            Style="{DynamicResource Button.Caption}"
+                            ToolTip="Minimize"
+                            automation:AutomationProperties.Name="Minimize window"
+                            shell:WindowChrome.IsHitTestVisibleInChrome="True" />
+                    <Button x:Name="MaximizeButton"
+                            Width="46"
+                            Height="52"
+                            Command="{Binding ToggleMaximizeCommand}"
+                            Content="&#x25A1;"
+                            Style="{DynamicResource Button.Caption}"
+                            ToolTip="Maximize or restore"
+                            automation:AutomationProperties.Name="Maximize or restore window"
+                            shell:WindowChrome.IsHitTestVisibleInChrome="True" />
+                    <Button x:Name="CloseButton"
+                            Width="46"
+                            Height="52"
+                            Command="{Binding CloseCommand}"
+                            Content="&#x00D7;"
+                            Style="{DynamicResource Button.Caption}"
+                            ToolTip="Close"
+                            automation:AutomationProperties.Name="Close window"
+                            shell:WindowChrome.IsHitTestVisibleInChrome="True" />
+                </StackPanel>
+            </Grid>
+
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0"
+                        Width="{Binding NavigationWidth}"
+                        Background="{DynamicResource Brush.Navigation}"
+                        BorderBrush="{DynamicResource Brush.Border}"
+                        BorderThickness="0,1,1,0">
+                    <DockPanel Margin="10,18">
+                        <TextBlock DockPanel.Dock="Bottom"
+                                   Margin="10,16,10,4"
+                                   HorizontalAlignment="Center"
+                                   Foreground="{DynamicResource Brush.TextMuted}"
+                                   Text="v1"
+                                   ToolTip="RTTI Diff Explorer version 1" />
+                        <ItemsControl ItemsSource="{Binding NavigationItems}">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Button Margin="0,0,0,6"
+                                            Padding="10,9"
+                                            HorizontalContentAlignment="Stretch"
+                                            Command="{Binding DataContext.NavigateCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                            CommandParameter="{Binding Page}"
+                                            Style="{DynamicResource Button.Ghost}"
+                                            ToolTip="{Binding Description}"
+                                            automation:AutomationProperties.Name="{Binding Label}">
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="36" />
+                                                <ColumnDefinition Width="*" />
+                                            </Grid.ColumnDefinitions>
+                                            <Border Width="30"
+                                                    Height="30"
+                                                    HorizontalAlignment="Center"
+                                                    Background="{DynamicResource Brush.SurfaceRaised}"
+                                                    CornerRadius="8">
+                                                <Path Width="18"
+                                                      Height="18"
+                                                      HorizontalAlignment="Center"
+                                                      VerticalAlignment="Center"
+                                                      Data="{Binding Icon}"
+                                                      Fill="Transparent"
+                                                      Stretch="Uniform"
+                                                      Stroke="{DynamicResource Brush.Focus}"
+                                                      StrokeLineJoin="Round"
+                                                      StrokeThickness="1.7" />
+                                            </Border>
+                                            <TextBlock Grid.Column="1"
+                                                       Margin="12,0,0,0"
+                                                       VerticalAlignment="Center"
+                                                       Foreground="{DynamicResource Brush.Text}"
+                                                       Text="{Binding Label}"
+                                                       Visibility="{Binding DataContext.ShowNavigationLabels, RelativeSource={RelativeSource AncestorType=Window}, Converter={StaticResource BooleanToVisibility}}" />
+                                        </Grid>
+                                    </Button>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </DockPanel>
+                </Border>
+
+                <ContentControl x:Name="PageContentHost"
+                                Grid.Column="1"
+                                Margin="32,26,32,30"
+                                HorizontalContentAlignment="Stretch"
+                                VerticalContentAlignment="Stretch" />
+            </Grid>
+
+            <Border Grid.Row="2"
+                    Padding="16,0"
+                    Background="{DynamicResource Brush.SurfaceRaised}"
+                    BorderBrush="{DynamicResource Brush.Border}"
+                    BorderThickness="0,1,0,0">
+                <DockPanel LastChildFill="True">
+                    <TextBlock VerticalAlignment="Center"
+                               Foreground="{DynamicResource Brush.TextMuted}"
+                               Text="{Binding StatusText}" />
+                </DockPanel>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

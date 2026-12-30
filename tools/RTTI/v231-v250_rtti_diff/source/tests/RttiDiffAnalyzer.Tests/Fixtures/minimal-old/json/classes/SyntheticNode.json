@@ -1,0 +1,32 @@
+{
+  "parent": "SyntheticBase",
+  "name": "SyntheticNode",
+  "flags": 2,
+  "props": [
+    {
+      "type": "Int32",
+      "name": "count",
+      "group": "Synthetic:Order=10",
+      "flags": 6694125569
+    }
+  ],
+  "funcs": [
+    {
+      "fullName": "SyntheticNode::Compute;Int32",
+      "shortName": "Compute",
+      "return": {
+        "type": "Float",
+        "flags": 64
+      },
+      "index": 7,
+      "flags": 33286,
+      "params": [
+        {
+          "type": "Int32",
+          "name": "value",
+          "flags": 128
+        }
+      ]
+    }
+  ]
+}

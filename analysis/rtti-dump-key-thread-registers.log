@@ -1,0 +1,149 @@
+Opened log file 'D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE\analysis\rtti-dump-key-thread-registers.log'
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+   EnableRedirectToChakraJsProvider : false
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.032 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 30
+
+Microsoft (R) Windows Debugger Version 10.0.28000.1839 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE\analysis\Cyberpunk2077.DMP]
+User Mini Dump File with Full Memory : Only application data is available
+
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+OK                                             C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
+Symbol search path is: C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
+Executable search path is: 
+Windows 10 Version 26300 MP (24 procs) Free x64
+Product: WinNt, suite: SingleUserTS
+Edition build lab: 26100.1.amd64fre.ge_release.240331-1435
+Debug session time: Wed Dec 30 17:42:29.000 2026 (UTC + 1:00)
+System Uptime: 3 days 8:32:52.624
+Process Uptime: 0 days 0:45:44.000
+.NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'
+...............................................................
+................................................................
+.......................................................
+Loading unloaded module list
+.......................
+For analysis of this file, run !analyze -v
+ntdll!ZwWaitForAlertByThreadId+0x14:
+00007ffe`8423a064 c3              ret
+0:000> ~0s; r; kv; ~93s; r; kv; q
+ntdll!ZwWaitForAlertByThreadId+0x14:
+00007ffe`8423a064 c3              ret
+rax=00000000000001e4 rbx=0000000000002106 rcx=00007ffddf673580
+rdx=0000000000000000 rsi=00007ffddf673570 rdi=0000000000000001
+rip=00007ffe8423a064 rsp=000000e7e0ffd048 rbp=0000000000000000
+ r8=00000000000000c0  r9=0000000000000000 r10=0000000000000000
+r11=0000000000000246 r12=0000000000000018 r13=0000000000000000
+r14=00007ffddf673580 r15=0000000000000003
+iopl=0         nv up ei pl zr na po nc
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00000246
+ntdll!ZwWaitForAlertByThreadId+0x14:
+00007ffe`8423a064 c3              ret
+Child-SP          RetAddr               : Args to Child                                                           : Call Site
+000000e7`e0ffd048 00007ffe`84131e2b     : 000002cf`cd57e8d0 22203a22`656d6101 00000000`00000000 00000000`00000000 : ntdll!ZwWaitForAlertByThreadId+0x14
+000000e7`e0ffd050 00007ffe`8410ad7d     : 00000000`00000000 000002cf`00000000 00007ffd`df673570 00007ffe`819afff5 : ntdll!RtlSleepConditionVariableSRW+0x71b
+000000e7`e0ffd0d0 00007ffe`54fd7da2     : 00000000`00000001 00000000`00000018 00000000`00000000 00000000`00000000 : ntdll!RtlAcquireSRWLockExclusive+0x4d
+*** WARNING: Unable to verify checksum for AppearanceRuntimePlugin.dll
+000000e7`e0ffd100 00007ffd`df3f3792     : 00000000`6b35383a 000000e7`e0ffd1a0 00000000`00000800 000000e7`e0ffda18 : msvcp140!Mtx_lock+0x52
+000000e7`e0ffd130 00007ffd`df3f1eea     : 00002945`be90712b 00000000`0000b000 000000e7`e0ffe010 00000000`00000000 : AppearanceRuntimePlugin+0x173792
+000000e7`e0ffd9e0 00007ffd`df36f98a     : 00007ffd`df5e6d70 000000e7`e0ffdd00 00007ffd`df5e6cbc 00000000`00000010 : AppearanceRuntimePlugin+0x171eea
+000000e7`e0ffda10 00007ffe`84196e06     : 000002cf`cd57d1e8 000000e7`e0ffe700 000000e7`e0cea000 000000e7`e0ffe2c0 : AppearanceRuntimePlugin+0xef98a
+000000e7`e0ffdfd0 00007ffe`841965a5     : 000000e7`e0ffe7b0 00007ffe`84125591 000002cf`cd640000 00007ffd`df36f6b0 : ntdll!RtlWow64GetCurrentMachine+0xac6
+000000e7`e0ffe060 00007ffe`8423a48e     : 000002ed`d54db610 00000000`000000f8 00000000`000000ee 000002ed`d54db6f8 : ntdll!RtlWow64GetCurrentMachine+0x265
+000000e7`e0ffe2c0 00007ffe`4712a896     : 0000e54c`2c95b461 00007ffe`470f1628 000002ee`1cafd220 00000000`00000000 : ntdll!KiUserExceptionDispatcher+0x2e (TrapFrame @ 000000e7`e0ffe6e8)
+*** WARNING: Unable to verify checksum for RED4.RTTIDumper-2.31.dll
+000000e7`e0ffe9f0 00007ffe`4712e151     : 00000000`000000ee 000000e7`e0ffeb30 000002ec`8e2eb794 00000000`000000ee : RED4_RTTIDumper_2_31!Query+0x14e56
+000000e7`e0ffea30 00007ffe`470f5067     : 000002e4`11a20820 000002ee`3d0ac640 000002f3`76983260 00000000`0000a005 : RED4_RTTIDumper_2_31!Query+0x18711
+000000e7`e0ffede0 00007ffe`4710236f     : 000000e7`e0ffef40 000000e7`e0fff010 000000e7`e0ffef00 000002ee`3d0ac640 : RED4_RTTIDumper_2_31+0x5067
+*** WARNING: Unable to verify checksum for RED4ext.dll
+000000e7`e0ffefd0 00007ffe`04b30e3d     : 000002d0`06f9ebd0 000002d0`06f9ebd0 000002d0`0a87cd60 00000000`00000000 : RED4_RTTIDumper_2_31!Supports+0xc0ff
+000000e7`e0fff150 00007ffe`04b30b5d     : 00000000`00000000 00000000`00000000 00000000`00000002 000000e7`e0fff520 : RED4ext!RED4ext_ResolveAddress+0x8719d
+000000e7`e0fff280 00007ffe`04b22040     : 000000e7`e0fff440 000000e7`e0fff440 f943aa06`00000001 000000e7`00000003 : RED4ext!RED4ext_ResolveAddress+0x86ebd
+000000e7`e0fff350 00007ff6`1d3e32d0     : 000000e7`e0fff440 00000000`00000000 00000000`00000000 00000000`00000000 : RED4ext!RED4ext_ResolveAddress+0x783a0
+000000e7`e0fff380 00007ff6`1d3e3283     : 000000e7`e0fff440 000000e7`e0fff520 00000000`00000000 00000000`00000000 : Cyberpunk2077!AK::WriteBytesCount::Reserve+0x2ecd0
+000000e7`e0fff3b0 00007ff6`1d3e3994     : 000000e7`00000000 000000e7`00000000 00000000`00000001 00000000`00000001 : Cyberpunk2077!AK::WriteBytesCount::Reserve+0x2ec83
+000000e7`e0fff420 00007ff6`1e2c4dd1     : 00007ff6`1f895ae0 00007ff6`1f895b10 00007ff6`1f895b40 00007ff6`1f892570 : Cyberpunk2077!AK::WriteBytesCount::Reserve+0x2f394
+000000e7`e0fff720 00007ff6`1e2f599a     : 00007ff6`1f896778 00000000`00000000 00000000`00000000 00000000`00000000 : Cyberpunk2077!ffxFsr2GetJitterPhaseCount+0xac2d51
+000000e7`e0fff750 00007ffe`82afdda7     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : Cyberpunk2077!AK::WriteBytesBuffer::GetPos+0x14cca
+000000e7`e0fff790 00007ffe`84199c6c     : 00000000`00000000 00000000`00000000 000004f0`fffffb30 000004d0`fffffb30 : kernel32!BaseThreadInitThunk+0x17
+000000e7`e0fff7c0 00000000`00000000     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ntdll!RtlUserThreadStart+0x2c
+ntdll!NtWriteFile+0x14:
+00007ffe`842364f4 c3              ret
+rax=0000000000000008 rbx=000000e7e819dfac rcx=00000000000002e0
+rdx=0000000000000000 rsi=0000000000000000 rdi=00000000000002e0
+rip=00007ffe842364f4 rsp=000000e7e819dee8 rbp=000000e7e819dfc8
+ r8=000002ee1e0e2a40  r9=000002edd2548020 r10=0000000000000001
+r11=000000e7e819e160 r12=00007ffe81ac9e80 r13=0000000000000318
+r14=000000000000000b r15=000002d00d62e000
+iopl=0         nv up ei pl zr na po nc
+cs=0033  ss=002b  ds=002b  es=002b  fs=0053  gs=002b             efl=00000246
+ntdll!NtWriteFile+0x14:
+00007ffe`842364f4 c3              ret
+Child-SP          RetAddr               : Args to Child                                                           : Call Site
+000000e7`e819dee8 00007ffe`8143457d     : 00000000`0000000e 00000000`00000000 00000000`0000c55f 00000000`00000000 : ntdll!NtWriteFile+0x14
+000000e7`e819def0 00007ffe`819ac725     : 00000000`00000000 00000000`00000000 000002cf`cd572a58 000000e7`e819dfac : KERNELBASE!WriteFile+0x8d
+000000e7`e819df60 00007ffe`819ac3be     : 00000000`0000000b 00007ffe`81a131f3 00000000`00000080 000000e7`e819e6c0 : ucrtbase!fflush_nolock+0x505
+000000e7`e819e010 00007ffe`819ac2a0     : 000002d0`0000000b 000002d0`0d62e000 00000000`00000000 00000000`00000080 : ucrtbase!fflush_nolock+0x19e
+000000e7`e819e070 00007ffe`819ac1fa     : 000000e7`e819e148 000000e7`e819e6c0 000000e7`e819e7f0 206f666e`695b205d : ucrtbase!fflush_nolock+0x80
+000000e7`e819e0e0 00007ffe`819ac0e8     : 000002d0`0d74e5b8 656d6974`6e755265 205d6e69`67756c50 000000e7`e819e148 : ucrtbase!fflush+0x15a
+000000e7`e819e110 00007ffe`04b76cf6     : 000002d0`0d6e7d70 000002d0`0d6e7d70 000000e7`e819e140 000002d0`0d6e7d70 : ucrtbase!fflush+0x48
+000000e7`e819e140 00007ffe`04b6efb4     : 00000000`000002b2 000002d0`0d74e5b8 000000e7`e819e6c0 000000e7`e819f488 : RED4ext!RED4ext_ResolveAddress+0xcd056
+000000e7`e819e1c0 00007ffe`04b6b35e     : 000002d0`0d74e5b8 000002d0`0d74aed0 66666666`66666667 00007ffe`54fd7da2 : RED4ext!RED4ext_ResolveAddress+0xc5314
+000000e7`e819e1f0 00007ffe`04b6b2ef     : 000002d0`0d74e5b8 000002d0`0d74aee0 000000e7`e819e7f0 00000000`00000000 : RED4ext!RED4ext_ResolveAddress+0xc16be
+000000e7`e819e270 00007ffe`04b6b0ad     : 00000000`00000036 000000e7`e819e6c0 00000000`00000000 000000e7`e819e7f0 : RED4ext!RED4ext_ResolveAddress+0xc164f
+000000e7`e819e5c0 00007ffe`04ac2991     : 01dd9876`92310cd9 00000000`0000000a 000002f2`287d2c80 00007ffe`8139cf4f : RED4ext!RED4ext_ResolveAddress+0xc140d
+000000e7`e819e7a0 00007ffe`04b25a37     : 000002cf`d2c6a010 000002cf`d2c6a010 000000e7`e819eae0 000000e7`e819e980 : RED4ext!RED4ext_ResolveAddress+0x18cf1
+000000e7`e819e880 00007ffe`04b35b1f     : 00007ffd`df5e673c 00000000`00000000 00007ffd`df605f48 000002d0`0a87cd60 : RED4ext!RED4ext_ResolveAddress+0x7bd97
+000000e7`e819ea40 00007ffd`df3f389a     : 00007ffd`df6bb130 00007ffd`df5e673c 00007ffd`df673570 00007ffd`df673570 : RED4ext!RED4ext_ResolveAddress+0x8be7f
+000000e7`e819eb10 00007ffd`df371367     : 00000000`00000000 000000e7`e819f9d8 000002ed`d6361540 00000000`0000001e : AppearanceRuntimePlugin+0x17389a
+000000e7`e819f3c0 00007ffd`df457393     : 00007ffd`df605f48 000002f2`5d074110 00000000`00002000 000002ed`d636157c : AppearanceRuntimePlugin+0xf1367
+000000e7`e819f3f0 00007ffd`df42472e     : 00000000`00000000 00000000`00000000 000002d0`0731cab0 00000000`00000000 : AppearanceRuntimePlugin!Query+0x3cc93
+000000e7`e819fd40 00007ffe`819bcd30     : 000002f2`5b153e80 00000000`00000000 00000000`00000000 00000000`00000000 : AppearanceRuntimePlugin!Query+0xa02e
+000000e7`e819fda0 00007ffe`82afdda7     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ucrtbase!wcsrchr+0x150
+000000e7`e819fdd0 00007ffe`84199c6c     : 00000000`00000000 00000000`00000000 000004f0`fffffb30 000004d0`fffffb30 : kernel32!BaseThreadInitThunk+0x17
+000000e7`e819fe00 00000000`00000000     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : ntdll!RtlUserThreadStart+0x2c
+quit:
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'

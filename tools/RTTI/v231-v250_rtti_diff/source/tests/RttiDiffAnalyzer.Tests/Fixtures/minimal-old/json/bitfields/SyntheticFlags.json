@@ -1,0 +1,7 @@
+{
+  "name": "SyntheticFlags",
+  "members": [
+    { "name": "Alpha", "bit": 0 },
+    { "name": "Gamma", "bit": 2 }
+  ]
+}

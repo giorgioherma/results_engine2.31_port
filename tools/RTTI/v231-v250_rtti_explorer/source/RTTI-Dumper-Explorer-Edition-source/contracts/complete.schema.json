@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dshadow.dev/schemas/rtti-dumper-alternative/complete-v1.schema.json",
+  "title": "RTTI Dumper Alternative completion marker",
+  "type": "object",
+  "required": ["schemaVersion", "runId", "manifestSchemaVersion"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "const": 1 },
+    "runId": { "type": "string", "minLength": 1, "maxLength": 4096 },
+    "manifestSchemaVersion": { "type": "integer", "const": 1 }
+  },
+  "additionalProperties": false
+}

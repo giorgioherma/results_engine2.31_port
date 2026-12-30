@@ -1,0 +1,105 @@
+<UserControl x:Class="RttiDiffExplorer.Desktop.Wpf.Views.ExploreView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:automation="clr-namespace:System.Windows.Automation;assembly=PresentationCore"
+             xmlns:controls="clr-namespace:RttiDiffExplorer.Desktop.Wpf.Controls"
+             xmlns:model="clr-namespace:RttiDiffAnalyzer.Model;assembly=RttiDiffAnalyzer.Core"
+             xmlns:pages="clr-namespace:RttiDiffAnalyzer.Cli.Gui.Pages;assembly=RttiDiffAnalyzer.Application"
+             HorizontalContentAlignment="Stretch"
+             VerticalContentAlignment="Stretch">
+    <UserControl.Resources>
+        <DataTemplate x:Key="ExploreFilterTemplate">
+            <Button Margin="0,0,7,5" Padding="10,5" Command="{Binding DataContext.ToggleFilterCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" Content="{Binding DisplayText}">
+                <Button.Style><Style TargetType="Button" BasedOn="{StaticResource Button.Secondary}"><Style.Triggers><DataTrigger Binding="{Binding IsSelected}" Value="True"><Setter Property="Background" Value="{DynamicResource Brush.FocusMuted}" /><Setter Property="BorderBrush" Value="{DynamicResource Brush.Focus}" /></DataTrigger></Style.Triggers></Style></Button.Style>
+            </Button>
+        </DataTemplate>
+        <Style TargetType="ItemsControl" x:Key="ExploreFilterItems"><Setter Property="ItemsPanel"><Setter.Value><ItemsPanelTemplate><WrapPanel /></ItemsPanelTemplate></Setter.Value></Setter></Style>
+    </UserControl.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="16" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="12" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="12" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="12" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <DockPanel>
+            <Button DockPanel.Dock="Right" Command="{Binding OpenReportCommand}" Content="Open report set" Style="{DynamicResource Button.Primary}" />
+            <StackPanel>
+                <TextBlock Style="{DynamicResource Text.PageTitle}" Text="Explore" />
+                <TextBlock Margin="0,6,0,0" Style="{DynamicResource Text.Muted}" Text="Search changes, inspect normalized deltas, and request verified source evidence" />
+            </StackPanel>
+        </DockPanel>
+
+        <UniformGrid x:Name="SummaryCards" Grid.Row="2" Columns="5">
+            <Border Margin="0,0,6,0" Padding="12" Background="{DynamicResource Brush.Surface}" CornerRadius="{DynamicResource Radius.Control}"><StackPanel><TextBlock Style="{DynamicResource Text.Muted}" Text="TOTAL" /><TextBlock Margin="0,4,0,0" FontSize="20" FontWeight="SemiBold" Text="{Binding Summary.Total}" /></StackPanel></Border>
+            <Border Margin="2,0,4,0" Padding="12" Background="{DynamicResource Brush.Surface}" CornerRadius="{DynamicResource Radius.Control}"><StackPanel><TextBlock Style="{DynamicResource Text.Muted}" Text="BREAKING" /><TextBlock Margin="0,4,0,0" FontSize="20" Foreground="{DynamicResource Brush.Breaking}" Text="{Binding Summary.Breaking}" /></StackPanel></Border>
+            <Border Margin="4,0,2,0" Padding="12" Background="{DynamicResource Brush.Surface}" CornerRadius="{DynamicResource Radius.Control}"><StackPanel><TextBlock Style="{DynamicResource Text.Muted}" Text="REVIEW" /><TextBlock Margin="0,4,0,0" FontSize="20" Foreground="{DynamicResource Brush.Review}" Text="{Binding Summary.ReviewRequired}" /></StackPanel></Border>
+            <Border Margin="4,0,2,0" Padding="12" Background="{DynamicResource Brush.Surface}" CornerRadius="{DynamicResource Radius.Control}"><StackPanel><TextBlock Style="{DynamicResource Text.Muted}" Text="COMPATIBLE" /><TextBlock Margin="0,4,0,0" FontSize="20" Foreground="{DynamicResource Brush.Focus}" Text="{Binding Summary.Compatible}" /></StackPanel></Border>
+            <Border Margin="6,0,0,0" Padding="12" Background="{DynamicResource Brush.Surface}" CornerRadius="{DynamicResource Radius.Control}"><StackPanel><TextBlock Style="{DynamicResource Text.Muted}" Text="INFO" /><TextBlock Margin="0,4,0,0" FontSize="20" Text="{Binding Summary.Informational}" /></StackPanel></Border>
+        </UniformGrid>
+
+        <Border Grid.Row="4" Padding="14" Background="{DynamicResource Brush.Surface}" BorderBrush="{DynamicResource Brush.Border}" BorderThickness="1" CornerRadius="{DynamicResource Radius.Card}">
+            <Grid>
+                <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="10" /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
+                <Grid>
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="12" /><ColumnDefinition Width="150" /><ColumnDefinition Width="8" /><ColumnDefinition Width="160" /></Grid.ColumnDefinitions>
+                    <TextBox x:Name="SearchBox"
+                         MinWidth="220"
+                         Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"
+                         Style="{DynamicResource Field.TextBox}"
+                         ToolTip="Search class, function, property, rule, or value"
+                         automation:AutomationProperties.Name="Search RTTI changes" />
+                    <ComboBox x:Name="ViewModePicker" Grid.Column="2" ItemsSource="{Binding ViewModes}" SelectedItem="{Binding ViewMode}" Style="{DynamicResource Field.ComboBox}" automation:AutomationProperties.Name="Explore view mode" />
+                    <ComboBox x:Name="SortPicker" Grid.Column="4" ItemsSource="{Binding SortOptions}" SelectedItem="{Binding Sort}" Style="{DynamicResource Field.ComboBox}" automation:AutomationProperties.Name="Explore sort order" />
+                </Grid>
+                <UniformGrid x:Name="FilterToolbar" Grid.Row="2" Columns="5">
+                    <StackPanel Margin="0,0,12,0"><TextBlock Style="{DynamicResource Text.Muted}" Text="SEVERITY" /><ItemsControl x:Name="SeverityFilters" ItemsSource="{Binding SeverityFilters}" ItemTemplate="{StaticResource ExploreFilterTemplate}" Style="{StaticResource ExploreFilterItems}" automation:AutomationProperties.Name="Severity filters" /></StackPanel>
+                    <StackPanel Margin="0,0,12,0"><TextBlock Style="{DynamicResource Text.Muted}" Text="RTTI KIND" /><ItemsControl x:Name="EntityKindFilters" ItemsSource="{Binding EntityKindFilters}" ItemTemplate="{StaticResource ExploreFilterTemplate}" Style="{StaticResource ExploreFilterItems}" automation:AutomationProperties.Name="RTTI kind filters" /></StackPanel>
+                    <StackPanel Margin="0,0,12,0"><TextBlock Style="{DynamicResource Text.Muted}" Text="CHANGE" /><ItemsControl x:Name="ChangeKindFilters" ItemsSource="{Binding ChangeKindFilters}" ItemTemplate="{StaticResource ExploreFilterTemplate}" Style="{StaticResource ExploreFilterItems}" automation:AutomationProperties.Name="Change kind filters" /></StackPanel>
+                    <StackPanel Margin="0,0,12,0"><TextBlock Style="{DynamicResource Text.Muted}" Text="CONFIDENCE" /><ItemsControl x:Name="ConfidenceFilters" ItemsSource="{Binding ConfidenceFilters}" ItemTemplate="{StaticResource ExploreFilterTemplate}" Style="{StaticResource ExploreFilterItems}" automation:AutomationProperties.Name="Confidence filters" /></StackPanel>
+                    <StackPanel><TextBlock Style="{DynamicResource Text.Muted}" Text="DOMAIN" /><ItemsControl x:Name="DomainFilters" ItemsSource="{Binding DomainFilters}" ItemTemplate="{StaticResource ExploreFilterTemplate}" Style="{StaticResource ExploreFilterItems}" automation:AutomationProperties.Name="Domain filters" /></StackPanel>
+                </UniformGrid>
+            </Grid>
+        </Border>
+
+        <ScrollViewer x:Name="WorkspaceScroll"
+                      Grid.Row="6"
+                      HorizontalScrollBarVisibility="Disabled"
+                      VerticalScrollBarVisibility="Disabled"
+                      Style="{DynamicResource ScrollViewer.Amethyst}">
+            <Grid x:Name="WorkspaceGrid">
+                <Grid x:Name="LeftWorkspaceHost">
+                    <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                    <ListView x:Name="OwnerList" MaxHeight="150" Margin="0,0,0,8" ItemsSource="{Binding Owners}" SelectedItem="{Binding SelectedOwner}" ItemContainerStyle="{DynamicResource Table.ListViewItem}" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling" automation:AutomationProperties.Name="Affected owners">
+                        <ListView.Style><Style TargetType="ListView" BasedOn="{StaticResource Table.ListView}"><Setter Property="Visibility" Value="Collapsed" /><Style.Triggers><DataTrigger Binding="{Binding ViewMode}" Value="{x:Static pages:ExploreViewMode.Grouped}"><Setter Property="Visibility" Value="Visible" /></DataTrigger></Style.Triggers></Style></ListView.Style>
+                        <ListView.ItemTemplate><DataTemplate><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="70" /></Grid.ColumnDefinitions><TextBlock Text="{Binding OwnerPath}" TextTrimming="CharacterEllipsis" ToolTip="{Binding OwnerPath}" /><TextBlock Grid.Column="1" HorizontalAlignment="Right" Text="{Binding ChangeCount}" /></Grid></DataTemplate></ListView.ItemTemplate>
+                    </ListView>
+                    <controls:ChangeListView x:Name="ChangeListHost" Grid.Row="1" ItemsSource="{Binding Items}" SelectedItem="{Binding SelectedItem, Mode=TwoWay}" />
+                </Grid>
+                <GridSplitter x:Name="InspectorSplitter"
+                              Background="{DynamicResource Brush.Border}"
+                              ShowsPreview="True"
+                              automation:AutomationProperties.Name="Resize change list and inspector" />
+                <controls:ChangeInspectorView x:Name="InspectorHost" />
+            </Grid>
+        </ScrollViewer>
+
+        <Grid Grid.Row="8">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+            <StackPanel>
+                <TextBlock Foreground="{DynamicResource Brush.TextMuted}" Text="{Binding Message}" />
+                <TextBlock Foreground="{DynamicResource Brush.Breaking}" Text="{Binding Warning}" TextWrapping="Wrap" />
+            </StackPanel>
+            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                <Button Margin="0,0,8,0" Command="{Binding PreviousPageCommand}" Content="Previous page" Style="{DynamicResource Button.Ghost}" />
+                <TextBlock MinWidth="64" VerticalAlignment="Center" HorizontalAlignment="Center" Text="{Binding PageText}" TextAlignment="Center" />
+                <Button Margin="8,0,0,0" Command="{Binding NextPageCommand}" Content="Next page" Style="{DynamicResource Button.Ghost}" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

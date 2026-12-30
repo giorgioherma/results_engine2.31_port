@@ -1,0 +1,7 @@
+{
+  "name": "SyntheticMode",
+  "members": [
+    { "name": "Disabled", "value": -1 },
+    { "name": "Enabled", "value": 1 }
+  ]
+}

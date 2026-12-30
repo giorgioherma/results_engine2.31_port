@@ -1,0 +1,115 @@
+Opened log file 'D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE\analysis\rtti-dump-modules.log'
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+   EnableRedirectToChakraJsProvider : false
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.000 seconds
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 30
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+
+Microsoft (R) Windows Debugger Version 10.0.28000.1839 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE\analysis\Cyberpunk2077.DMP]
+User Mini Dump File with Full Memory : Only application data is available
+
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+OK                                             C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
+Symbol search path is: C:\Program Files (x86)\Windows Kits\10\Debuggers\x64
+Executable search path is: 
+Windows 10 Version 26300 MP (24 procs) Free x64
+Product: WinNt, suite: SingleUserTS
+Edition build lab: 26100.1.amd64fre.ge_release.240331-1435
+Debug session time: Wed Dec 30 17:42:29.000 2026 (UTC + 1:00)
+System Uptime: 3 days 8:32:52.624
+Process Uptime: 0 days 0:45:44.000
+.NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'
+...............................................................
+................................................................
+.......................................................
+Loading unloaded module list
+.......................
+For analysis of this file, run !analyze -v
+ntdll!ZwWaitForAlertByThreadId+0x14:
+00007ffe`8423a064 c3              ret
+0:000> lmv m Cyberpunk2077; lmv m RED4_RTTIDumper_2_31; lmv m AppearanceRuntimePlugin; lm m clr; lm m coreclr; q
+start             end                 module name
+00007ff6`1c9f0000 00007ff6`218ec000   Cyberpunk2077   (deferred)             
+    Image path: D:\Games\PC\Cyberpunk 2077\bin\x64\Cyberpunk2077.exe
+    Image name: Cyberpunk2077.exe
+    Timestamp:        Wed Aug 27 19:52:42 2025 (68AF45EA)
+    CheckSum:         039357A5
+    ImageSize:        04EFC000
+    File version:     3.0.80.51928
+    Product version:  2.3.1.0
+    File flags:       0 (Mask 3F)
+    File OS:          0 Unknown Base
+    File type:        1.0 App
+    File date:        00000000.00000000
+    Translations:     0400.04b0
+    Information from resource tables:
+        CompanyName:      CD PROJEKT S.A.
+        ProductName:      Cyberpunk 2077
+        ProductVersion:   2.31
+        FileVersion:      3.0.5294808
+        FileDescription:  Cyberpunk 2077
+        LegalCopyright:   © 2020 CD PROJEKT S.A. All rights reserved.
+start             end                 module name
+00007ffe`470f0000 00007ffe`47153000   RED4_RTTIDumper_2_31   (deferred)             
+    Image path: D:\Games\PC\Cyberpunk 2077\red4ext\plugins\RED4.RTTIDumper-2.31.dll
+    Image name: RED4.RTTIDumper-2.31.dll
+    Timestamp:        Mon Oct 26 20:07:08 2026 (6ADFA4DC)
+    CheckSum:         00000000
+    ImageSize:        00063000
+    Translations:     0000.04b0 0000.04e4 0409.04b0 0409.04e4
+    Information from resource tables:
+start             end                 module name
+00007ffd`df280000 00007ffd`df6e7000   AppearanceRuntimePlugin   (deferred)             
+    Image path: D:\Games\PC\Cyberpunk 2077\red4ext\plugins\AppearanceRuntimePlugin\AppearanceRuntimePlugin.dll
+    Image name: AppearanceRuntimePlugin.dll
+    Timestamp:        Wed Oct 21 21:42:58 2026 (6AD915C2)
+    CheckSum:         00000000
+    ImageSize:        00467000
+    Translations:     0000.04b0 0000.04e4 0409.04b0 0409.04e4
+    Information from resource tables:
+start             end                 module name
+start             end                 module name
+quit:
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'
