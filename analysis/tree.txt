@@ -1,0 +1,1864 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE> tree
+Folder PATH listing for volume SSD Disk
+Volume serial number is F89B-7D1C
+D:.
+├───analysis
+├───cp231
+│   ├───cache231
+│   ├───RED4ext-2380-1-30-0-1773082858
+│   │   ├───bin
+│   │   │   └───x64
+│   │   └───red4ext
+│   ├───redmod231
+│   │   ├───bin
+│   │   ├───scripts
+│   │   │   ├───core
+│   │   │   │   ├───ai
+│   │   │   │   │   ├───actions
+│   │   │   │   │   ├───arguments
+│   │   │   │   │   ├───covers
+│   │   │   │   │   ├───expressions
+│   │   │   │   │   ├───squads
+│   │   │   │   │   └───traffic
+│   │   │   │   ├───animation
+│   │   │   │   ├───blackboard
+│   │   │   │   ├───components
+│   │   │   │   │   └───scriptComponents
+│   │   │   │   ├───data
+│   │   │   │   ├───debug
+│   │   │   │   ├───entity
+│   │   │   │   ├───events
+│   │   │   │   ├───gameplay
+│   │   │   │   │   ├───conditions
+│   │   │   │   │   ├───effectors
+│   │   │   │   │   │   ├───custom
+│   │   │   │   │   │   ├───damage
+│   │   │   │   │   │   ├───newperk
+│   │   │   │   │   │   ├───perk
+│   │   │   │   │   │   └───singulars
+│   │   │   │   │   └───prereqs
+│   │   │   │   │       ├───damage
+│   │   │   │   │       ├───devices
+│   │   │   │   │       ├───items
+│   │   │   │   │       ├───playerDevelopment
+│   │   │   │   │       ├───psm
+│   │   │   │   │       ├───puppet
+│   │   │   │   │       ├───ui
+│   │   │   │   │       └───weapon
+│   │   │   │   ├───input
+│   │   │   │   ├───math
+│   │   │   │   ├───misc
+│   │   │   │   ├───physics
+│   │   │   │   ├───quest
+│   │   │   │   ├───resource
+│   │   │   │   ├───systems
+│   │   │   │   │   ├───hud
+│   │   │   │   │   │   └───modules
+│   │   │   │   │   ├───prevention
+│   │   │   │   │   └───vision
+│   │   │   │   ├───ui
+│   │   │   │   │   ├───baseControllers
+│   │   │   │   │   ├───baseWidgets
+│   │   │   │   │   ├───comboBoxControllers
+│   │   │   │   │   ├───listControllers
+│   │   │   │   │   └───views
+│   │   │   │   └───world
+│   │   │   ├───cyberpunk
+│   │   │   │   ├───activityCardsManager
+│   │   │   │   ├───ai
+│   │   │   │   │   ├───commands
+│   │   │   │   │   ├───Conditions
+│   │   │   │   │   │   └───ReactionConditions
+│   │   │   │   │   ├───delegates
+│   │   │   │   │   ├───roles
+│   │   │   │   │   └───Tasks
+│   │   │   │   │       └───ReactionTasks
+│   │   │   │   ├───containers
+│   │   │   │   ├───damage
+│   │   │   │   ├───debug
+│   │   │   │   │   └───strike
+│   │   │   │   │       └───durationModifiers
+│   │   │   │   ├───devices
+│   │   │   │   │   ├───activated
+│   │   │   │   │   ├───aoeSystem
+│   │   │   │   │   ├───apartmentScreen
+│   │   │   │   │   ├───arcadeMachines
+│   │   │   │   │   ├───barbedWire
+│   │   │   │   │   ├───basicDistractionDevice
+│   │   │   │   │   ├───billboard
+│   │   │   │   │   ├───blindingLights
+│   │   │   │   │   ├───cameras
+│   │   │   │   │   ├───candle
+│   │   │   │   │   ├───cleaningMachine
+│   │   │   │   │   ├───components
+│   │   │   │   │   ├───confessionBooth
+│   │   │   │   │   ├───conveyor
+│   │   │   │   │   ├───core
+│   │   │   │   │   │   ├───deviceOperations
+│   │   │   │   │   │   ├───gameplayEffects
+│   │   │   │   │   │   └───peripherals
+│   │   │   │   │   ├───destructible
+│   │   │   │   │   ├───disassemblable
+│   │   │   │   │   ├───disposal
+│   │   │   │   │   ├───door
+│   │   │   │   │   ├───dropPoint
+│   │   │   │   │   ├───elevator
+│   │   │   │   │   │   └───numericDisplay
+│   │   │   │   │   ├───exitLight
+│   │   │   │   │   ├───explosive
+│   │   │   │   │   │   ├───c4
+│   │   │   │   │   │   └───LaserMine
+│   │   │   │   │   ├───FactInvoker
+│   │   │   │   │   ├───fastTravel
+│   │   │   │   │   ├───forklift
+│   │   │   │   │   ├───frame
+│   │   │   │   │   ├───genericDevice
+│   │   │   │   │   ├───holodevice
+│   │   │   │   │   ├───holoSigns
+│   │   │   │   │   ├───homeAppliances
+│   │   │   │   │   │   ├───fridge
+│   │   │   │   │   │   ├───mediaDevices
+│   │   │   │   │   │   │   ├───holoFeeder
+│   │   │   │   │   │   │   ├───holoTable
+│   │   │   │   │   │   │   ├───jukebox
+│   │   │   │   │   │   │   ├───radio
+│   │   │   │   │   │   │   └───tvs
+│   │   │   │   │   │   ├───toilet
+│   │   │   │   │   │   ├───window
+│   │   │   │   │   │   └───windowBlinders
+│   │   │   │   │   ├───intercom
+│   │   │   │   │   ├───interpreters
+│   │   │   │   │   ├───ladders
+│   │   │   │   │   ├───lcdScreens
+│   │   │   │   │   ├───lootContainer
+│   │   │   │   │   ├───masters
+│   │   │   │   │   │   ├───securityAlarm
+│   │   │   │   │   │   ├───smartHouse
+│   │   │   │   │   │   ├───smartWindows
+│   │   │   │   │   │   ├───soundSystem
+│   │   │   │   │   │   └───systems
+│   │   │   │   │   │       └───securitySystem
+│   │   │   │   │   ├───movable
+│   │   │   │   │   ├───openPath
+│   │   │   │   │   ├───platform
+│   │   │   │   │   ├───portal
+│   │   │   │   │   ├───recreation
+│   │   │   │   │   ├───roadBlock
+│   │   │   │   │   ├───roboticArms
+│   │   │   │   │   ├───security
+│   │   │   │   │   ├───securityTurret
+│   │   │   │   │   │   └───glitchedTurret_pop
+│   │   │   │   │   ├───skillChecks
+│   │   │   │   │   ├───smokeMachine
+│   │   │   │   │   ├───sniperNest
+│   │   │   │   │   ├───speakers
+│   │   │   │   │   ├───stash
+│   │   │   │   │   ├───traffic
+│   │   │   │   │   ├───UI
+│   │   │   │   │   │   ├───accessPoint
+│   │   │   │   │   │   ├───actionButtons
+│   │   │   │   │   │   ├───apartmentScreen
+│   │   │   │   │   │   ├───arcadeMachine
+│   │   │   │   │   │   ├───backDoor
+│   │   │   │   │   │   ├───computer
+│   │   │   │   │   │   ├───confessional
+│   │   │   │   │   │   ├───core
+│   │   │   │   │   │   ├───dataTerm
+│   │   │   │   │   │   ├───door
+│   │   │   │   │   │   ├───drop_point_terminal
+│   │   │   │   │   │   ├───electricBox
+│   │   │   │   │   │   ├───elevator
+│   │   │   │   │   │   ├───interactiveSigns
+│   │   │   │   │   │   ├───intercom
+│   │   │   │   │   │   ├───internet
+│   │   │   │   │   │   ├───jukebox
+│   │   │   │   │   │   ├───layout
+│   │   │   │   │   │   ├───lcdScreen
+│   │   │   │   │   │   ├───ncartTimeTable
+│   │   │   │   │   │   ├───network
+│   │   │   │   │   │   ├───radio
+│   │   │   │   │   │   ├───smartHouse
+│   │   │   │   │   │   ├───smartWindow
+│   │   │   │   │   │   ├───systems
+│   │   │   │   │   │   ├───terminal
+│   │   │   │   │   │   ├───tv
+│   │   │   │   │   │   └───vendingMachine
+│   │   │   │   │   ├───utilities
+│   │   │   │   │   │   ├───chestPress
+│   │   │   │   │   │   ├───electricLight
+│   │   │   │   │   │   ├───fan
+│   │   │   │   │   │   ├───netrunner
+│   │   │   │   │   │   ├───perkTraining
+│   │   │   │   │   │   └───weaponTraining
+│   │   │   │   │   ├───various
+│   │   │   │   │   ├───vehicles
+│   │   │   │   │   ├───vendingMachines
+│   │   │   │   │   ├───ventilation_system
+│   │   │   │   │   ├───virtual
+│   │   │   │   │   └───wardrobe
+│   │   │   │   ├───global
+│   │   │   │   │   └───localization
+│   │   │   │   ├───helpers
+│   │   │   │   ├───interactions
+│   │   │   │   ├───items
+│   │   │   │   │   ├───actions
+│   │   │   │   │   ├───combat_gadgets
+│   │   │   │   │   │   └───mines
+│   │   │   │   │   ├───cyberware
+│   │   │   │   │   ├───drill_machine
+│   │   │   │   │   └───melee
+│   │   │   │   ├───managers
+│   │   │   │   ├───muppet
+│   │   │   │   ├───network
+│   │   │   │   │   └───systems
+│   │   │   │   ├───NPC
+│   │   │   │   │   └───components
+│   │   │   │   ├───photomode
+│   │   │   │   ├───player
+│   │   │   │   │   └───psm
+│   │   │   │   │       ├───inputOutputData
+│   │   │   │   │       └───on_demand
+│   │   │   │   ├───projectiles
+│   │   │   │   │   └───projectile_launcher
+│   │   │   │   ├───prototypes
+│   │   │   │   ├───puppet
+│   │   │   │   ├───quest
+│   │   │   │   ├───randomization
+│   │   │   │   ├───scene
+│   │   │   │   ├───strike
+│   │   │   │   │   ├───executors
+│   │   │   │   │   └───filters
+│   │   │   │   ├───systems
+│   │   │   │   │   └───marketSystem
+│   │   │   │   ├───takedown
+│   │   │   │   ├───timeDilation
+│   │   │   │   ├───triggers
+│   │   │   │   ├───UI
+│   │   │   │   │   ├───activityLog
+│   │   │   │   │   ├───blackboard
+│   │   │   │   │   ├───common
+│   │   │   │   │   ├───cursors
+│   │   │   │   │   ├───cyberware
+│   │   │   │   │   ├───damageDigits
+│   │   │   │   │   ├───data
+│   │   │   │   │   ├───events
+│   │   │   │   │   ├───frame
+│   │   │   │   │   ├───fullscreen
+│   │   │   │   │   │   ├───backpack
+│   │   │   │   │   │   ├───benchmark
+│   │   │   │   │   │   ├───briefing
+│   │   │   │   │   │   ├───button_help_bar
+│   │   │   │   │   │   ├───codex
+│   │   │   │   │   │   │   └───gallery
+│   │   │   │   │   │   ├───common
+│   │   │   │   │   │   ├───cooldowns
+│   │   │   │   │   │   ├───crafting
+│   │   │   │   │   │   ├───credits
+│   │   │   │   │   │   ├───cyberware
+│   │   │   │   │   │   ├───dlc
+│   │   │   │   │   │   ├───engagement_screen
+│   │   │   │   │   │   ├───fastTravel
+│   │   │   │   │   │   ├───hub
+│   │   │   │   │   │   ├───ingame
+│   │   │   │   │   │   ├───initializeuser_screen
+│   │   │   │   │   │   ├───inventory
+│   │   │   │   │   │   ├───loading_screen
+│   │   │   │   │   │   ├───map
+│   │   │   │   │   │   ├───metro_map
+│   │   │   │   │   │   ├───notification
+│   │   │   │   │   │   ├───perks
+│   │   │   │   │   │   │   └───newPerks
+│   │   │   │   │   │   ├───phone_sms
+│   │   │   │   │   │   ├───photoMode
+│   │   │   │   │   │   ├───pregame
+│   │   │   │   │   │   ├───quest_log
+│   │   │   │   │   │   ├───ripperdoc
+│   │   │   │   │   │   ├───settings
+│   │   │   │   │   │   ├───social
+│   │   │   │   │   │   ├───stats
+│   │   │   │   │   │   ├───storage
+│   │   │   │   │   │   ├───tarot
+│   │   │   │   │   │   ├───time_management
+│   │   │   │   │   │   ├───vendor
+│   │   │   │   │   │   └───wardrobeDevice
+│   │   │   │   │   ├───hud
+│   │   │   │   │   │   ├───custom
+│   │   │   │   │   │   ├───cyberwareBreach
+│   │   │   │   │   │   ├───phone
+│   │   │   │   │   │   ├───phone_dialer
+│   │   │   │   │   │   ├───ponr
+│   │   │   │   │   │   ├───scanner
+│   │   │   │   │   │   └───vehicle
+│   │   │   │   │   ├───interactions
+│   │   │   │   │   ├───inventory
+│   │   │   │   │   ├───mappins
+│   │   │   │   │   ├───menus
+│   │   │   │   │   ├───miniGames
+│   │   │   │   │   │   ├───Advanced
+│   │   │   │   │   │   ├───panzer
+│   │   │   │   │   │   ├───quadRacer
+│   │   │   │   │   │   └───roachRace
+│   │   │   │   │   ├───Player
+│   │   │   │   │   ├───popups
+│   │   │   │   │   ├───quests
+│   │   │   │   │   ├───radialWheel
+│   │   │   │   │   ├───subtitles
+│   │   │   │   │   ├───tooltips
+│   │   │   │   │   │   └───newTooltip
+│   │   │   │   │   ├───vehicles
+│   │   │   │   │   ├───weapons
+│   │   │   │   │   │   ├───crosshairs
+│   │   │   │   │   │   │   ├───custom
+│   │   │   │   │   │   │   │   └───militech
+│   │   │   │   │   │   │   ├───detail
+│   │   │   │   │   │   │   ├───jailbreak
+│   │   │   │   │   │   │   ├───lmgs
+│   │   │   │   │   │   │   │   └───con_arms
+│   │   │   │   │   │   │   ├───melee
+│   │   │   │   │   │   │   ├───pistols
+│   │   │   │   │   │   │   │   └───militech
+│   │   │   │   │   │   │   ├───revolvers
+│   │   │   │   │   │   │   │   └───malorian
+│   │   │   │   │   │   │   ├───shotguns
+│   │   │   │   │   │   │   │   └───con_arms
+│   │   │   │   │   │   │   └───submachineguns
+│   │   │   │   │   │   │       └───militech
+│   │   │   │   │   │   ├───rifles
+│   │   │   │   │   │   └───shotguns
+│   │   │   │   │   ├───widgets
+│   │   │   │   │   │   ├───autodrive
+│   │   │   │   │   │   ├───braindance
+│   │   │   │   │   │   ├───carModding
+│   │   │   │   │   │   ├───compass
+│   │   │   │   │   │   │   └───stealth_zones
+│   │   │   │   │   │   ├───contextMenus
+│   │   │   │   │   │   ├───cpo
+│   │   │   │   │   │   ├───cursors
+│   │   │   │   │   │   ├───damage_indicator
+│   │   │   │   │   │   ├───debug
+│   │   │   │   │   │   │   └───artist_test_area
+│   │   │   │   │   │   ├───dpad_hint
+│   │   │   │   │   │   ├───healthbar
+│   │   │   │   │   │   ├───hud_button_hints
+│   │   │   │   │   │   ├───hud_progress_bar
+│   │   │   │   │   │   ├───inputHints
+│   │   │   │   │   │   ├───minimap
+│   │   │   │   │   │   ├───notifications
+│   │   │   │   │   │   ├───quickhacks
+│   │   │   │   │   │   ├───shared
+│   │   │   │   │   │   ├───timer
+│   │   │   │   │   │   └───wanted
+│   │   │   │   │   └───wrappers
+│   │   │   │   └───vehicles
+│   │   │   ├───exec
+│   │   │   ├───samples
+│   │   │   │   └───ink
+│   │   │   │       ├───gym_ui
+│   │   │   │       └───techqa_temp
+│   │   │   │           └───template
+│   │   │   └───tests
+│   │   │       ├───functionalFramework
+│   │   │       ├───functionalTestsUtils
+│   │   │       │   └───AT_UI
+│   │   │       └───GTFBackend
+│   │   └───tweaks
+│   │       ├───base
+│   │       │   └───gameplay
+│   │       │       └───static_data
+│   │       │           ├───camera
+│   │       │           ├───database
+│   │       │           │   ├───achievements
+│   │       │           │   ├───advertisements
+│   │       │           │   │   └───brands
+│   │       │           │   │       └───vending_machines
+│   │       │           │   ├───ai
+│   │       │           │   │   ├───actions
+│   │       │           │   │   │   ├───library
+│   │       │           │   │   │   ├───packages
+│   │       │           │   │   │   │   ├───drone
+│   │       │           │   │   │   │   ├───factions
+│   │       │           │   │   │   │   │   ├───boss
+│   │       │           │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   ├───corpo
+│   │       │           │   │   │   │   │   │   ├───android
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───assault
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───generic
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───netrunner
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   └───support
+│   │       │           │   │   │   │   │   │       └───weapon_packages
+│   │       │           │   │   │   │   │   ├───gang
+│   │       │           │   │   │   │   │   │   ├───android
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───assault
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───generic
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───netrunner
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   └───support
+│   │       │           │   │   │   │   │   │       └───weapon_packages
+│   │       │           │   │   │   │   │   └───tutorial
+│   │       │           │   │   │   │   │       └───melee
+│   │       │           │   │   │   │   ├───generic
+│   │       │           │   │   │   │   └───spiderbot
+│   │       │           │   │   │   └───test
+│   │       │           │   │   │       └───weapon_archetypes
+│   │       │           │   │   ├───archetype_data
+│   │       │           │   │   ├───attack_patterns
+│   │       │           │   │   ├───cover_selection
+│   │       │           │   │   ├───debug
+│   │       │           │   │   ├───enums
+│   │       │           │   │   ├───item_conditions
+│   │       │           │   │   ├───lights
+│   │       │           │   │   ├───movement_policy
+│   │       │           │   │   ├───off_mesh_link_tags
+│   │       │           │   │   ├───reactions
+│   │       │           │   │   ├───squads
+│   │       │           │   │   ├───threattracking
+│   │       │           │   │   └───time_between_hits
+│   │       │           │   ├───aim_assist
+│   │       │           │   ├───arcade_minigames
+│   │       │           │   │   ├───roach_race
+│   │       │           │   │   ├───shooter
+│   │       │           │   │   └───tank
+│   │       │           │   ├───attachable_objects
+│   │       │           │   ├───attachment_slot
+│   │       │           │   ├───attack
+│   │       │           │   │   └───melee
+│   │       │           │   ├───attitude
+│   │       │           │   ├───bounties
+│   │       │           │   ├───camera
+│   │       │           │   │   └───scenes
+│   │       │           │   ├───carriable
+│   │       │           │   ├───characters
+│   │       │           │   │   ├───appearances
+│   │       │           │   │   ├───bases
+│   │       │           │   │   ├───npcs
+│   │       │           │   │   │   ├───records
+│   │       │           │   │   │   │   ├───crowds
+│   │       │           │   │   │   │   ├───encounters
+│   │       │           │   │   │   │   │   ├───main_quests
+│   │       │           │   │   │   │   │   └───side_quests
+│   │       │           │   │   │   │   ├───ethnicities
+│   │       │           │   │   │   │   ├───gameplay
+│   │       │           │   │   │   │   │   ├───base_quest
+│   │       │           │   │   │   │   │   └───factions
+│   │       │           │   │   │   │   ├───gyms
+│   │       │           │   │   │   │   ├───quest
+│   │       │           │   │   │   │   │   ├───city_scenes
+│   │       │           │   │   │   │   │   ├───combat_events
+│   │       │           │   │   │   │   │   ├───main_characters
+│   │       │           │   │   │   │   │   ├───media
+│   │       │           │   │   │   │   │   ├───mini_world_stories
+│   │       │           │   │   │   │   │   ├───minor_activities
+│   │       │           │   │   │   │   │   ├───minor_quests
+│   │       │           │   │   │   │   │   ├───quests
+│   │       │           │   │   │   │   │   ├───sidequests
+│   │       │           │   │   │   │   │   ├───street_stories
+│   │       │           │   │   │   │   │   └───vendors
+│   │       │           │   │   │   │   └───squads
+│   │       │           │   │   │   └───stats
+│   │       │           │   │   ├───player
+│   │       │           │   │   └───subcharacters
+│   │       │           │   ├───codex
+│   │       │           │   ├───content_assignment
+│   │       │           │   ├───cpo
+│   │       │           │   │   ├───ai
+│   │       │           │   │   │   └───actions
+│   │       │           │   │   │       └───archetypes
+│   │       │           │   │   ├───ai_director
+│   │       │           │   │   ├───attacks
+│   │       │           │   │   ├───attitude
+│   │       │           │   │   ├───chatters
+│   │       │           │   │   ├───devices
+│   │       │           │   │   ├───items
+│   │       │           │   │   │   ├───categories
+│   │       │           │   │   │   └───loadouts
+│   │       │           │   │   ├───mappins
+│   │       │           │   │   ├───ping_system
+│   │       │           │   │   ├───progression_builds
+│   │       │           │   │   └───status_effects
+│   │       │           │   ├───curves
+│   │       │           │   ├───damage_types
+│   │       │           │   ├───devices
+│   │       │           │   ├───device_fx
+│   │       │           │   ├───device_quest_restrictions
+│   │       │           │   ├───dynamic_spawn_system
+│   │       │           │   ├───effectors
+│   │       │           │   ├───environment
+│   │       │           │   │   ├───damage
+│   │       │           │   │   └───lighting
+│   │       │           │   ├───equipment_areas
+│   │       │           │   ├───facials
+│   │       │           │   ├───factions
+│   │       │           │   ├───fasttravel
+│   │       │           │   ├───fast_travel_bink_data
+│   │       │           │   ├───focus_clues
+│   │       │           │   ├───footsteps
+│   │       │           │   ├───functional_tests
+│   │       │           │   ├───fx_package
+│   │       │           │   ├───gameplay_logic_packages
+│   │       │           │   ├───global_tv
+│   │       │           │   │   └───news
+│   │       │           │   ├───gmpl_abilities
+│   │       │           │   ├───gog_rewards
+│   │       │           │   ├───hud
+│   │       │           │   │   └───hudenhancers
+│   │       │           │   ├───interactions
+│   │       │           │   ├───items
+│   │       │           │   │   ├───ammo
+│   │       │           │   │   ├───category
+│   │       │           │   │   ├───check_type
+│   │       │           │   │   ├───clothing
+│   │       │           │   │   │   ├───face
+│   │       │           │   │   │   ├───feet
+│   │       │           │   │   │   ├───head
+│   │       │           │   │   │   ├───inner_chest
+│   │       │           │   │   │   ├───legs
+│   │       │           │   │   │   ├───misc
+│   │       │           │   │   │   └───outer_chest
+│   │       │           │   │   ├───consumables
+│   │       │           │   │   ├───crafting
+│   │       │           │   │   ├───cyberware
+│   │       │           │   │   │   ├───arms
+│   │       │           │   │   │   ├───attunements
+│   │       │           │   │   │   ├───cardiovascular_system
+│   │       │           │   │   │   ├───eyes
+│   │       │           │   │   │   ├───frontal_cortex
+│   │       │           │   │   │   ├───hands
+│   │       │           │   │   │   ├───immune_system
+│   │       │           │   │   │   ├───integumentary_system
+│   │       │           │   │   │   ├───legs
+│   │       │           │   │   │   ├───musculoskeletal_system
+│   │       │           │   │   │   ├───nervous_system
+│   │       │           │   │   │   ├───system_replacement
+│   │       │           │   │   │   └───variants
+│   │       │           │   │   ├───gadgets
+│   │       │           │   │   ├───misc
+│   │       │           │   │   ├───parent_attachment_type
+│   │       │           │   │   ├───prices
+│   │       │           │   │   ├───projectiles
+│   │       │           │   │   ├───quality
+│   │       │           │   │   ├───quest
+│   │       │           │   │   ├───splinters
+│   │       │           │   │   ├───tokens
+│   │       │           │   │   ├───type
+│   │       │           │   │   └───weapons
+│   │       │           │   │       ├───melee
+│   │       │           │   │       │   ├───bases
+│   │       │           │   │       │   └───presets
+│   │       │           │   │       ├───parts
+│   │       │           │   │       ├───ranged
+│   │       │           │   │       │   ├───attachments
+│   │       │           │   │       │   ├───bases
+│   │       │           │   │       │   ├───custom
+│   │       │           │   │       │   │   ├───custom_vehicle_weapons
+│   │       │           │   │       │   │   ├───drone_weapons
+│   │       │           │   │       │   │   ├───militech_hmg
+│   │       │           │   │       │   │   └───panzer_weapons
+│   │       │           │   │       │   ├───grenadelauncher
+│   │       │           │   │       │   ├───handguns
+│   │       │           │   │       │   │   ├───chao
+│   │       │           │   │       │   │   ├───kappa
+│   │       │           │   │       │   │   ├───kenshin
+│   │       │           │   │       │   │   ├───lexington
+│   │       │           │   │       │   │   ├───liberty
+│   │       │           │   │       │   │   ├───nue
+│   │       │           │   │       │   │   ├───omaha
+│   │       │           │   │       │   │   ├───slaughtomatic
+│   │       │           │   │       │   │   ├───unity
+│   │       │           │   │       │   │   └───yukimura
+│   │       │           │   │       │   ├───lmgs
+│   │       │           │   │       │   │   ├───defender
+│   │       │           │   │       │   │   └───ma70
+│   │       │           │   │       │   ├───revolvers
+│   │       │           │   │       │   │   ├───burya
+│   │       │           │   │       │   │   ├───crusher
+│   │       │           │   │       │   │   ├───malorian_overture
+│   │       │           │   │       │   │   ├───malorian_silverhand
+│   │       │           │   │       │   │   ├───nova
+│   │       │           │   │       │   │   └───quasar
+│   │       │           │   │       │   ├───rifles
+│   │       │           │   │       │   │   ├───achilles
+│   │       │           │   │       │   │   ├───ajax
+│   │       │           │   │       │   │   ├───ashura
+│   │       │           │   │       │   │   ├───copperhead
+│   │       │           │   │       │   │   ├───grad
+│   │       │           │   │       │   │   ├───kolac
+│   │       │           │   │       │   │   ├───kyubi
+│   │       │           │   │       │   │   ├───masamune
+│   │       │           │   │       │   │   ├───nekomata
+│   │       │           │   │       │   │   ├───pozhar
+│   │       │           │   │       │   │   ├───sidewinder
+│   │       │           │   │       │   │   ├───sor
+│   │       │           │   │       │   │   └───umbra
+│   │       │           │   │       │   ├───rocketlauncher
+│   │       │           │   │       │   ├───shotguns
+│   │       │           │   │       │   │   ├───carnage
+│   │       │           │   │       │   │   ├───igla
+│   │       │           │   │       │   │   ├───palica
+│   │       │           │   │       │   │   ├───satara
+│   │       │           │   │       │   │   ├───tactician
+│   │       │           │   │       │   │   ├───testera
+│   │       │           │   │       │   │   └───zhuo
+│   │       │           │   │       │   └───submachineguns
+│   │       │           │   │       │       ├───dian
+│   │       │           │   │       │       ├───guillotine
+│   │       │           │   │       │       ├───pulsar
+│   │       │           │   │       │       ├───saratoga
+│   │       │           │   │       │       ├───senkoh
+│   │       │           │   │       │       └───shingen
+│   │       │           │   │       └───smart_gun_config
+│   │       │           │   ├───lookat_presets
+│   │       │           │   ├───loot
+│   │       │           │   │   ├───ce
+│   │       │           │   │   ├───contextual
+│   │       │           │   │   ├───districts
+│   │       │           │   │   │   ├───badlands
+│   │       │           │   │   │   ├───city_center
+│   │       │           │   │   │   ├───heywood
+│   │       │           │   │   │   ├───pacifica
+│   │       │           │   │   │   ├───santo_domingo
+│   │       │           │   │   │   ├───watson
+│   │       │           │   │   │   └───westbrook
+│   │       │           │   │   ├───factions
+│   │       │           │   │   ├───generic_loot
+│   │       │           │   │   ├───gym_ccl
+│   │       │           │   │   ├───gym_tech_gmpl
+│   │       │           │   │   ├───gym_ui
+│   │       │           │   │   ├───ma
+│   │       │           │   │   ├───main_quests
+│   │       │           │   │   ├───ms
+│   │       │           │   │   ├───side_quests
+│   │       │           │   │   └───sts
+│   │       │           │   ├───mappins
+│   │       │           │   ├───materials
+│   │       │           │   ├───minigame
+│   │       │           │   │   └───enums
+│   │       │           │   ├───minigame_v2
+│   │       │           │   ├───movement_params
+│   │       │           │   ├───multiplayer
+│   │       │           │   ├───network
+│   │       │           │   ├───new_perks
+│   │       │           │   ├───object_actions
+│   │       │           │   ├───perks
+│   │       │           │   ├───personalities
+│   │       │           │   ├───photomode
+│   │       │           │   ├───prereqs
+│   │       │           │   │   └───vision_mode
+│   │       │           │   ├───prevention_system
+│   │       │           │   ├───proficiencies
+│   │       │           │   ├───progression_builds
+│   │       │           │   ├───props
+│   │       │           │   │   ├───misc
+│   │       │           │   │   └───quest
+│   │       │           │   ├───purchase_offers
+│   │       │           │   ├───queries
+│   │       │           │   │   ├───clothing
+│   │       │           │   │   └───cyberware
+│   │       │           │   ├───quest_rewards
+│   │       │           │   ├───quest_system
+│   │       │           │   ├───readables
+│   │       │           │   │   ├───generic
+│   │       │           │   │   ├───main_quests
+│   │       │           │   │   ├───minor_activities
+│   │       │           │   │   ├───minor_quests
+│   │       │           │   │   ├───side_quests
+│   │       │           │   │   ├───street_stories
+│   │       │           │   │   └───world_stories
+│   │       │           │   ├───rpg_actions
+│   │       │           │   ├───rpg_data
+│   │       │           │   ├───scanning
+│   │       │           │   │   ├───main_quests
+│   │       │           │   │   ├───mini_world_stories
+│   │       │           │   │   ├───minor_activities
+│   │       │           │   │   ├───minor_quests
+│   │       │           │   │   ├───side_quests
+│   │       │           │   │   └───street_stories
+│   │       │           │   ├───scene_system
+│   │       │           │   ├───screenmessages
+│   │       │           │   ├───sectors
+│   │       │           │   ├───senses
+│   │       │           │   ├───stats
+│   │       │           │   │   ├───stat_groups
+│   │       │           │   │   └───weapon_stats
+│   │       │           │   ├───status_effect
+│   │       │           │   │   └───status_effect_ai_reactions
+│   │       │           │   ├───stat_pool
+│   │       │           │   ├───stimuli
+│   │       │           │   ├───street_signs
+│   │       │           │   │   ├───higway_signs
+│   │       │           │   │   ├───metro_stations
+│   │       │           │   │   ├───signs
+│   │       │           │   │   └───streets_names
+│   │       │           │   ├───targetingsystem
+│   │       │           │   ├───test_records
+│   │       │           │   ├───ui
+│   │       │           │   │   ├───character_creation
+│   │       │           │   │   ├───character_customization
+│   │       │           │   │   ├───choice_caption
+│   │       │           │   │   ├───crosshairs
+│   │       │           │   │   ├───devices
+│   │       │           │   │   ├───dpad
+│   │       │           │   │   ├───elements
+│   │       │           │   │   ├───icons
+│   │       │           │   │   │   ├───generated
+│   │       │           │   │   │   ├───journal
+│   │       │           │   │   │   ├───new_perks
+│   │       │           │   │   │   └───perks
+│   │       │           │   │   ├───icons_generation
+│   │       │           │   │   ├───internet
+│   │       │           │   │   ├───items
+│   │       │           │   │   ├───loading_screen
+│   │       │           │   │   ├───mappin_ui
+│   │       │           │   │   ├───npc
+│   │       │           │   │   ├───quest
+│   │       │           │   │   ├───radio
+│   │       │           │   │   ├───stat_maps
+│   │       │           │   │   ├───tutorials
+│   │       │           │   │   ├───weapons_tooltip
+│   │       │           │   │   └───world_map
+│   │       │           │   ├───vehicles
+│   │       │           │   │   ├───archetypes
+│   │       │           │   │   ├───avs
+│   │       │           │   │   ├───bikes
+│   │       │           │   │   ├───camera_setups
+│   │       │           │   │   ├───cars
+│   │       │           │   │   ├───fx
+│   │       │           │   │   ├───main_characters
+│   │       │           │   │   ├───open_world
+│   │       │           │   │   │   ├───minor_activities
+│   │       │           │   │   │   └───street_stories
+│   │       │           │   │   ├───quest
+│   │       │           │   │   ├───special
+│   │       │           │   │   ├───surfaces
+│   │       │           │   │   │   ├───bikes
+│   │       │           │   │   │   └───cars
+│   │       │           │   │   └───weapons
+│   │       │           │   ├───vendors
+│   │       │           │   ├───vision_mode
+│   │       │           │   ├───weakspots
+│   │       │           │   │   └───effectors
+│   │       │           │   ├───weapons
+│   │       │           │   │   ├───evolutions
+│   │       │           │   │   ├───fx_packages
+│   │       │           │   │   ├───manufacturers
+│   │       │           │   │   └───trigger_modes
+│   │       │           │   ├───weather
+│   │       │           │   └───workspots
+│   │       │           ├───input
+│   │       │           ├───npc
+│   │       │           │   └───cover_selection
+│   │       │           ├───player_state_machine
+│   │       │           │   ├───braindancecontrols
+│   │       │           │   ├───carriedobject
+│   │       │           │   ├───combat
+│   │       │           │   ├───combatgadget
+│   │       │           │   ├───comdevice
+│   │       │           │   ├───consumable
+│   │       │           │   ├───coveraction
+│   │       │           │   ├───cpo
+│   │       │           │   ├───crosshair
+│   │       │           │   ├───equipment
+│   │       │           │   ├───finisher
+│   │       │           │   ├───highlevel
+│   │       │           │   ├───inputcontext
+│   │       │           │   ├───lefthandcyberware
+│   │       │           │   ├───locomotion
+│   │       │           │   ├───locomotionbraindance
+│   │       │           │   ├───locomotionlowgravity
+│   │       │           │   ├───locomotionswimming
+│   │       │           │   ├───locomotiontakedown
+│   │       │           │   ├───locomotiontier3
+│   │       │           │   ├───locomotiontier4
+│   │       │           │   ├───locomotiontier5
+│   │       │           │   ├───melee
+│   │       │           │   ├───minedispenser
+│   │       │           │   ├───non_production
+│   │       │           │   │   └───test
+│   │       │           │   ├───quickslots
+│   │       │           │   ├───reaction
+│   │       │           │   ├───scenesfastforward
+│   │       │           │   ├───sniper_nest
+│   │       │           │   ├───stamina
+│   │       │           │   ├───statebase
+│   │       │           │   ├───test
+│   │       │           │   ├───timedilation
+│   │       │           │   ├───turret
+│   │       │           │   ├───upperbody
+│   │       │           │   ├───vehicle
+│   │       │           │   ├───weapon
+│   │       │           │   └───zoom
+│   │       │           └───vehicles
+│   │       └───ep1
+│   │           └───gameplay
+│   │               └───static_data
+│   │                   └───database
+│   │                       ├───advertisements
+│   │                       │   └───brands
+│   │                       ├───ai
+│   │                       │   └───actions
+│   │                       │       └───packages
+│   │                       │           └───factions
+│   │                       │               ├───bosses
+│   │                       │               ├───custom
+│   │                       │               └───gang
+│   │                       ├───attachable_objects
+│   │                       ├───attack
+│   │                       ├───attitude
+│   │                       ├───bounties
+│   │                       ├───characters
+│   │                       │   └───npcs
+│   │                       │       └───records
+│   │                       │           ├───ethnicities
+│   │                       │           ├───gameplay
+│   │                       │           ├───openworld
+│   │                       │           │   ├───crowds
+│   │                       │           │   ├───dynamic_events
+│   │                       │           │   ├───encounters
+│   │                       │           │   ├───minor_activities
+│   │                       │           │   ├───sandbox_activities
+│   │                       │           │   ├───street_stories
+│   │                       │           │   └───world_stories
+│   │                       │           ├───quest
+│   │                       │           │   ├───main_characters
+│   │                       │           │   ├───main_quests
+│   │                       │           │   └───minor_quests
+│   │                       │           └───squads
+│   │                       ├───content_assignment
+│   │                       ├───devices
+│   │                       │   └───fx
+│   │                       ├───dynamic_spawn_system
+│   │                       ├───effectors
+│   │                       ├───environment
+│   │                       │   └───damage
+│   │                       ├───factions
+│   │                       ├───fasttravel
+│   │                       ├───fast_travel_bink_data
+│   │                       ├───interactions
+│   │                       ├───items
+│   │                       │   ├───clothing
+│   │                       │   │   ├───face
+│   │                       │   │   ├───feet
+│   │                       │   │   ├───head
+│   │                       │   │   ├───inner_chest
+│   │                       │   │   ├───legs
+│   │                       │   │   └───outer_chest
+│   │                       │   ├───misc
+│   │                       │   ├───open_world
+│   │                       │   ├───quest
+│   │                       │   └───weapons
+│   │                       │       ├───melee
+│   │                       │       │   ├───boss
+│   │                       │       │   └───presets
+│   │                       │       └───ranged
+│   │                       │           ├───attachments
+│   │                       │           ├───custom
+│   │                       │           ├───grenadelauncher
+│   │                       │           │   └───authority
+│   │                       │           ├───handguns
+│   │                       │           │   ├───grit
+│   │                       │           │   └───ticon
+│   │                       │           ├───revolvers
+│   │                       │           │   └───metel
+│   │                       │           ├───rifles
+│   │                       │           │   ├───hercules
+│   │                       │           │   ├───osprey
+│   │                       │           │   └───tech_sniper_rifle
+│   │                       │           └───submachineguns
+│   │                       │               ├───borg4a
+│   │                       │               └───warden
+│   │                       ├───lookat_presets
+│   │                       ├───loot
+│   │                       ├───mappins
+│   │                       ├───minigame_v2
+│   │                       ├───object_actions
+│   │                       ├───progression_builds
+│   │                       ├───props
+│   │                       │   └───quest
+│   │                       ├───quest_rewards
+│   │                       ├───readables
+│   │                       │   ├───dynamic_events
+│   │                       │   ├───generic
+│   │                       │   ├───main_quests
+│   │                       │   ├───minor_quests
+│   │                       │   ├───sandbox_activities
+│   │                       │   ├───street_strories
+│   │                       │   ├───world_encounters
+│   │                       │   └───world_stories
+│   │                       ├───scanning
+│   │                       │   ├───main_quests
+│   │                       │   ├───minor_quests
+│   │                       │   ├───sandbox_activities
+│   │                       │   ├───sts
+│   │                       │   ├───world_encounters
+│   │                       │   └───world_stories
+│   │                       ├───screenmessages
+│   │                       ├───senses
+│   │                       ├───status_effect
+│   │                       ├───street_signs
+│   │                       │   └───street_names
+│   │                       ├───ui
+│   │                       │   ├───crosshairs
+│   │                       │   ├───devices
+│   │                       │   ├───icons
+│   │                       │   ├───loading_screen
+│   │                       │   ├───mappin_ui
+│   │                       │   └───quest
+│   │                       ├───vehicles
+│   │                       │   ├───main_characters
+│   │                       │   ├───open_world
+│   │                       │   └───quest
+│   │                       ├───vendors
+│   │                       ├───weapons
+│   │                       └───weather
+│   └───x64v231
+├───cp25
+│   ├───cache250
+│   ├───RED4ext 2380 1.32.3 2026-12-20T00-48Z 3dwHd9KDq
+│   │   ├───bin
+│   │   │   └───x64
+│   │   └───red4ext
+│   ├───redmod25
+│   │   ├───bin
+│   │   │   ├───D3D12
+│   │   │   └───d3d12on7
+│   │   ├───scripts
+│   │   │   ├───core
+│   │   │   │   ├───ai
+│   │   │   │   │   ├───actions
+│   │   │   │   │   ├───arguments
+│   │   │   │   │   ├───covers
+│   │   │   │   │   ├───expressions
+│   │   │   │   │   ├───squads
+│   │   │   │   │   └───traffic
+│   │   │   │   ├───animation
+│   │   │   │   ├───blackboard
+│   │   │   │   ├───components
+│   │   │   │   │   └───scriptComponents
+│   │   │   │   ├───data
+│   │   │   │   ├───debug
+│   │   │   │   ├───entity
+│   │   │   │   ├───events
+│   │   │   │   ├───gameplay
+│   │   │   │   │   ├───conditions
+│   │   │   │   │   ├───effectors
+│   │   │   │   │   │   ├───custom
+│   │   │   │   │   │   ├───damage
+│   │   │   │   │   │   ├───newperk
+│   │   │   │   │   │   ├───perk
+│   │   │   │   │   │   └───singulars
+│   │   │   │   │   └───prereqs
+│   │   │   │   │       ├───damage
+│   │   │   │   │       ├───devices
+│   │   │   │   │       ├───items
+│   │   │   │   │       ├───playerDevelopment
+│   │   │   │   │       ├───psm
+│   │   │   │   │       ├───puppet
+│   │   │   │   │       ├───ui
+│   │   │   │   │       └───weapon
+│   │   │   │   ├───input
+│   │   │   │   ├───math
+│   │   │   │   ├───misc
+│   │   │   │   ├───physics
+│   │   │   │   ├───quest
+│   │   │   │   ├───resource
+│   │   │   │   ├───systems
+│   │   │   │   │   ├───hud
+│   │   │   │   │   │   └───modules
+│   │   │   │   │   ├───prevention
+│   │   │   │   │   └───vision
+│   │   │   │   ├───ui
+│   │   │   │   │   ├───baseControllers
+│   │   │   │   │   ├───baseWidgets
+│   │   │   │   │   ├───comboBoxControllers
+│   │   │   │   │   ├───listControllers
+│   │   │   │   │   └───views
+│   │   │   │   └───world
+│   │   │   ├───cyberpunk
+│   │   │   │   ├───activityCardsManager
+│   │   │   │   ├───ai
+│   │   │   │   │   ├───commands
+│   │   │   │   │   ├───Conditions
+│   │   │   │   │   │   └───ReactionConditions
+│   │   │   │   │   ├───delegates
+│   │   │   │   │   ├───roles
+│   │   │   │   │   └───Tasks
+│   │   │   │   │       └───ReactionTasks
+│   │   │   │   ├───containers
+│   │   │   │   ├───damage
+│   │   │   │   ├───debug
+│   │   │   │   │   └───strike
+│   │   │   │   │       └───durationModifiers
+│   │   │   │   ├───devices
+│   │   │   │   │   ├───activated
+│   │   │   │   │   ├───aoeSystem
+│   │   │   │   │   ├───apartmentScreen
+│   │   │   │   │   ├───arcadeMachines
+│   │   │   │   │   ├───barbedWire
+│   │   │   │   │   ├───basicDistractionDevice
+│   │   │   │   │   ├───billboard
+│   │   │   │   │   ├───blindingLights
+│   │   │   │   │   ├───cameras
+│   │   │   │   │   ├───candle
+│   │   │   │   │   ├───cleaningMachine
+│   │   │   │   │   ├───components
+│   │   │   │   │   ├───confessionBooth
+│   │   │   │   │   ├───conveyor
+│   │   │   │   │   ├───core
+│   │   │   │   │   │   ├───deviceOperations
+│   │   │   │   │   │   ├───gameplayEffects
+│   │   │   │   │   │   └───peripherals
+│   │   │   │   │   ├───destructible
+│   │   │   │   │   ├───disassemblable
+│   │   │   │   │   ├───disposal
+│   │   │   │   │   ├───door
+│   │   │   │   │   ├───dropPoint
+│   │   │   │   │   ├───elevator
+│   │   │   │   │   │   └───numericDisplay
+│   │   │   │   │   ├───exitLight
+│   │   │   │   │   ├───explosive
+│   │   │   │   │   │   ├───c4
+│   │   │   │   │   │   └───LaserMine
+│   │   │   │   │   ├───FactInvoker
+│   │   │   │   │   ├───fastTravel
+│   │   │   │   │   ├───forklift
+│   │   │   │   │   ├───frame
+│   │   │   │   │   ├───genericDevice
+│   │   │   │   │   ├───holodevice
+│   │   │   │   │   ├───holoSigns
+│   │   │   │   │   ├───homeAppliances
+│   │   │   │   │   │   ├───fridge
+│   │   │   │   │   │   ├───mediaDevices
+│   │   │   │   │   │   │   ├───holoFeeder
+│   │   │   │   │   │   │   ├───holoTable
+│   │   │   │   │   │   │   ├───jukebox
+│   │   │   │   │   │   │   ├───radio
+│   │   │   │   │   │   │   └───tvs
+│   │   │   │   │   │   ├───toilet
+│   │   │   │   │   │   ├───window
+│   │   │   │   │   │   └───windowBlinders
+│   │   │   │   │   ├───intercom
+│   │   │   │   │   ├───interpreters
+│   │   │   │   │   ├───ladders
+│   │   │   │   │   ├───lcdScreens
+│   │   │   │   │   ├───lootContainer
+│   │   │   │   │   ├───masters
+│   │   │   │   │   │   ├───securityAlarm
+│   │   │   │   │   │   ├───smartHouse
+│   │   │   │   │   │   ├───smartWindows
+│   │   │   │   │   │   ├───soundSystem
+│   │   │   │   │   │   └───systems
+│   │   │   │   │   │       └───securitySystem
+│   │   │   │   │   ├───movable
+│   │   │   │   │   ├───openPath
+│   │   │   │   │   ├───platform
+│   │   │   │   │   ├───portal
+│   │   │   │   │   ├───recreation
+│   │   │   │   │   ├───roadBlock
+│   │   │   │   │   ├───roboticArms
+│   │   │   │   │   ├───security
+│   │   │   │   │   ├───securityTurret
+│   │   │   │   │   │   └───glitchedTurret_pop
+│   │   │   │   │   ├───skillChecks
+│   │   │   │   │   ├───smokeMachine
+│   │   │   │   │   ├───sniperNest
+│   │   │   │   │   ├───speakers
+│   │   │   │   │   ├───stash
+│   │   │   │   │   ├───traffic
+│   │   │   │   │   ├───UI
+│   │   │   │   │   │   ├───accessPoint
+│   │   │   │   │   │   ├───actionButtons
+│   │   │   │   │   │   ├───apartmentScreen
+│   │   │   │   │   │   ├───arcadeMachine
+│   │   │   │   │   │   ├───backDoor
+│   │   │   │   │   │   ├───computer
+│   │   │   │   │   │   ├───confessional
+│   │   │   │   │   │   ├───core
+│   │   │   │   │   │   ├───dataTerm
+│   │   │   │   │   │   ├───door
+│   │   │   │   │   │   ├───drop_point_terminal
+│   │   │   │   │   │   ├───electricBox
+│   │   │   │   │   │   ├───elevator
+│   │   │   │   │   │   ├───interactiveSigns
+│   │   │   │   │   │   ├───intercom
+│   │   │   │   │   │   ├───internet
+│   │   │   │   │   │   ├───jukebox
+│   │   │   │   │   │   ├───layout
+│   │   │   │   │   │   ├───lcdScreen
+│   │   │   │   │   │   ├───ncartTimeTable
+│   │   │   │   │   │   ├───network
+│   │   │   │   │   │   ├───radio
+│   │   │   │   │   │   ├───smartHouse
+│   │   │   │   │   │   ├───smartWindow
+│   │   │   │   │   │   ├───systems
+│   │   │   │   │   │   ├───terminal
+│   │   │   │   │   │   ├───tv
+│   │   │   │   │   │   └───vendingMachine
+│   │   │   │   │   ├───utilities
+│   │   │   │   │   │   ├───chestPress
+│   │   │   │   │   │   ├───electricLight
+│   │   │   │   │   │   ├───fan
+│   │   │   │   │   │   ├───netrunner
+│   │   │   │   │   │   ├───perkTraining
+│   │   │   │   │   │   └───weaponTraining
+│   │   │   │   │   ├───various
+│   │   │   │   │   ├───vehicles
+│   │   │   │   │   ├───vendingMachines
+│   │   │   │   │   ├───ventilation_system
+│   │   │   │   │   ├───virtual
+│   │   │   │   │   └───wardrobe
+│   │   │   │   ├───global
+│   │   │   │   │   └───localization
+│   │   │   │   ├───helpers
+│   │   │   │   ├───interactions
+│   │   │   │   ├───items
+│   │   │   │   │   ├───actions
+│   │   │   │   │   ├───combat_gadgets
+│   │   │   │   │   │   └───mines
+│   │   │   │   │   ├───cyberware
+│   │   │   │   │   ├───drill_machine
+│   │   │   │   │   └───melee
+│   │   │   │   ├───managers
+│   │   │   │   ├───muppet
+│   │   │   │   ├───network
+│   │   │   │   │   └───systems
+│   │   │   │   ├───NPC
+│   │   │   │   │   └───components
+│   │   │   │   ├───photomode
+│   │   │   │   ├───player
+│   │   │   │   │   └───psm
+│   │   │   │   │       ├───inputOutputData
+│   │   │   │   │       └───on_demand
+│   │   │   │   ├───projectiles
+│   │   │   │   │   └───projectile_launcher
+│   │   │   │   ├───prototypes
+│   │   │   │   ├───puppet
+│   │   │   │   ├───quest
+│   │   │   │   ├───randomization
+│   │   │   │   ├───scene
+│   │   │   │   ├───strike
+│   │   │   │   │   ├───executors
+│   │   │   │   │   └───filters
+│   │   │   │   ├───systems
+│   │   │   │   │   └───marketSystem
+│   │   │   │   ├───takedown
+│   │   │   │   ├───timeDilation
+│   │   │   │   ├───triggers
+│   │   │   │   ├───UI
+│   │   │   │   │   ├───activityLog
+│   │   │   │   │   ├───blackboard
+│   │   │   │   │   ├───common
+│   │   │   │   │   ├───cursors
+│   │   │   │   │   ├───cyberware
+│   │   │   │   │   ├───damageDigits
+│   │   │   │   │   ├───data
+│   │   │   │   │   ├───events
+│   │   │   │   │   ├───frame
+│   │   │   │   │   ├───fullscreen
+│   │   │   │   │   │   ├───backpack
+│   │   │   │   │   │   ├───benchmark
+│   │   │   │   │   │   ├───briefing
+│   │   │   │   │   │   ├───button_help_bar
+│   │   │   │   │   │   ├───codex
+│   │   │   │   │   │   │   └───gallery
+│   │   │   │   │   │   ├───common
+│   │   │   │   │   │   ├───cooldowns
+│   │   │   │   │   │   ├───crafting
+│   │   │   │   │   │   ├───credits
+│   │   │   │   │   │   ├───cyberware
+│   │   │   │   │   │   ├───dlc
+│   │   │   │   │   │   ├───engagement_screen
+│   │   │   │   │   │   ├───fastTravel
+│   │   │   │   │   │   ├───glamdoc
+│   │   │   │   │   │   ├───hub
+│   │   │   │   │   │   ├───ingame
+│   │   │   │   │   │   ├───initializeuser_screen
+│   │   │   │   │   │   ├───inventory
+│   │   │   │   │   │   ├───loading_screen
+│   │   │   │   │   │   ├───map
+│   │   │   │   │   │   ├───metro_map
+│   │   │   │   │   │   ├───notification
+│   │   │   │   │   │   ├───perks
+│   │   │   │   │   │   │   └───newPerks
+│   │   │   │   │   │   ├───phone_sms
+│   │   │   │   │   │   ├───photoMode
+│   │   │   │   │   │   ├───pregame
+│   │   │   │   │   │   ├───quest_log
+│   │   │   │   │   │   ├───ripperdoc
+│   │   │   │   │   │   ├───settings
+│   │   │   │   │   │   ├───social
+│   │   │   │   │   │   ├───stats
+│   │   │   │   │   │   ├───storage
+│   │   │   │   │   │   ├───tarot
+│   │   │   │   │   │   ├───time_management
+│   │   │   │   │   │   ├───vendor
+│   │   │   │   │   │   └───wardrobeDevice
+│   │   │   │   │   ├───hud
+│   │   │   │   │   │   ├───custom
+│   │   │   │   │   │   ├───cyberwareBreach
+│   │   │   │   │   │   ├───phone
+│   │   │   │   │   │   ├───phone_dialer
+│   │   │   │   │   │   ├───ponr
+│   │   │   │   │   │   ├───scanner
+│   │   │   │   │   │   └───vehicle
+│   │   │   │   │   ├───interactions
+│   │   │   │   │   ├───inventory
+│   │   │   │   │   ├───mappins
+│   │   │   │   │   ├───menus
+│   │   │   │   │   ├───miniGames
+│   │   │   │   │   │   ├───Advanced
+│   │   │   │   │   │   ├───panzer
+│   │   │   │   │   │   ├───quadRacer
+│   │   │   │   │   │   └───roachRace
+│   │   │   │   │   ├───Player
+│   │   │   │   │   ├───popups
+│   │   │   │   │   ├───quests
+│   │   │   │   │   ├───radialWheel
+│   │   │   │   │   ├───subtitles
+│   │   │   │   │   ├───tooltips
+│   │   │   │   │   │   └───newTooltip
+│   │   │   │   │   ├───vehicles
+│   │   │   │   │   ├───weapons
+│   │   │   │   │   │   ├───crosshairs
+│   │   │   │   │   │   │   ├───custom
+│   │   │   │   │   │   │   │   └───militech
+│   │   │   │   │   │   │   ├───detail
+│   │   │   │   │   │   │   ├───jailbreak
+│   │   │   │   │   │   │   ├───lmgs
+│   │   │   │   │   │   │   │   └───con_arms
+│   │   │   │   │   │   │   ├───melee
+│   │   │   │   │   │   │   ├───pistols
+│   │   │   │   │   │   │   │   └───militech
+│   │   │   │   │   │   │   ├───revolvers
+│   │   │   │   │   │   │   │   └───malorian
+│   │   │   │   │   │   │   ├───shotguns
+│   │   │   │   │   │   │   │   └───con_arms
+│   │   │   │   │   │   │   └───submachineguns
+│   │   │   │   │   │   │       └───militech
+│   │   │   │   │   │   ├───rifles
+│   │   │   │   │   │   └───shotguns
+│   │   │   │   │   ├───widgets
+│   │   │   │   │   │   ├───autodrive
+│   │   │   │   │   │   ├───braindance
+│   │   │   │   │   │   ├───carModding
+│   │   │   │   │   │   ├───compass
+│   │   │   │   │   │   │   └───stealth_zones
+│   │   │   │   │   │   ├───contextMenus
+│   │   │   │   │   │   ├───cpo
+│   │   │   │   │   │   ├───cursors
+│   │   │   │   │   │   ├───damage_indicator
+│   │   │   │   │   │   ├───debug
+│   │   │   │   │   │   │   └───artist_test_area
+│   │   │   │   │   │   ├───dpad_hint
+│   │   │   │   │   │   ├───healthbar
+│   │   │   │   │   │   ├───hud_button_hints
+│   │   │   │   │   │   ├───hud_progress_bar
+│   │   │   │   │   │   ├───inputHints
+│   │   │   │   │   │   ├───minimap
+│   │   │   │   │   │   ├───notifications
+│   │   │   │   │   │   ├───quickhacks
+│   │   │   │   │   │   ├───shared
+│   │   │   │   │   │   ├───timer
+│   │   │   │   │   │   └───wanted
+│   │   │   │   │   └───wrappers
+│   │   │   │   └───vehicles
+│   │   │   ├───exec
+│   │   │   ├───mods
+│   │   │   │   └───codeware
+│   │   │   ├───samples
+│   │   │   │   └───ink
+│   │   │   │       ├───gym_ui
+│   │   │   │       └───techqa_temp
+│   │   │   │           └───template
+│   │   │   └───tests
+│   │   │       ├───functionalFramework
+│   │   │       ├───functionalTestsUtils
+│   │   │       │   └───AT_UI
+│   │   │       └───GTFBackend
+│   │   └───tweaks
+│   │       ├───base
+│   │       │   └───gameplay
+│   │       │       └───static_data
+│   │       │           ├───camera
+│   │       │           ├───database
+│   │       │           │   ├───achievements
+│   │       │           │   ├───advertisements
+│   │       │           │   │   └───brands
+│   │       │           │   │       └───vending_machines
+│   │       │           │   ├───ai
+│   │       │           │   │   ├───actions
+│   │       │           │   │   │   ├───library
+│   │       │           │   │   │   ├───packages
+│   │       │           │   │   │   │   ├───drone
+│   │       │           │   │   │   │   ├───factions
+│   │       │           │   │   │   │   │   ├───boss
+│   │       │           │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   ├───corpo
+│   │       │           │   │   │   │   │   │   ├───android
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───assault
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───generic
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───netrunner
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   └───support
+│   │       │           │   │   │   │   │   │       └───weapon_packages
+│   │       │           │   │   │   │   │   ├───gang
+│   │       │           │   │   │   │   │   │   ├───android
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───assault
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───generic
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   ├───netrunner
+│   │       │           │   │   │   │   │   │   │   └───weapon_packages
+│   │       │           │   │   │   │   │   │   └───support
+│   │       │           │   │   │   │   │   │       └───weapon_packages
+│   │       │           │   │   │   │   │   └───tutorial
+│   │       │           │   │   │   │   │       └───melee
+│   │       │           │   │   │   │   ├───generic
+│   │       │           │   │   │   │   └───spiderbot
+│   │       │           │   │   │   └───test
+│   │       │           │   │   │       └───weapon_archetypes
+│   │       │           │   │   ├───archetype_data
+│   │       │           │   │   ├───attack_patterns
+│   │       │           │   │   ├───cover_selection
+│   │       │           │   │   ├───debug
+│   │       │           │   │   ├───enums
+│   │       │           │   │   ├───item_conditions
+│   │       │           │   │   ├───lights
+│   │       │           │   │   ├───movement_policy
+│   │       │           │   │   ├───off_mesh_link_tags
+│   │       │           │   │   ├───reactions
+│   │       │           │   │   ├───squads
+│   │       │           │   │   ├───threattracking
+│   │       │           │   │   └───time_between_hits
+│   │       │           │   ├───aim_assist
+│   │       │           │   ├───arcade_minigames
+│   │       │           │   │   ├───roach_race
+│   │       │           │   │   ├───shooter
+│   │       │           │   │   └───tank
+│   │       │           │   ├───attachable_objects
+│   │       │           │   ├───attachment_slot
+│   │       │           │   ├───attack
+│   │       │           │   │   └───melee
+│   │       │           │   ├───attitude
+│   │       │           │   ├───bounties
+│   │       │           │   ├───camera
+│   │       │           │   │   └───scenes
+│   │       │           │   ├───carriable
+│   │       │           │   ├───characters
+│   │       │           │   │   ├───appearances
+│   │       │           │   │   ├───bases
+│   │       │           │   │   ├───npcs
+│   │       │           │   │   │   ├───records
+│   │       │           │   │   │   │   ├───crowds
+│   │       │           │   │   │   │   ├───encounters
+│   │       │           │   │   │   │   │   ├───main_quests
+│   │       │           │   │   │   │   │   └───side_quests
+│   │       │           │   │   │   │   ├───ethnicities
+│   │       │           │   │   │   │   ├───gameplay
+│   │       │           │   │   │   │   │   ├───base_quest
+│   │       │           │   │   │   │   │   └───factions
+│   │       │           │   │   │   │   ├───gyms
+│   │       │           │   │   │   │   ├───quest
+│   │       │           │   │   │   │   │   ├───city_scenes
+│   │       │           │   │   │   │   │   ├───combat_events
+│   │       │           │   │   │   │   │   ├───main_characters
+│   │       │           │   │   │   │   │   ├───media
+│   │       │           │   │   │   │   │   ├───mini_world_stories
+│   │       │           │   │   │   │   │   ├───minor_activities
+│   │       │           │   │   │   │   │   ├───minor_quests
+│   │       │           │   │   │   │   │   ├───quests
+│   │       │           │   │   │   │   │   ├───sidequests
+│   │       │           │   │   │   │   │   ├───street_stories
+│   │       │           │   │   │   │   │   └───vendors
+│   │       │           │   │   │   │   └───squads
+│   │       │           │   │   │   └───stats
+│   │       │           │   │   ├───player
+│   │       │           │   │   └───subcharacters
+│   │       │           │   ├───codex
+│   │       │           │   ├───content_assignment
+│   │       │           │   ├───cpo
+│   │       │           │   │   ├───ai
+│   │       │           │   │   │   └───actions
+│   │       │           │   │   │       └───archetypes
+│   │       │           │   │   ├───ai_director
+│   │       │           │   │   ├───attacks
+│   │       │           │   │   ├───attitude
+│   │       │           │   │   ├───chatters
+│   │       │           │   │   ├───devices
+│   │       │           │   │   ├───items
+│   │       │           │   │   │   ├───categories
+│   │       │           │   │   │   └───loadouts
+│   │       │           │   │   ├───mappins
+│   │       │           │   │   ├───ping_system
+│   │       │           │   │   ├───progression_builds
+│   │       │           │   │   └───status_effects
+│   │       │           │   ├───curves
+│   │       │           │   ├───damage_types
+│   │       │           │   ├───devices
+│   │       │           │   ├───device_fx
+│   │       │           │   ├───device_quest_restrictions
+│   │       │           │   ├───dynamic_spawn_system
+│   │       │           │   ├───effectors
+│   │       │           │   ├───environment
+│   │       │           │   │   ├───damage
+│   │       │           │   │   └───lighting
+│   │       │           │   ├───equipment_areas
+│   │       │           │   ├───facials
+│   │       │           │   ├───factions
+│   │       │           │   ├───fasttravel
+│   │       │           │   ├───fast_travel_bink_data
+│   │       │           │   ├───focus_clues
+│   │       │           │   ├───footsteps
+│   │       │           │   ├───functional_tests
+│   │       │           │   ├───fx_package
+│   │       │           │   ├───gameplay_logic_packages
+│   │       │           │   ├───global_tv
+│   │       │           │   │   └───news
+│   │       │           │   ├───gmpl_abilities
+│   │       │           │   ├───gog_rewards
+│   │       │           │   ├───hud
+│   │       │           │   │   └───hudenhancers
+│   │       │           │   ├───input
+│   │       │           │   │   └───patterns
+│   │       │           │   │       ├───actions
+│   │       │           │   │       │   ├───charge_attack
+│   │       │           │   │       │   ├───dodge_backward
+│   │       │           │   │       │   ├───dodge_forward
+│   │       │           │   │       │   ├───dodge_left
+│   │       │           │   │       │   ├───dodge_right
+│   │       │           │   │       │   ├───healing
+│   │       │           │   │       │   ├───melee_attack_heavy
+│   │       │           │   │       │   ├───melee_attack_normal
+│   │       │           │   │       │   ├───melee_block
+│   │       │           │   │       │   ├───quick_throw
+│   │       │           │   │       │   └───reload
+│   │       │           │   │       └───archived
+│   │       │           │   ├───interactions
+│   │       │           │   ├───items
+│   │       │           │   │   ├───ammo
+│   │       │           │   │   ├───category
+│   │       │           │   │   ├───check_type
+│   │       │           │   │   ├───clothing
+│   │       │           │   │   │   ├───face
+│   │       │           │   │   │   ├───feet
+│   │       │           │   │   │   ├───head
+│   │       │           │   │   │   ├───inner_chest
+│   │       │           │   │   │   ├───legs
+│   │       │           │   │   │   ├───misc
+│   │       │           │   │   │   └───outer_chest
+│   │       │           │   │   ├───consumables
+│   │       │           │   │   ├───crafting
+│   │       │           │   │   ├───cyberware
+│   │       │           │   │   │   ├───arms
+│   │       │           │   │   │   ├───attunements
+│   │       │           │   │   │   ├───cardiovascular_system
+│   │       │           │   │   │   ├───eyes
+│   │       │           │   │   │   ├───frontal_cortex
+│   │       │           │   │   │   ├───hands
+│   │       │           │   │   │   ├───immune_system
+│   │       │           │   │   │   ├───integumentary_system
+│   │       │           │   │   │   ├───legs
+│   │       │           │   │   │   ├───musculoskeletal_system
+│   │       │           │   │   │   ├───nervous_system
+│   │       │           │   │   │   ├───system_replacement
+│   │       │           │   │   │   └───variants
+│   │       │           │   │   ├───gadgets
+│   │       │           │   │   ├───misc
+│   │       │           │   │   ├───parent_attachment_type
+│   │       │           │   │   ├───prices
+│   │       │           │   │   ├───projectiles
+│   │       │           │   │   ├───quality
+│   │       │           │   │   ├───quest
+│   │       │           │   │   ├───splinters
+│   │       │           │   │   ├───tokens
+│   │       │           │   │   ├───type
+│   │       │           │   │   └───weapons
+│   │       │           │   │       ├───melee
+│   │       │           │   │       │   ├───bases
+│   │       │           │   │       │   └───presets
+│   │       │           │   │       ├───parts
+│   │       │           │   │       ├───ranged
+│   │       │           │   │       │   ├───attachments
+│   │       │           │   │       │   ├───bases
+│   │       │           │   │       │   ├───custom
+│   │       │           │   │       │   │   ├───custom_vehicle_weapons
+│   │       │           │   │       │   │   ├───drone_weapons
+│   │       │           │   │       │   │   ├───militech_hmg
+│   │       │           │   │       │   │   └───panzer_weapons
+│   │       │           │   │       │   ├───grenadelauncher
+│   │       │           │   │       │   ├───handguns
+│   │       │           │   │       │   │   ├───chao
+│   │       │           │   │       │   │   ├───kappa
+│   │       │           │   │       │   │   ├───kenshin
+│   │       │           │   │       │   │   ├───lexington
+│   │       │           │   │       │   │   ├───liberty
+│   │       │           │   │       │   │   ├───nue
+│   │       │           │   │       │   │   ├───omaha
+│   │       │           │   │       │   │   ├───slaughtomatic
+│   │       │           │   │       │   │   ├───unity
+│   │       │           │   │       │   │   └───yukimura
+│   │       │           │   │       │   ├───lmgs
+│   │       │           │   │       │   │   ├───defender
+│   │       │           │   │       │   │   └───ma70
+│   │       │           │   │       │   ├───revolvers
+│   │       │           │   │       │   │   ├───burya
+│   │       │           │   │       │   │   ├───crusher
+│   │       │           │   │       │   │   ├───malorian_overture
+│   │       │           │   │       │   │   ├───malorian_silverhand
+│   │       │           │   │       │   │   ├───nova
+│   │       │           │   │       │   │   └───quasar
+│   │       │           │   │       │   ├───rifles
+│   │       │           │   │       │   │   ├───achilles
+│   │       │           │   │       │   │   ├───ajax
+│   │       │           │   │       │   │   ├───ashura
+│   │       │           │   │       │   │   ├───copperhead
+│   │       │           │   │       │   │   ├───grad
+│   │       │           │   │       │   │   ├───kolac
+│   │       │           │   │       │   │   ├───kyubi
+│   │       │           │   │       │   │   ├───masamune
+│   │       │           │   │       │   │   ├───nekomata
+│   │       │           │   │       │   │   ├───pozhar
+│   │       │           │   │       │   │   ├───sidewinder
+│   │       │           │   │       │   │   ├───sor
+│   │       │           │   │       │   │   └───umbra
+│   │       │           │   │       │   ├───rocketlauncher
+│   │       │           │   │       │   ├───shotguns
+│   │       │           │   │       │   │   ├───carnage
+│   │       │           │   │       │   │   ├───igla
+│   │       │           │   │       │   │   ├───palica
+│   │       │           │   │       │   │   ├───satara
+│   │       │           │   │       │   │   ├───tactician
+│   │       │           │   │       │   │   ├───testera
+│   │       │           │   │       │   │   └───zhuo
+│   │       │           │   │       │   └───submachineguns
+│   │       │           │   │       │       ├───dian
+│   │       │           │   │       │       ├───guillotine
+│   │       │           │   │       │       ├───pulsar
+│   │       │           │   │       │       ├───saratoga
+│   │       │           │   │       │       ├───senkoh
+│   │       │           │   │       │       └───shingen
+│   │       │           │   │       └───smart_gun_config
+│   │       │           │   ├───lookat_presets
+│   │       │           │   ├───loot
+│   │       │           │   │   ├───ce
+│   │       │           │   │   ├───contextual
+│   │       │           │   │   ├───districts
+│   │       │           │   │   │   ├───badlands
+│   │       │           │   │   │   ├───city_center
+│   │       │           │   │   │   ├───heywood
+│   │       │           │   │   │   ├───pacifica
+│   │       │           │   │   │   ├───santo_domingo
+│   │       │           │   │   │   ├───watson
+│   │       │           │   │   │   └───westbrook
+│   │       │           │   │   ├───factions
+│   │       │           │   │   ├───generic_loot
+│   │       │           │   │   ├───gym_ccl
+│   │       │           │   │   ├───gym_tech_gmpl
+│   │       │           │   │   ├───gym_ui
+│   │       │           │   │   ├───ma
+│   │       │           │   │   ├───main_quests
+│   │       │           │   │   ├───ms
+│   │       │           │   │   ├───side_quests
+│   │       │           │   │   └───sts
+│   │       │           │   ├───mappins
+│   │       │           │   ├───materials
+│   │       │           │   ├───minigame
+│   │       │           │   │   └───enums
+│   │       │           │   ├───minigame_v2
+│   │       │           │   ├───movement_params
+│   │       │           │   ├───multiplayer
+│   │       │           │   ├───network
+│   │       │           │   ├───new_perks
+│   │       │           │   ├───object_actions
+│   │       │           │   ├───perks
+│   │       │           │   ├───personalities
+│   │       │           │   ├───photomode
+│   │       │           │   ├───prereqs
+│   │       │           │   │   └───vision_mode
+│   │       │           │   ├───prevention_system
+│   │       │           │   ├───proficiencies
+│   │       │           │   ├───progression_builds
+│   │       │           │   ├───props
+│   │       │           │   │   ├───misc
+│   │       │           │   │   └───quest
+│   │       │           │   ├───purchase_offers
+│   │       │           │   ├───queries
+│   │       │           │   │   ├───clothing
+│   │       │           │   │   └───cyberware
+│   │       │           │   ├───quest_rewards
+│   │       │           │   ├───quest_system
+│   │       │           │   ├───readables
+│   │       │           │   │   ├───generic
+│   │       │           │   │   ├───main_quests
+│   │       │           │   │   ├───minor_activities
+│   │       │           │   │   ├───minor_quests
+│   │       │           │   │   ├───side_quests
+│   │       │           │   │   ├───street_stories
+│   │       │           │   │   └───world_stories
+│   │       │           │   ├───rpg_actions
+│   │       │           │   ├───rpg_data
+│   │       │           │   ├───scanning
+│   │       │           │   │   ├───main_quests
+│   │       │           │   │   ├───mini_world_stories
+│   │       │           │   │   ├───minor_activities
+│   │       │           │   │   ├───minor_quests
+│   │       │           │   │   ├───side_quests
+│   │       │           │   │   └───street_stories
+│   │       │           │   ├───scene_system
+│   │       │           │   ├───screenmessages
+│   │       │           │   ├───sectors
+│   │       │           │   ├───senses
+│   │       │           │   ├───stats
+│   │       │           │   │   ├───stat_groups
+│   │       │           │   │   └───weapon_stats
+│   │       │           │   ├───status_effect
+│   │       │           │   │   └───status_effect_ai_reactions
+│   │       │           │   ├───stat_pool
+│   │       │           │   ├───stimuli
+│   │       │           │   ├───street_signs
+│   │       │           │   │   ├───higway_signs
+│   │       │           │   │   ├───metro_stations
+│   │       │           │   │   ├───signs
+│   │       │           │   │   └───streets_names
+│   │       │           │   ├───targetingsystem
+│   │       │           │   ├───test_records
+│   │       │           │   ├───ui
+│   │       │           │   │   ├───character_creation
+│   │       │           │   │   ├───character_customization
+│   │       │           │   │   ├───choice_caption
+│   │       │           │   │   ├───crosshairs
+│   │       │           │   │   ├───devices
+│   │       │           │   │   ├───dpad
+│   │       │           │   │   ├───elements
+│   │       │           │   │   ├───glamdoc
+│   │       │           │   │   ├───icons
+│   │       │           │   │   │   ├───generated
+│   │       │           │   │   │   ├───journal
+│   │       │           │   │   │   ├───new_perks
+│   │       │           │   │   │   └───perks
+│   │       │           │   │   ├───icons_generation
+│   │       │           │   │   ├───internet
+│   │       │           │   │   ├───items
+│   │       │           │   │   ├───loading_screen
+│   │       │           │   │   ├───mappin_ui
+│   │       │           │   │   ├───npc
+│   │       │           │   │   ├───quest
+│   │       │           │   │   ├───radio
+│   │       │           │   │   ├───stat_maps
+│   │       │           │   │   ├───tutorials
+│   │       │           │   │   ├───weapons_tooltip
+│   │       │           │   │   └───world_map
+│   │       │           │   ├───vehicles
+│   │       │           │   │   ├───archetypes
+│   │       │           │   │   ├───avs
+│   │       │           │   │   ├───bikes
+│   │       │           │   │   ├───camera_setups
+│   │       │           │   │   ├───cars
+│   │       │           │   │   ├───fx
+│   │       │           │   │   ├───main_characters
+│   │       │           │   │   ├───open_world
+│   │       │           │   │   │   ├───minor_activities
+│   │       │           │   │   │   └───street_stories
+│   │       │           │   │   ├───quest
+│   │       │           │   │   ├───special
+│   │       │           │   │   ├───surfaces
+│   │       │           │   │   │   ├───bikes
+│   │       │           │   │   │   └───cars
+│   │       │           │   │   └───weapons
+│   │       │           │   ├───vendors
+│   │       │           │   ├───vision_mode
+│   │       │           │   ├───weakspots
+│   │       │           │   │   └───effectors
+│   │       │           │   ├───weapons
+│   │       │           │   │   ├───evolutions
+│   │       │           │   │   ├───fx_packages
+│   │       │           │   │   ├───manufacturers
+│   │       │           │   │   └───trigger_modes
+│   │       │           │   ├───weather
+│   │       │           │   └───workspots
+│   │       │           ├───input
+│   │       │           ├───npc
+│   │       │           │   └───cover_selection
+│   │       │           ├───player_state_machine
+│   │       │           │   ├───braindancecontrols
+│   │       │           │   ├───carriedobject
+│   │       │           │   ├───combat
+│   │       │           │   ├───combatgadget
+│   │       │           │   ├───comdevice
+│   │       │           │   ├───consumable
+│   │       │           │   ├───coveraction
+│   │       │           │   ├───cpo
+│   │       │           │   ├───crosshair
+│   │       │           │   ├───equipment
+│   │       │           │   ├───finisher
+│   │       │           │   ├───highlevel
+│   │       │           │   ├───inputcontext
+│   │       │           │   ├───lefthandcyberware
+│   │       │           │   ├───locomotion
+│   │       │           │   ├───locomotionbraindance
+│   │       │           │   ├───locomotionlowgravity
+│   │       │           │   ├───locomotionswimming
+│   │       │           │   ├───locomotiontakedown
+│   │       │           │   ├───locomotiontier3
+│   │       │           │   ├───locomotiontier4
+│   │       │           │   ├───locomotiontier5
+│   │       │           │   ├───melee
+│   │       │           │   ├───minedispenser
+│   │       │           │   ├───non_production
+│   │       │           │   │   └───test
+│   │       │           │   ├───quickslots
+│   │       │           │   ├───reaction
+│   │       │           │   ├───scenesfastforward
+│   │       │           │   ├───shoot
+│   │       │           │   ├───sniper_nest
+│   │       │           │   ├───stamina
+│   │       │           │   ├───statebase
+│   │       │           │   ├───test
+│   │       │           │   ├───timedilation
+│   │       │           │   ├───turret
+│   │       │           │   ├───upperbody
+│   │       │           │   ├───vehicle
+│   │       │           │   ├───weapon
+│   │       │           │   └───zoom
+│   │       │           └───vehicles
+│   │       └───ep1
+│   │           └───gameplay
+│   │               └───static_data
+│   │                   └───database
+│   │                       ├───advertisements
+│   │                       │   └───brands
+│   │                       ├───ai
+│   │                       │   └───actions
+│   │                       │       └───packages
+│   │                       │           └───factions
+│   │                       │               ├───bosses
+│   │                       │               ├───custom
+│   │                       │               └───gang
+│   │                       ├───attachable_objects
+│   │                       ├───attack
+│   │                       ├───attitude
+│   │                       ├───bounties
+│   │                       ├───characters
+│   │                       │   └───npcs
+│   │                       │       └───records
+│   │                       │           ├───ethnicities
+│   │                       │           ├───gameplay
+│   │                       │           ├───openworld
+│   │                       │           │   ├───crowds
+│   │                       │           │   ├───dynamic_events
+│   │                       │           │   ├───encounters
+│   │                       │           │   ├───minor_activities
+│   │                       │           │   ├───sandbox_activities
+│   │                       │           │   ├───street_stories
+│   │                       │           │   └───world_stories
+│   │                       │           ├───quest
+│   │                       │           │   ├───main_characters
+│   │                       │           │   ├───main_quests
+│   │                       │           │   └───minor_quests
+│   │                       │           └───squads
+│   │                       ├───content_assignment
+│   │                       ├───devices
+│   │                       │   └───fx
+│   │                       ├───dynamic_spawn_system
+│   │                       ├───effectors
+│   │                       ├───environment
+│   │                       │   └───damage
+│   │                       ├───factions
+│   │                       ├───fasttravel
+│   │                       ├───fast_travel_bink_data
+│   │                       ├───interactions
+│   │                       ├───items
+│   │                       │   ├───clothing
+│   │                       │   │   ├───face
+│   │                       │   │   ├───feet
+│   │                       │   │   ├───head
+│   │                       │   │   ├───inner_chest
+│   │                       │   │   ├───legs
+│   │                       │   │   └───outer_chest
+│   │                       │   ├───misc
+│   │                       │   ├───open_world
+│   │                       │   ├───quest
+│   │                       │   └───weapons
+│   │                       │       ├───melee
+│   │                       │       │   ├───boss
+│   │                       │       │   └───presets
+│   │                       │       └───ranged
+│   │                       │           ├───attachments
+│   │                       │           ├───custom
+│   │                       │           ├───grenadelauncher
+│   │                       │           │   └───authority
+│   │                       │           ├───handguns
+│   │                       │           │   ├───grit
+│   │                       │           │   └───ticon
+│   │                       │           ├───revolvers
+│   │                       │           │   └───metel
+│   │                       │           ├───rifles
+│   │                       │           │   ├───hercules
+│   │                       │           │   ├───osprey
+│   │                       │           │   └───tech_sniper_rifle
+│   │                       │           └───submachineguns
+│   │                       │               ├───borg4a
+│   │                       │               └───warden
+│   │                       ├───lookat_presets
+│   │                       ├───loot
+│   │                       ├───mappins
+│   │                       ├───minigame_v2
+│   │                       ├───object_actions
+│   │                       ├───progression_builds
+│   │                       ├───props
+│   │                       │   └───quest
+│   │                       ├───quest_rewards
+│   │                       ├───readables
+│   │                       │   ├───dynamic_events
+│   │                       │   ├───generic
+│   │                       │   ├───main_quests
+│   │                       │   ├───minor_quests
+│   │                       │   ├───sandbox_activities
+│   │                       │   ├───street_strories
+│   │                       │   ├───world_encounters
+│   │                       │   └───world_stories
+│   │                       ├───scanning
+│   │                       │   ├───main_quests
+│   │                       │   ├───minor_quests
+│   │                       │   ├───sandbox_activities
+│   │                       │   ├───sts
+│   │                       │   ├───world_encounters
+│   │                       │   └───world_stories
+│   │                       ├───screenmessages
+│   │                       ├───senses
+│   │                       ├───status_effect
+│   │                       ├───street_signs
+│   │                       │   └───street_names
+│   │                       ├───ui
+│   │                       │   ├───crosshairs
+│   │                       │   ├───devices
+│   │                       │   ├───icons
+│   │                       │   ├───loading_screen
+│   │                       │   ├───mappin_ui
+│   │                       │   └───quest
+│   │                       ├───vehicles
+│   │                       │   ├───main_characters
+│   │                       │   ├───open_world
+│   │                       │   └───quest
+│   │                       ├───vendors
+│   │                       ├───weapons
+│   │                       └───weather
+│   └───x64v250
+├───reference-cp25_game_version
+│   └───CpuOptimizer2077
+│       └───CpuOptimizer2077
+├───results
+└───tools
+PS D:\Users\grego\Cayberpunk 2077 Moding Project\AUTO-UPDATER\F-myLIFE>
