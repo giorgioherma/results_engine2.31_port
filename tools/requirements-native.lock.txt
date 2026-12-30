@@ -1,0 +1,6 @@
+﻿capstone==5.0.9
+jpype1 @ file:///D:/GCO-Toolchain/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/pypkg/dist/jpype1-1.5.2-cp312-cp312-win_amd64.whl#sha256=c7b1c2d76d211cab60be16505d32a6b3c9fffc51ce79c68e81a3d48e5effff2d
+packaging==26.4
+pefile==2024.8.26
+pyghidra @ file:///D:/GCO-Toolchain/ghidra_12.2_PUBLIC/Ghidra/Features/PyGhidra/pypkg/dist/pyghidra-3.2.0-py3-none-any.whl#sha256=9a8c4a5825daa51fc1a94c13380c9526c7ceda2e51bdba5e05c6f035c3c6d971
+typing_extensions==4.16.0
