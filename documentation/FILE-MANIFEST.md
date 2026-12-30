@@ -141,7 +141,20 @@ The CP2.5 input directory contains the following resource categories:
 | Native executables and address resources | Native engine analysis |
 | RED4ext distribution | Runtime framework reference |
 
-Use `documentation/tree.txt` and `documentation/tree_dir.txt` to resolve exact directory names and filenames.
+Exact primary paths:
+
+```text
+cp25/
+├── r6_cache250/
+├── RED4ext 2380 1.32.3 2026-12-20T00-48Z 3dwHd9KDq/
+├── redmod250_vanilla_decomp/
+│   ├── bin/
+│   ├── scripts/
+│   └── tweaks/
+└── x64v250-exe_and_addresses/
+```
+
+The supplied scripts tree includes `mods/codeware/`; preserve framework provenance separately from vanilla. Use the detailed inventories for individual filenames.
 
 CP2.5 resources must not be substituted for CP2.31 resources without explicit cross-version analysis.
 
@@ -400,6 +413,6 @@ The workspace inputs and existing RTTI tooling have been assembled.
 
 Repository synchronization completed at commit `15fc20b`.
 
-Remaining preparation includes reconciliation of exact resource paths, documentation references, persistent analysis infrastructure and toolchain qualification.
+Remaining preparation: persistent analysis infrastructure and toolchain qualification under CURRENT-TASK.md.
 
 Optimization research and implementation remain on hold until workspace preparation is complete.

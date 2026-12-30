@@ -16,7 +16,8 @@ When blocked by a decision outside your authority, explain the issue, present th
 
 At the beginning of every session:
 
-- Read `results/CURRENT-TASK.md` and the last 20 lines of `results/PROGRESS.md`.
+- Read `documentation/CURRENT-TASK.md` and the last 20 lines of `documentation/PROGRESS.md`.
+- Read `documentation/FILE-MANIFEST.md`; consult detailed trees only as needed.
 - Verify the working directory, repository and applicable branch.
 - Establish the active assignment, current progress and next authorized action.
 - Retrieve only documentation, source files and evidence relevant to the assignment.
@@ -73,12 +74,13 @@ Maintain one canonical location for each category of information.
 - `CURRENT-TASK.md` — active assignment, scope, execution plan and acceptance criteria.
 - `PROGRESS.md` — append-only execution history and handover.
 - `README.md` — repository purpose and navigation.
+- `FILE-MANIFEST.md` — canonical resource paths and access boundaries.
 - `knowledge/` — reusable verified knowledge.
 - `investigations/` — assignment-specific findings and supporting evidence.
 - `infrastructure/` — tooling, architecture and usage documentation.
 - `validation/` — validation procedures and actual results.
 
-These locations are relative to `results/`. The Git repository root is `F-myLIFE/`; `analysis/` and `tools/` are tracked workspace directories.
+The four operating documents and `FILE-MANIFEST.md` live in `documentation/`; technical knowledge, investigations, infrastructure evidence and validation live in `results/`. The Git repository root is `F-myLIFE/`; `analysis/` and `tools/` are tracked workspace directories.
 
 Inspect existing records before creating new ones. Update canonical records in place and reconcile superseded information.
 

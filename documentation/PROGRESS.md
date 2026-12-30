@@ -65,3 +65,13 @@ Each entry must be self-contained and contain no more than 20 lines. Reference c
 - Evidence: `manifests/cp231.json`, `manifests/cp25.json`, `investigations/archive-search/reference-cp25.md`, and `tools/query_address_map.py`.
 - Blockers: no persistent disassembly/decompilation database for native candidate mapping; reference DLL source/symbols absent.
 - Next action: continue CP2.5 candidate-function research using existing map/binary evidence; record any tool gap and keep CP2.31 mapping independent.
+
+## NR-001 | 2026-12-30 | Infrastructure-only scope reconciliation
+- Status: preparation authorized; optimization research deferred until explicit owner authorization.
+- Owner accepts supplied inputs and CP2.31 modded JSON/text; RTTI hang investigation closed, registry coverage unverified.
+- Workspace paths and documentation ownership reconciled; original archives remain external read-only inputs.
+- Verified remote parent a7fa8cfa; RTTI Diff Explorer CLI/MCP documentation confirms contract 1.1 and 15 tools.
+- Decisions: reuse existing RTTI tooling, address maps and debugger; qualify Ghidra/PyGhidra, archive tooling and persistent indexes before research.
+- Evidence: documentation/FILE-MANIFEST.md, CURRENT-TASK.md, tools/RTTI/v231-v250_rtti_diff/apk/docs/MCP.md.
+- Blockers: local tool availability, MCP operation and persistent database qualification outstanding.
+- Next action: pull main, initialize from root AGENTS.md, inventory existing tooling and execute infrastructure-only plan. Do not resume historical candidate research.
