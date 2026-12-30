@@ -53,3 +53,15 @@ Each entry must be self-contained and contain no more than 20 lines. Reference c
 - Decisions: treat README performance and ordering statements as claims until independently validated; keep CP2.5 and CP2.31 mappings independent.
 - Blockers: no reference implementation source/symbols and no static disassembler/database currently available.
 - Next action: inspect available native binaries/maps for a CP2.5 candidate path; separately inventory searchable REDscript/TweakDB inputs and persistent analysis options.
+
+## NR-001 | 2026-12-30 | Source and native capability inventory
+- Status: ACTIVE; source search capability verified; persistent native database capability remains a blocker.
+- CP2.31 REDscript: 2,078 `.script` files, 20,818,814 bytes; CP2.5: 2,114 files, 21,886,230 bytes. `rg` returned version-specific `PlayerPuppet` hits in both trees.
+- CP2.31 TweakDB source: 2,684 `.tweak` files, 28,674,889 bytes; CP2.5: 2,753 files, 31,393,547 bytes. `rg` returned `Preset_Katana` records in both trees.
+- CP2.31 supplied SDK TweakDB tree and redmod tweak tree were previously verified byte-for-byte by deterministic tree digest (2,684 files; digest `17c5326a4f983bf831745be8b455cafeb0e659e5abe95f92cbb289be0f590322`).
+- Native reuse: version-specific address maps plus `tools/query_address_map.py`; literal ArchiveSearch-name lookup returned no match in either map. No Ghidra/IDA/Capstone executable or persistent analysis DB artifact found in checked workspace/PATH locations; CDB is available for dump debugging.
+- Decisions: preserve separate version source roots and maps; do not infer cross-version semantic equivalence. Do not add a major disassembler dependency without a justified tool decision.
+- Validation: source counts match manifests; representative REDscript and TweakDB text lookups succeeded independently for each version.
+- Evidence: `manifests/cp231.json`, `manifests/cp25.json`, `investigations/archive-search/reference-cp25.md`, and `tools/query_address_map.py`.
+- Blockers: no persistent disassembly/decompilation database for native candidate mapping; reference DLL source/symbols absent.
+- Next action: continue CP2.5 candidate-function research using existing map/binary evidence; record any tool gap and keep CP2.31 mapping independent.
