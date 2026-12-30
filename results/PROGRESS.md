@@ -41,3 +41,15 @@ Each entry must be self-contained and contain no more than 20 lines. Reference c
 - Evidence: `investigations/rtti-dump-hang.md`; local logs under `analysis/rtti-dump-*.log`; supplied artifacts under `analysis/dumps/`.
 - Blockers/uncertainties: no exact loaded DLL/source, handle data omits object names, archive error does not identify the owning process, static dump cannot prove duration or permanent I/O blockage.
 - Next action: publish this diagnostic milestone, then continue independent NR-001 infrastructure and ArchiveSearch research; request exact loaded binary or time-separated capture only if stronger causal proof is needed.
+
+## NR-001 | 2026-12-30 | ArchiveSearch reference pass
+- Status: ACTIVE; reference behavior summarized; engine mapping remains open.
+- Verified from supplied reference files: README describes indexing archive contents and skipping archives unable to contain the file, with lookup winner preserved; README reports no change below 32 archives.
+- Reference author reports 2,471-archive lookup and save-load CPU-work measurements; these are not independently reproduced.
+- CP2.5 reference INI requests `ArchiveSearch=1`, but the supplied log says the fix was left out because this game version differed.
+- Both versioned address maps return zero literal `ArchiveSearch` symbol matches; this does not exclude differently named engine functions.
+- Infrastructure inventory: reusable version-specific maps, RTTI exports, Python address-map lookup and source search exist; no persistent native-analysis database or Ghidra/IDA/Capstone tool was found in the workspace/PATH checks. CDB is installed and was used for the dump.
+- Evidence: `investigations/archive-search/reference-cp25.md`; reference package and `tools/query_address_map.py`.
+- Decisions: treat README performance and ordering statements as claims until independently validated; keep CP2.5 and CP2.31 mappings independent.
+- Blockers: no reference implementation source/symbols and no static disassembler/database currently available.
+- Next action: inspect available native binaries/maps for a CP2.5 candidate path; separately inventory searchable REDscript/TweakDB inputs and persistent analysis options.
