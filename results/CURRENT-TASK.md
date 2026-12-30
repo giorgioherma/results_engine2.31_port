@@ -239,6 +239,31 @@ Document measurable hypotheses, required experiments, unresolved risks and poten
 
 Do not claim performance improvements without measurements.
 
+
+## 7A. Supplemental investigation — CP2.31 RTTI dumper hang
+
+This work item was explicitly added by the project owner after the NR-001 plan was established. Keep it in this file as the sole execution plan. The supplied raw dump is local evidence only and must never be published.
+
+Input dump: `analysis/Cyberpunk2077.DMP` (CP2.31 modded process).
+
+Investigate the RTTI dumper exporter hang using the dump and the existing RTTI dumper / explorer infrastructure. Prioritize:
+
+- Full thread stacks, wait states and the actual stalled C# exporter thread.
+- Thread 13472 (`0x34A0`) and its network I/O wait; test whether this is causal or incidental.
+- Open handles for `$LuaProxy$IScriptable.cs` and `cp77enums.cs`.
+- Correlation with the RTTI dumper source and exporter execution order.
+- Completeness and consistency of JSON and text exports.
+
+Establish the failure mechanism from evidence before proposing a change. Do not modify the raw dump, game inputs, game installations or deployed mod files. Diagnostic tools may be installed or configured only within workspace boundaries. Keep the 11.5 GB dump local; publish only scoped diagnostic metadata, analysis tooling and findings that do not contain raw memory or protected game data.
+
+Supplemental acceptance criteria:
+
+- RTTI01: Dump format, target architecture/process context and available streams verified without changing the dump.
+- RTTI02: Exporter thread and all relevant thread wait/stack evidence identified, or a specific tool/evidence limitation documented.
+- RTTI03: Thread 13472 network wait and both requested file handles correlated against source and execution order.
+- RTTI04: JSON and text export completeness checked against exporter behavior and available output artifacts.
+- RTTI05: Failure mechanism supported by evidence; alternatives and unresolved facts separated.
+- RTTI06: Raw dump remains local and unchanged; only permitted diagnostic summaries/tooling are published.
 ## 8. Publishing policy
 
 Follow the repository synchronization rules in `results/AGENTS.md`. Publish all research outputs at meaningful milestones, including generated data, analysis artifacts and tooling. The root `.gitignore` excludes only the three original input directories. Do not introduce additional arbitrary exclusions or publication gates. Record technical or redistribution limitations in `PROGRESS.md`.

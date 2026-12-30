@@ -28,3 +28,16 @@ Each entry must be self-contained and contain no more than 20 lines. Reference c
 - Blockers: previous instruction/publication gates superseded; native analysis tool availability remains unknown.
 - Evidence: prior initialization inventory migrated from CURRENT-TASK.md; pre-cleanup Git revision 60722533eeb0d90ddeb794c3b4fff66a69f3b109.
 - Next action: pull latest main, read instructions and resume infrastructure inventory; establish manifests and available analysis capabilities without repeating verified work.
+
+## NR-001 / RTTI-01 | 2026-12-30 | Dump and export analysis
+- Status: ACTIVE; snapshot mechanism supported, exact loaded source not matched.
+- Verified: x64 full-memory minidump, 94 threads; CDB 10.0.28000.1839 used with local symbols; raw dump remains local and unmodified.
+- Thread 13472 (`0x34A0`) is in Winsock `select` with negligible CPU use; no evidence makes this network wait causal.
+- GameThread waits on an AppearanceRuntimePlugin mutex while thread `0xD5E0` is in synchronous `WriteFile`/`fflush` on the same lock path; buffer begins with plugin mount-log text.
+- Supplied output tree: JSON 22,120/22,120 parse, text 22,120/22,120 nonempty, normalized paths match; two requested C# outputs are short incomplete prefixes. ZIP CRC passes and omits those two files.
+- Source sequence in local Explorer Edition supports text -> JSON -> C#, but its Alternative DLL is not the loaded `RED4.RTTIDumper-2.31.dll`; source identity remains unproven.
+- Owner-reported ZIP error names the same two C# files and says another process had them open; archive omission and incomplete prefixes corroborate concurrent unavailability, but not that packaging caused the game stall.
+- Decisions: keep raw dump, output files and raw debugger logs local; publish scoped findings and parser only.
+- Evidence: `investigations/rtti-dump-hang.md`; local logs under `analysis/rtti-dump-*.log`; supplied artifacts under `analysis/dumps/`.
+- Blockers/uncertainties: no exact loaded DLL/source, handle data omits object names, archive error does not identify the owning process, static dump cannot prove duration or permanent I/O blockage.
+- Next action: publish this diagnostic milestone, then continue independent NR-001 infrastructure and ArchiveSearch research; request exact loaded binary or time-separated capture only if stronger causal proof is needed.

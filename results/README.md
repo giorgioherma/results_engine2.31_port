@@ -33,6 +33,8 @@ Read `AGENTS.md`, `CURRENT-TASK.md` and the last 20 lines of `PROGRESS.md` befor
 
 Consult the relevant knowledge, investigation and infrastructure records as required by the active assignment.
 
+Current investigation: [CP2.31 RTTI dumper hang](investigations/rtti-dump-hang.md).
+
 ## Repository
 
 - Research: `giorgioherma/results_engine2.31_port`

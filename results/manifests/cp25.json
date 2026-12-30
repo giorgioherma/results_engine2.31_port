@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "CP2.5",
+  "inputRoot": "cp25",
+  "hashAlgorithm": "SHA-256",
+  "generator": {
+    "path": "tools/build_input_manifest.py",
+    "pythonVersion": "3.14.11"
+  },
+  "files": [
+    {
+      "relativePath": "x64v250/Cyberpunk2077.exe",
+      "sizeBytes": 66704848,
+      "sha256": "d36e74c47592e9c656ae250078cb40b2be63c782af5bfbeff2280d43e653fab4",
+      "classification": "game executable",
+      "toolOrFrameworkVersion": "CP2.5 owner-accepted input"
+    },
+    {
+      "relativePath": "x64v250/cyberpunk2077_addresses.json",
+      "sizeBytes": 149609279,
+      "sha256": "eab304f38074145ab5ef53e2aa741576ba00674138761fafff23252005948fd4",
+      "classification": "version-specific address map",
+      "toolOrFrameworkVersion": "linker-map tool version not encoded"
+    },
+    {
+      "relativePath": "cache250/final.redscripts",
+      "sizeBytes": 19280419,
+      "sha256": "b78043064ae90fb80861b0d885d1c8dbcd22070f1db71f20664d19f2d83c4aac",
+      "classification": "compiled REDscript cache",
+      "toolOrFrameworkVersion": "CP2.5 owner-accepted input"
+    },
+    {
+      "relativePath": "cache250/tweakdb.bin",
+      "sizeBytes": 44143434,
+      "sha256": "0d48b6acc1a40430afbff77ef41b00b7f06759c297425a6e6767f56446c6075d",
+      "classification": "compiled base TweakDB cache",
+      "toolOrFrameworkVersion": "CP2.5 owner-accepted input"
+    },
+    {
+      "relativePath": "cache250/tweakdb_ep1.bin",
+      "sizeBytes": 50350405,
+      "sha256": "5ba1b2b79486f91a8bc5e789d641a08963fc5024e54c562759376176e9fe7fd1",
+      "classification": "compiled expansion TweakDB cache",
+      "toolOrFrameworkVersion": "CP2.5 owner-accepted input"
+    },
+    {
+      "relativePath": "RED4ext 2380 1.32.3 2026-12-20T00-48Z 3dwHd9KDq/red4ext/RED4ext.dll",
+      "sizeBytes": 1250304,
+      "sha256": "d73eacc37a432fcd5fa0fa941728b33d3c736a9f019cb4f5004154d17c6e5d5c",
+      "classification": "RED4ext framework binary",
+      "toolOrFrameworkVersion": "RED4ext 1.32.3 (PE file metadata)"
+    }
+  ],
+  "sourceTrees": [
+    {
+      "relativePath": "redmod25/scripts",
+      "classification": "supplied REDscript source tree",
+      "toolOrFrameworkVersion": "source version label CP2.5; exact REDmod tool version unknown",
+      "fileCount": 2114,
+      "totalBytes": 21886230,
+      "treeSha256": "39be9dd7f9718bb6768048b8b0fade1d873cf7aa9faec899edc3eea30cf2203e",
+      "treeDigestFormat": "sha256(sorted UTF-8 lines: relative-path<TAB>size<TAB>file-sha256<LF>)"
+    },
+    {
+      "relativePath": "redmod25/tweaks",
+      "classification": "supplied TweakDB source tree",
+      "toolOrFrameworkVersion": "source version label CP2.5; exact REDmod tool version unknown",
+      "fileCount": 2753,
+      "totalBytes": 31393547,
+      "treeSha256": "1ac69cd3cbe82f47b16222aeeae9db135f5f2101def1f6ff0ef55ec8c36b73c6",
+      "treeDigestFormat": "sha256(sorted UTF-8 lines: relative-path<TAB>size<TAB>file-sha256<LF>)"
+    }
+  ]
+}
