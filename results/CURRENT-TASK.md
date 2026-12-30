@@ -1,7 +1,6 @@
 # GCO — Native Engine Research
 
 **Assignment:** NR-001  
-**Status:** Active  
 **Phase:** Research infrastructure and ArchiveSearch investigation  
 **Execution authority:** Local research only  
 **Architectural authority:** Project owner  
@@ -30,7 +29,7 @@ Shared research repository:
 
 Local repository:
 
-`F-myLIFE\results`
+`F-myLIFE`
 
 Branch: `main`
 
@@ -49,7 +48,7 @@ Before substantive research:
 3. Inspect existing analysis databases, tools, results and documentation.
 4. Identify reusable infrastructure and canonical documentation owners.
 5. Verify installed analysis tools and their versions.
-6. Verify repository visibility before publishing research.
+6. Read the last 20 lines of `results/PROGRESS.md`.
 7. Identify existing research that can eliminate duplicated work.
 
 Do not create replacement infrastructure merely because existing infrastructure is unfamiliar.
@@ -65,7 +64,7 @@ Preserve existing workspace directories.
 - `reference-cp25_game_version/`: reference implementation.
 - `analysis/`: writable local analysis workspace.
 - `tools/`: reusable research tooling.
-- `results/`: GitHub-connected research knowledge repository.
+- `results/`: canonical research documentation and findings within the shared Git repository.
 
 Do not relocate, duplicate or modify input files.
 
@@ -76,7 +75,8 @@ Inspect existing directory contents before creating subordinate structures.
 Establish the following logical responsibilities within `results/`, reusing suitable existing directories and documents:
 
 - `AGENTS.md`: permanent engineering and research rules.
-- `CURRENT-TASK.md`: active execution plan and progress.
+- `CURRENT-TASK.md`: active execution plan and acceptance criteria.
+- `PROGRESS.md`: append-only execution history and handover.
 - `README.md`: repository purpose, structure and navigation.
 - `manifests/`: version-specific input identities and hashes.
 - `knowledge/cp231/`: verified CP2.31 engine knowledge.
@@ -241,27 +241,11 @@ Do not claim performance improvements without measurements.
 
 ## 8. Publishing policy
 
-The shared repository contains research knowledge, not bulk game data.
+Follow the repository synchronization rules in `results/AGENTS.md`. Publish all research outputs at meaningful milestones, including generated data, analysis artifacts and tooling. The root `.gitignore` excludes only the three original input directories. Do not introduce additional arbitrary exclusions or publication gates. Record technical or redistribution limitations in `PROGRESS.md`.
 
-Keep the following local:
+## 9. Execution milestones
 
-- Game executables and libraries.
-- Proprietary game assets.
-- Raw game caches.
-- Complete decompiled game source collections.
-- Large native analysis databases.
-- Credentials and private configuration.
-- Temporary extraction outputs.
-
-Publish only approved research summaries, permitted derived metadata, manifests, schemas, reproducibility records and appropriately scoped tooling.
-
-Configure `.gitignore` and inspect staged files before every commit.
-
-Verify that the repository is private before publishing substantive research.
-
-Do not use unrestricted `git add .` without reviewing the resulting staged contents.
-
-## 9. Execution checkpoints
+These are reporting and synchronization points, not execution stops. Continue authorized work independently.
 
 ### Checkpoint 1 — Initialization
 
@@ -269,7 +253,7 @@ Complete workspace verification, infrastructure inventory, input manifests and r
 
 Demonstrate that existing tools and research are reused.
 
-Commit approved results and report the commit identifier.
+Commit research results and report the commit identifier.
 
 ### Checkpoint 2 — Reference and candidate mapping
 
@@ -285,7 +269,7 @@ Identify remaining discriminating experiments.
 
 ### Checkpoint 4 — Research acceptance
 
-Submit a version-specific feasibility assessment and evidence package for supervisory review.
+Publish a version-specific feasibility assessment and evidence package.
 
 Production implementation requires separate authorization.
 
@@ -314,11 +298,11 @@ Continue independent work where possible.
 
 Do not introduce unnecessary abstractions, duplicate tools, new CI workflows or unapproved dependencies.
 
-Maintain this file as the sole active execution plan. Update progress in place rather than creating parallel plans.
+Maintain this file as the sole active execution plan. Append execution updates to `PROGRESS.md`; do not store live progress here.
 
 ## 12. Reporting
 
-At each checkpoint report:
+At each meaningful milestone report:
 
 - Completed work.
 - Reused infrastructure.
@@ -331,33 +315,3 @@ At each checkpoint report:
 - Next authorized action.
 
 Do not equate activity, successful extraction or successful compilation with research acceptance.
-
-## 13. Current progress
-
-### Checkpoint 1 — Initialization (in progress; blocked before substantive research)
-
-- [x] Verified the requested workspace path and the expected `cp231/`, `cp25/`, `reference-cp25_game_version/`, `analysis/`, `tools/` and `results/` directories.
-- [x] Verified `results/` is a Git repository on `main`, tracking `origin/main` at initial commit `491174a` (`Initialize GCO engine research repository`).
-- [x] Verified the configured GitHub remote is `giorgioherma/results_engine2.31_port`.
-- [x] Inspected the workspace and parent tree for `AGENTS.md`; none was found. Per mandatory initialization, project rules must be obtained before proceeding beyond safe inventory.
-- [x] Queried GitHub repository metadata: visibility is `public`. This violates the publishing prerequisite; do not stage or push research until privacy is corrected and reverified.
-- [x] Safe inventory: `analysis/` contains only `tree.txt` (a captured workspace tree); `tools/` is empty; `results/` contains this plan and no existing research/tooling. The CP2.31, CP2.5 and reference input roots exist with supplied subdirectories. No inputs were opened for modification.
-- [x] Command-path inventory found Git, GitHub CLI, Python and ripgrep. `ghidraRun`, `analyzeHeadless`, `ida64`, `redscript`, and standalone 7-Zip commands were not found on PATH; this does not establish that no separately installed GUI or bundled analysis tools exist.
-- [ ] Verify repository privacy before publication — **blocked: repository is public**.
-- [ ] Obtain applicable project rules — **blocked: no `AGENTS.md` found**.
-- [ ] Identify canonical documentation owners and reusable native, REDscript and TweakDB infrastructure — **not yet assessed beyond safe inventory**.
-- [ ] Establish independent CP2.31 and CP2.5 input manifests and verify input immutability.
-- [ ] Validate persistent native analysis capability.
-- [ ] Validate searchable REDscript and TweakDB capability or document specific blockers.
-- [ ] Establish research repository structure using existing suitable files/directories.
-- [ ] Commit and push approved Checkpoint 1 results after privacy and instruction gates are cleared.
-
-Checkpoint 1 is not complete. No input hashes or research artifacts have been generated. No repository files have been staged, committed, or pushed during this checkpoint attempt. Stop for supervisory review.
-
-### Later checkpoints
-
-- [ ] ArchiveSearch reference investigated.
-- [ ] CP2.5 candidate mappings established.
-- [ ] CP2.31 candidate mappings established.
-- [ ] Semantic contract established.
-- [ ] Research acceptance completed.

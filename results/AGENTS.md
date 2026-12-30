@@ -16,7 +16,7 @@ When blocked by a decision outside your authority, explain the issue, present th
 
 At the beginning of every session:
 
-- Read `CURRENT-TASK.md`.
+- Read `results/CURRENT-TASK.md` and the last 20 lines of `results/PROGRESS.md`.
 - Verify the working directory, repository and applicable branch.
 - Establish the active assignment, current progress and next authorized action.
 - Retrieve only documentation, source files and evidence relevant to the assignment.
@@ -70,21 +70,21 @@ Repeat expensive checks only when relevant inputs, assumptions or configurations
 Maintain one canonical location for each category of information.
 
 - `AGENTS.md` — permanent agent operating rules.
-- `CURRENT-TASK.md` — active assignment, execution plan and continuity.
-- `PROGRESS.md` — Recorded progress - evolving document. Reaqd last 20 ines only
+- `CURRENT-TASK.md` — active assignment, scope, execution plan and acceptance criteria.
+- `PROGRESS.md` — append-only execution history and handover.
 - `README.md` — repository purpose and navigation.
 - `knowledge/` — reusable verified knowledge.
 - `investigations/` — assignment-specific findings and supporting evidence.
 - `infrastructure/` — tooling, architecture and usage documentation.
 - `validation/` — validation procedures and actual results.
 
-These locations are relative to the shared results repository, except for the workspace entry-point instructions.
+These locations are relative to `results/`. The Git repository root is `F-myLIFE/`; `analysis/` and `tools/` are tracked workspace directories.
 
 Inspect existing records before creating new ones. Update canonical records in place and reconcile superseded information.
 
 Do not create parallel plans, duplicate reports, competing knowledge systems or unnecessary documentation.
 
-## Progress and continuity
+## 7. Progress and continuity
 
 At session initialization, read CURRENT-TASK.md and the last 20 lines of PROGRESS.md.
 
@@ -124,7 +124,7 @@ A replacement agent must resume from the recorded state. It must not restart the
 
 ## 9. Reporting
 
-Report at material milestones, mandatory checkpoints, significant blockers and assignment completion.
+Report at material milestones, significant blockers and assignment completion.
 
 Use the following reporting structure:
 
@@ -177,13 +177,14 @@ When encountering a blocker, record it and continue independent work wherever po
 An assignment is complete only when its acceptance criteria are satisfied. Report unresolved criteria accurately without preventing progress on independent work.
 
 Record the final execution state, validation results, outstanding uncertainties and recommended next action in PROGRESS.md.
+
 ## 12. Efficiency
 
 Minimize unnecessary context retrieval, repeated analysis, tool calls and documentation.
 
 Reuse verified findings and persistent infrastructure.
 
-Keep computationally expensive research local. Exchange compact evidence and references rather than bulk datasets.
+Perform computationally expensive research locally. Keep conversational reports compact; synchronize research outputs under Section 10.
 
 Do not confuse activity with progress.
 
