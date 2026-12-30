@@ -191,3 +191,33 @@ Perform computationally expensive research locally. Keep conversational reports 
 Do not confuse activity with progress.
 
 **Operating principle:** Autonomy in execution. Discipline in architecture. Scepticism towards assumptions. Responsibility for verification.
+
+
+### 13 Native research environment
+
+Before executing native research tooling in any new shell or execution session, initialize the designated environment from the repository root:
+
+```
+. ".\tools\Initialize-NativeResearch.ps1"
+```
+
+Use `$env:GCO_PYTHON` for all native research Python execution, including subprocesses and automated analysis pipelines. Do not rely on the system-default Python or Java installation.
+
+The verified dependency baseline is maintained in `tools/requirements-native.lock.txt`.
+
+
+**Dependency freeze policy**
+
+Freezing the toolchain means maintaining a reproducible, qualified dependency baseline. It does not mean making the installation physically read-only or permanently prohibiting improvements.
+
+- Do not automatically upgrade, replace or reinstall qualified dependencies.
+- Introduce dependency changes only when justified by an actual engineering requirement.
+- Qualify proposed changes independently before adopting them.
+- Update the canonical configuration, dependency lock and validation evidence together.
+- Preserve the working baseline until its replacement passes qualification.
+
+Reuse the existing external toolchain installation at `D:\GCO-Toolchain`. Do not create redundant environments or copy third-party installations into the research repository.
+
+
+
+Environment initialization is mandatory for each new execution session. Repeating successful qualification tests is unnecessary unless relevant inputs, dependencies or configuration have changed.
